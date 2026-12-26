@@ -55,7 +55,9 @@ For more information, please refer to <https://unlicense.org> */
 namespace {
 
 // A single precision, no input, constant system dynamic model Kalman filter.
-using kalman = fcarouge::kalman<float, float>;
+using kalman = decltype(fcarouge::kalman{
+    fcarouge::state{0.F}, fcarouge::output<float>,
+    fcarouge::estimate_uncertainty{1.F}, fcarouge::output_uncertainty{0.F}});
 
 //! @brief The GStreamer Kalman filter video plugin element datastructure.
 //!
@@ -122,6 +124,8 @@ auto initialize(GstPlugin *plugin) -> gboolean {
 //! @details Sets up the element metadata, static sink and source, in-place
 //! compute, and properties.
 void gst_kalman_class_init(GstKalmanClass *klass) {
+  static_cast<void>(gst_kalman_parent_class);
+
   auto *object_klass{G_OBJECT_CLASS(klass)};
   object_klass->set_property = gst_kalman_set_property;
   object_klass->get_property = gst_kalman_get_property;
@@ -244,13 +248,14 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   if (resolution != filters.size()) {
     //! @todo Support in-place non-default construction to avoid the secondary
     //! initialization loop?
-    filters = std::vector<kalman>{resolution};
+    filters.assign(resolution,
+                   kalman{fcarouge::state{0.F}, fcarouge::output<float>,
+                          fcarouge::estimate_uncertainty{element->p},
+                          fcarouge::output_uncertainty{element->r}});
     std::transform(std::execution::par_unseq, std::begin(pixels),
                    std::end(pixels), std::begin(filters), std::begin(pixels),
-                   [element](const auto &pixel, auto &filter) {
-                     filter.x(static_cast<typename kalman::state>(pixel));
-                     filter.p(element->p);
-                     filter.r(element->r);
+                   [](const auto &pixel, auto &filter) {
+                     filter.x(static_cast<float>(pixel));
                      return pixel;
                    });
   } else {
@@ -258,7 +263,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
     std::transform(std::execution::par_unseq, std::begin(pixels),
                    std::end(pixels), std::begin(filters), std::begin(pixels),
                    []<typename Pixel>(const Pixel &pixel, auto &filter) {
-                     filter.update(static_cast<typename kalman::output>(pixel));
+                     filter.update(static_cast<float>(pixel));
                      using limit = std::numeric_limits<Pixel>;
                      return std::clamp<Pixel>(filter.x(), limit::min(),
                                               limit::max());

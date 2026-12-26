@@ -36,7 +36,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
-cmake_minimum_required(VERSION "3.24")
+cmake_minimum_required(VERSION "4.5")
 
 project(
   gstkalman
@@ -45,6 +45,10 @@ project(
   LANGUAGES "CXX"
   VERSION "0.1.0")
 
+set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_CXX_SCAN_FOR_MODULES OFF)
+set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CPACK_PACKAGE_CHECKSUM "SHA512")
 set(CPACK_PACKAGE_DESCRIPTION_FILE "${CMAKE_SOURCE_DIR}/README.md")
 set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_SOURCE_DIR}/LICENSE.txt")
@@ -54,6 +58,7 @@ include(CPack)
 include(CTest)
 include(FetchContent)
 include(FindPackageHandleStandardArgs)
+include(GNUInstallDirs)
 
 find_package(PkgConfig)
 
@@ -62,25 +67,23 @@ find_package(GObject)
 find_package(GStreamer)
 find_package(TBB)
 
-# TODO: Upstream trompeloeil transient dependency into scope-guard.
-FetchContent_Declare(
-  trompeloeil
-  GIT_REPOSITORY "https://github.com/rollbear/trompeloeil"
-  GIT_TAG "main"
-  FIND_PACKAGE_ARGS NAMES trompeloeil)
-FetchContent_MakeAvailable(trompeloeil)
-
+set(SCOPEGUARD_UNITTEST
+    OFF
+    CACHE BOOL "Build Unit Tests")
 FetchContent_Declare(
   ScopeGuard
   GIT_REPOSITORY "https://github.com/offa/scope-guard"
+  GIT_SHALLOW TRUE
   FIND_PACKAGE_ARGS NAMES ScopeGuard)
 FetchContent_MakeAvailable(ScopeGuard)
 
 FetchContent_Declare(
-  kalman
-  GIT_REPOSITORY "https://github.com/FrancoisCarouge/kalman"
-  FIND_PACKAGE_ARGS NAMES kalman)
-FetchContent_MakeAvailable(kalman)
+  fcarouge-kalman
+  GIT_REPOSITORY "https://github.com/FrancoisCarouge/Kalman"
+  GIT_SHALLOW TRUE
+  SYSTEM)
+FetchContent_MakeAvailable(fcarouge-kalman)
 
 add_subdirectory(sample)
 add_subdirectory(source)
+add_subdirectory(test)

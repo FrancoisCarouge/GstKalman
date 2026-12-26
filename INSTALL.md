@@ -2,7 +2,11 @@
 
 ## Prerequisite
 
-Install [Gstreamer](https://gstreamer.freedesktop.org/).
+Install a C++26 compiler, [CMake](https://cmake.org) 4.5 or later, [GStreamer](https://gstreamer.freedesktop.org/), and [oneTBB](https://github.com/uxlfoundation/oneTBB). For example, for the last two, on Ubuntu:
+
+```shell
+sudo apt install gstreamer1.0-plugins-base gstreamer1.0-tools libgstreamer1.0-dev libtbb-dev
+```
 
 ## From Repository Sources
 
