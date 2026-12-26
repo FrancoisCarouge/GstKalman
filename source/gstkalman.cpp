@@ -43,16 +43,21 @@ For more information, please refer to <https://unlicense.org> */
 #include <glib-object.h>
 #include <gst/base/gstbasetransform.h>
 #include <gst/gst.h>
-#include <scope.h>
 
 #include <algorithm>
 #include <execution>
 #include <limits>
+#include <memory>
 #include <span>
 #include <string_view>
 #include <vector>
 
 namespace {
+
+//! @brief Releases a resource by the function of its C library.
+template <auto Function> struct release {
+  static void operator()(auto *resource) { Function(resource); }
+};
 
 // A single precision, no input, constant system dynamic model Kalman filter.
 using kalman = decltype(fcarouge::kalman{
@@ -210,8 +215,8 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                            GST_BUFFER_TIMESTAMP(output));
   }
 
-  const sr::unique_resource source_capabilities{
-      gst_pad_get_current_caps(element_base->srcpad), gst_caps_unref};
+  const std::unique_ptr<GstCaps, release<gst_caps_unref>> source_capabilities{
+      gst_pad_get_current_caps(element_base->srcpad)};
   g_return_val_if_fail(source_capabilities.get(), GST_FLOW_ERROR);
 
   const auto *source_data{gst_caps_get_structure(source_capabilities.get(), 0)};
@@ -230,13 +235,12 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   const std::size_t resolution{static_cast<std::size_t>(width * height)};
 
   GstMapInfo map;
-  const sr::unique_resource mapping{
-      gst_buffer_map(output, &map, GST_MAP_READWRITE),
-      [&map, &output](gboolean status) {
-        //! @todo Should the buffer be unmapped even on failed status?
-        static_cast<void>(status);
-        gst_buffer_unmap(output, &map);
-      }};
+  if (!gst_buffer_map(output, &map, GST_MAP_READWRITE)) {
+    return GST_FLOW_ERROR;
+  }
+  const auto unmap{
+      [&map](GstBuffer *buffer) { gst_buffer_unmap(buffer, &map); }};
+  const std::unique_ptr<GstBuffer, decltype(unmap)> mapping{output, unmap};
 
   //! @todo Support additional formats, hardwares, contexts, and strategies.
   const std::span pixels{map.data, resolution};
