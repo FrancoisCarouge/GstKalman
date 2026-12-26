@@ -33,8 +33,8 @@ ctest --test-dir build --verbose
 - A pipeline that runs proves neither the values nor the memory. Check the values in a test: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory with `-fsanitize=address,undefined`, built with `-shared-libasan` for Clang, on an executable that is itself sanitized, such as a test, with `GST_REGISTRY_FORK=no`: GStreamer otherwise loads the plugin in a helper process without the sanitizer, and drops it.
 - Formatting (enforced by `.github/workflows/format.yml`): `clang-format-22 -i -style=file` on every touched `.hpp`/`.cpp`, and [cmakefmt](https://cmakefmt.dev) (`cmakefmt --in-place <file>`; `pipx install cmakefmt`, upgrade with `pipx upgrade cmakefmt`) on every touched `CMakeLists.txt`/`*.cmake`. There is **no `.clang-format` file** in the repo, so `-style=file` falls back to clang-format's built-in LLVM style (80 columns, 2-space indent); use that exact version, other versions disagree on wrapping.
 - `cmakefmt` reads the repository-root `.cmakefmt.yaml`: 80 columns and 2-space indent (its defaults), `command_case: unchanged` so mixed-case module commands such as `FetchContent_Declare` keep their spelling, and a `commands:` section describing the project's own functions, `pass`. Declare any new project-level CMake function there too; `cmakefmt --list-unknown-commands .` must report none. Recursive discovery honours `.gitignore`, so `build/` is skipped. CI installs its latest release on every run: keep your local install current.
-- Every text file has LF line endings.
-- CI runs the pipeline and the format check only. The `clang-tidy`, CppCheck, sanitizer, Valgrind, coverage, and Doxygen checks and the pre-commit hooks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and update this file in the pull request that adds one.
+- Pre-commit hooks (`.pre-commit-config.yaml`, run in CI by `.github/workflows/pre_commit.yml`): `pre-commit install` once per clone installs both the `pre-commit` and `commit-msg` hook types; `pre-commit run -a` runs everything. Covers repository hygiene (LF line endings, whitespace, case/Windows-name conflicts, large files, merge markers), gitleaks, `clang-format` pinned to v22 and `cmakefmt` (the same checks as `format.yml`), codespell, workflow/`CITATION.cff` schema validation, actionlint (`.github/actionlint.yaml` declares the `ubuntu-26.04` runner label), and local checks for the SPDX Unlicense header, `NOLINT`, and the `[tag] description` commit-message form.
+- CI runs the pipeline, the format check, and the pre-commit hooks only. The `clang-tidy`, CppCheck, sanitizer, Valgrind, coverage, and Doxygen checks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and update this file in the pull request that adds one.
 
 ## Architecture
 
@@ -102,6 +102,7 @@ Before declaring any change complete:
 
 - The diff contains only intentional changes; pre-existing or untracked work is untouched, and line endings are LF.
 - Touched `.hpp`/`.cpp` pass `clang-format-22 --Werror --dry-run -style=file`; touched `CMakeLists.txt`/`*.cmake` pass `cmakefmt --check`.
+- `pre-commit run -a` passes.
 - New behavior has a test; a bug fix has a regression test that fails without the fix when practical.
 - `README.md` and the relevant `@brief`/`@details`/`@see`/`@todo` Doxygen are updated alongside the code they describe, `gst-inspect-1.0` output included, and so is this file.
 - The build, the tests, and `cmake --install build --prefix <directory>` pass with GCC and Clang.
