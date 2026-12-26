@@ -53,7 +53,7 @@ Pad Templates:
     Availability: Always
     Capabilities:
       video/x-raw
-  
+
   SRC template: 'src'
     Availability: Always
     Capabilities:
@@ -74,7 +74,7 @@ Element Properties:
                         String. Default: "kalman0"
   p                   : Initialize estimate uncertainty.
                         flags: readable, writable
-                        Float. Range:               0 -    3.402823e+38 Default:               1 
+                        Float. Range:               0 -    3.402823e+38 Default:               1
   parent              : The parent of the object
                         flags: readable, writable, 0x2000
                         Object of type "GstObject"
@@ -83,7 +83,7 @@ Element Properties:
                         Boolean. Default: false
   r                   : Initialize output uncertainty.
                         flags: readable, writable
-                        Float. Range:               0 -    3.402823e+38 Default:               1 
+                        Float. Range:               0 -    3.402823e+38 Default:               1
 ```
 
 - [A GStreamer Kalman Filter Video Plugin](#a-gstreamer-kalman-filter-video-plugin-in-c)
