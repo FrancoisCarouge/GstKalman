@@ -27,10 +27,10 @@ ctest --test-dir build --verbose
 - Requires CMake ≥ 4.5 (`cmake_minimum_required(VERSION "4.5")`), a C++26 compiler, GStreamer, and oneTBB: INSTALL.md lists the Ubuntu packages. Local builds use whatever `cc`/`c++` resolve to on `$PATH` unless you pass `-DCMAKE_CXX_COMPILER=`; a distribution default such as GCC 13 is too old for C++26, so pass e.g. `-DCMAKE_CXX_COMPILER=clang++-21`.
 - Linux only for now. CI exercises `clang++-20`, `clang++-21`, `clang++-23` (Ninja) and `g++-14`, `g++-15`, `g++-16` (Unix Makefiles) on `ubuntu-26.04`, all with libstdc++, whose parallel algorithms run on oneTBB.
 - The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), at its default branch head, never an installed or pinned version: an upstream change there can break this build without any change here, which the scheduled pipeline shows. Keep `SYSTEM` on its declaration, so that the project's `-Werror` flags never apply to its headers, and `GIT_SHALLOW TRUE`, as its full history is large. To build against a local checkout, pass its absolute path: `-DFETCHCONTENT_SOURCE_DIR_FCAROUGE-KALMAN=/path/to/kalman`.
-- The options of `source/CMakeLists.txt` undefine `NDEBUG` (`-UNDEBUG`), so the assertions of the sample, and the calls they contain, hold in every configuration.
-- To run a single test, use CTest's `-R`/`--tests-regex`, e.g. `ctest --test-dir build -R gstkalman_test_pipeline --output-on-failure`.
+- The options of `source/CMakeLists.txt` undefine `NDEBUG` (`-UNDEBUG`), so the assertions of the tests and of the sample, and the calls they contain, hold in every configuration.
+- To run a single test, use CTest's `-R`/`--tests-regex`, e.g. `ctest --test-dir build -R gstkalman_kalman_average_pass --output-on-failure`.
 - To run the plugin from the build tree, point GStreamer at it, with a registry of its own rather than the user's: `GST_PLUGIN_PATH=build/source GST_REGISTRY=build/registry.bin gst-launch-1.0 videotestsrc num-buffers=10 ! video/x-raw,format=GRAY8 ! kalman p=100 r=100 ! fakesink`. `gst-inspect-1.0 kalman`, with the same variables, prints the element's properties and capabilities, and `GST_DEBUG=3` the warnings of the framework. Prefer `fakesink` or `filesink` to `autovideosink`, which opens a window.
-- A pipeline that runs proves neither the values nor the memory. Check the values by writing known frames through `filesrc ! rawvideoparse ! kalman ! filesink`: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory with `-fsanitize=address,undefined`, built with `-shared-libasan` for Clang, on an executable that is itself sanitized, such as the sample, with `GST_REGISTRY_FORK=no`: GStreamer otherwise loads the plugin in a helper process without the sanitizer, and drops it.
+- A pipeline that runs proves neither the values nor the memory. Check the values in a test: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory with `-fsanitize=address,undefined`, built with `-shared-libasan` for Clang, on an executable that is itself sanitized, such as a test, with `GST_REGISTRY_FORK=no`: GStreamer otherwise loads the plugin in a helper process without the sanitizer, and drops it.
 - Formatting: `clang-format-22 -i -style=file` on every touched `.hpp`/`.cpp`. There is **no `.clang-format` file** in the repo, so `-style=file` falls back to clang-format's built-in LLVM style (80 columns, 2-space indent); use that exact version, other versions disagree on wrapping. The CMake files are not formatted with [cmakefmt](https://cmakefmt.dev) yet: follow the layout around your change.
 - Some files have CRLF line endings (`git ls-files --eol` lists them): keep those of the file you edit, or the diff rewrites it whole.
 - CI runs the pipeline only. The formatting, `clang-tidy`, CppCheck, sanitizer, Valgrind, coverage, and Doxygen checks and the pre-commit hooks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and update this file in the pull request that adds one.
@@ -67,12 +67,18 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 
 ### Tests
 
-`test/CMakeLists.txt` declares the tests. `gstkalman_test_pipeline` runs the element from the build tree on a generated video with `gst-launch-1.0`: it verifies that the plugin loads, negotiates, and runs, not what it computes. A test needs neither a display, a network, nor a file outside the repository.
+`test/<element>/<name>.cpp` tests an element, declared by a `pass("<name>")` line of the directory's `CMakeLists.txt` in alphabetical order, and named `gstkalman_<element>_<name>_pass` in CTest. The function is in `support/support.cmake`. A test is a static initialization whose verifications are assertions, preceded by its `//! @test` description, and needs neither a display, a network, nor a file outside the repository.
+
+- `GstHarness` runs the element without a pipeline: the test sets the capabilities, pushes a buffer, pulls the result, and compares it to the expected frame. Choose values which the filter computes exactly, so that the comparison is exact too.
+- Rows of raw video are padded to a multiple of four bytes: a frame of a width that is not one needs its padding.
+- The plugin under test is the only one found, with a registry for each test: the tests run in parallel, whatever the computer has installed. The elements of other plugins, `videotestsrc` for example, are therefore not available.
+- `gstkalman_test_pipeline`, in `test/CMakeLists.txt`, runs the element on a generated video with `gst-launch-1.0`: it verifies that the plugin loads, negotiates, and runs in a pipeline, not what it computes.
 
 ### Other directories
 
 - `sample/` — `application.cpp`, a GStreamer application playing a video through the element. It is built, not run as a test: the path of its media is hard-coded.
 - `cmake/` — the find modules of GLib, GObject, and GStreamer.
+- `support/` — `support.cmake`, the function declaring a test.
 - `documentation/` — Doxygen configuration and theme.
 
 ### Relation to Kalman, TypedLinearAlgebra, and SparseLinearAlgebra

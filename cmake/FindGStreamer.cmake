@@ -37,6 +37,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org> ]]
 
 add_library(gstkalman_gstreamer INTERFACE)
+add_library(gstkalman_gstreamer_check INTERFACE)
 
 find_path(
   GSTREAMER_INCLUDE
@@ -45,6 +46,7 @@ find_path(
 
 find_library(GSTREAMER_LIBRARY NAMES "gstreamer-1.0")
 find_library(GSTBASE_LIBRARY NAMES "gstbase-1.0")
+find_library(GSTCHECK_LIBRARY NAMES "gstcheck-1.0")
 
 find_package_handle_standard_args(GStreamer DEFAULT_MSG GSTREAMER_LIBRARY
                                   GSTREAMER_INCLUDE)
@@ -52,3 +54,4 @@ find_package_handle_standard_args(GStreamer DEFAULT_MSG GSTREAMER_LIBRARY
 target_include_directories(gstkalman_gstreamer INTERFACE ${GSTREAMER_INCLUDE})
 target_link_libraries(gstkalman_gstreamer INTERFACE ${GSTREAMER_LIBRARY})
 target_link_libraries(gstkalman_gstreamer INTERFACE ${GSTBASE_LIBRARY})
+target_link_libraries(gstkalman_gstreamer_check INTERFACE ${GSTCHECK_LIBRARY})
