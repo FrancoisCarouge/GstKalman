@@ -83,7 +83,7 @@ Element Properties:
                         Boolean. Default: false
   r                   : Initialize output uncertainty.
                         flags: readable, writable
-                        Float. Range:               0 -    3.402823e+38 Default:               0 
+                        Float. Range:               0 -    3.402823e+38 Default:               1 
 ```
 
 - [A GStreamer Kalman Filter Video Plugin](#a-gstreamer-kalman-filter-video-plugin-in-c)

@@ -59,7 +59,7 @@ namespace {
   }};
 
   assert(read("p") == 1.F);
-  assert(read("r") == 0.F);
+  assert(read("r") == 1.F);
 
   gst_util_set_object_arg(object, "p", "100");
   gst_util_set_object_arg(object, "r", "25.5");

@@ -150,7 +150,7 @@ void gst_kalman_class_init(GstKalmanClass *klass) {
   g_object_class_install_property(
       object_klass, property::r,
       g_param_spec_float("r", "R", "Initialize output uncertainty.", 0.,
-                         max_float, 0., described_readwrite));
+                         max_float, 1., described_readwrite));
 
   auto *gstelement_klass{GST_ELEMENT_CLASS(klass)};
   gst_element_class_set_static_metadata(gstelement_klass, long_name.data(),
