@@ -49,7 +49,10 @@ find_package_handle_standard_args(
   GStreamer
   DEFAULT_MSG GSTREAMER_LIBRARY GSTREAMER_INCLUDE)
 
-target_include_directories(gstkalman_gstreamer INTERFACE ${GSTREAMER_INCLUDE})
+target_include_directories(
+  gstkalman_gstreamer
+  SYSTEM
+  INTERFACE ${GSTREAMER_INCLUDE})
 target_link_libraries(gstkalman_gstreamer INTERFACE ${GSTREAMER_LIBRARY})
 target_link_libraries(gstkalman_gstreamer INTERFACE ${GSTBASE_LIBRARY})
 target_link_libraries(gstkalman_gstreamer_check INTERFACE ${GSTCHECK_LIBRARY})

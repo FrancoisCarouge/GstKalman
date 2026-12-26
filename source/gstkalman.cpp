@@ -45,11 +45,11 @@ For more information, please refer to <https://unlicense.org> */
 #include <gst/gst.h>
 
 #include <algorithm>
+#include <cstddef>
 #include <execution>
 #include <limits>
 #include <memory>
 #include <span>
-#include <string_view>
 #include <vector>
 
 namespace {
@@ -84,22 +84,23 @@ struct GstKalman {
   float r;
 };
 
-//! @brief The GStreamer Kalman filter element properties.
+//! @brief The identifiers of the GStreamer Kalman filter element properties.
 //!
-//! @todo Understand why GLib must have a zero-th property.
-enum property : guint { _, p, r };
+//! @details The framework reserves zero.
+namespace property {
+constexpr guint p{1};
+constexpr guint r{2};
+} // namespace property
 
-constexpr std::string_view name{"kalman"};
-constexpr std::string_view classification{"Filter/Effect/Video"};
-constexpr std::string_view long_name{"Kalman Filter"};
-constexpr std::string_view description{"A video Kalman filter plugin."};
-constexpr std::string_view version{"0.1.0"};
-constexpr std::string_view license{"Unlicense"};
-constexpr std::string_view author{
-    "Francois Carouge <francois.carouge@gmail.com>"};
-constexpr std::string_view origin{
-    "https://github.com/FrancoisCarouge/GstKalman"};
-constexpr std::string_view capabilities{"video/x-raw"};
+constexpr const gchar *name{"kalman"};
+constexpr const gchar *classification{"Filter/Effect/Video"};
+constexpr const gchar *long_name{"Kalman Filter"};
+constexpr const gchar *description{"A video Kalman filter plugin."};
+constexpr const gchar *version{"0.1.0"};
+constexpr const gchar *license{"Unlicense"};
+constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
+constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
+constexpr const gchar *capabilities{"video/x-raw"};
 
 auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
@@ -115,11 +116,9 @@ auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output)
     -> GstFlowReturn;
 
 // Defines and exports the entry point and metadata of the plugin.
-GST_PLUGIN_DEFINE(GST_VERSION_MAJOR, GST_VERSION_MINOR, kalman,
-                  description.data(), initialize, version.data(),
-                  license.data(), name.data(), origin.data())
-GST_ELEMENT_REGISTER_DEFINE(kalman, name.data(), GST_RANK_NONE,
-                            gst_kalman_get_type());
+GST_PLUGIN_DEFINE(GST_VERSION_MAJOR, GST_VERSION_MINOR, kalman, description,
+                  initialize, version, license, name, origin)
+GST_ELEMENT_REGISTER_DEFINE(kalman, name, GST_RANK_NONE, gst_kalman_get_type());
 
 //! @brief Registers the plugin element.
 auto initialize(GstPlugin *plugin) -> gboolean {
@@ -174,19 +173,24 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
                          max_float, 1., described_readwrite));
 
   auto *gstelement_klass{GST_ELEMENT_CLASS(klass)};
-  gst_element_class_set_static_metadata(gstelement_klass, long_name.data(),
-                                        classification.data(),
-                                        description.data(), author.data());
+  gst_element_class_set_static_metadata(gstelement_klass, long_name,
+                                        classification, description, author);
 
-  GstStaticPadTemplate sink_template{"sink", GstPadDirection::GST_PAD_SINK,
-                                     GstPadPresence::GST_PAD_ALWAYS,
-                                     GST_STATIC_CAPS(capabilities.data())};
+  GstStaticPadTemplate sink_template{
+      .name_template = "sink",
+      .direction = GstPadDirection::GST_PAD_SINK,
+      .presence = GstPadPresence::GST_PAD_ALWAYS,
+      .static_caps = GST_STATIC_CAPS(capabilities),
+  };
   gst_element_class_add_pad_template(
       gstelement_klass, gst_static_pad_template_get(&sink_template));
 
-  GstStaticPadTemplate source_template{"src", GstPadDirection::GST_PAD_SRC,
-                                       GstPadPresence::GST_PAD_ALWAYS,
-                                       GST_STATIC_CAPS(capabilities.data())};
+  GstStaticPadTemplate source_template{
+      .name_template = "src",
+      .direction = GstPadDirection::GST_PAD_SRC,
+      .presence = GstPadPresence::GST_PAD_ALWAYS,
+      .static_caps = GST_STATIC_CAPS(capabilities),
+  };
   gst_element_class_add_pad_template(
       gstelement_klass, gst_static_pad_template_get(&source_template));
 
@@ -278,11 +282,11 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   const std::size_t resolution{static_cast<std::size_t>(width * height)};
 
   GstMapInfo map;
-  if (!gst_buffer_map(output, &map, GST_MAP_READWRITE)) {
+  if (gst_buffer_map(output, &map, GST_MAP_READWRITE) == FALSE) {
     return GST_FLOW_ERROR;
   }
   const auto unmap{
-      [&map](GstBuffer *buffer) { gst_buffer_unmap(buffer, &map); }};
+      [&map](GstBuffer *buffer) -> void { gst_buffer_unmap(buffer, &map); }};
   const std::unique_ptr<GstBuffer, decltype(unmap)> mapping{output, unmap};
 
   //! @todo Support additional formats, hardwares, contexts, and strategies.
@@ -299,22 +303,23 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                    kalman{fcarouge::state{0.F}, fcarouge::output<float>,
                           fcarouge::estimate_uncertainty{element->p},
                           fcarouge::output_uncertainty{element->r}});
-    std::transform(std::execution::par_unseq, std::begin(pixels),
-                   std::end(pixels), std::begin(filters), std::begin(pixels),
-                   [](const auto &pixel, auto &filter) {
-                     filter.x(static_cast<float>(pixel));
-                     return pixel;
-                   });
+    std::transform(
+        std::execution::par_unseq, std::begin(pixels), std::end(pixels),
+        std::begin(filters), std::begin(pixels),
+        []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
+          filter.x(static_cast<float>(pixel));
+          return pixel;
+        });
   } else {
     //! @todo Use the timestamp of the frame if available?
-    std::transform(std::execution::par_unseq, std::begin(pixels),
-                   std::end(pixels), std::begin(filters), std::begin(pixels),
-                   []<typename Pixel>(const Pixel &pixel, auto &filter) {
-                     filter.update(static_cast<float>(pixel));
-                     using limit = std::numeric_limits<Pixel>;
-                     return std::clamp<Pixel>(filter.x(), limit::min(),
-                                              limit::max());
-                   });
+    std::transform(
+        std::execution::par_unseq, std::begin(pixels), std::end(pixels),
+        std::begin(filters), std::begin(pixels),
+        []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
+          filter.update(static_cast<float>(pixel));
+          using limit = std::numeric_limits<Pixel>;
+          return std::clamp<Pixel>(filter.x(), limit::min(), limit::max());
+        });
   }
 
   return GST_FLOW_OK;

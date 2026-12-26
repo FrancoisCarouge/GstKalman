@@ -46,6 +46,9 @@ find_package_handle_standard_args(
   GObject
   DEFAULT_MSG GOBJECT_LIBRARY GOBJECT_INCLUDE)
 
-target_include_directories(gstkalman_gobject INTERFACE ${GOBJECT_INCLUDE})
+target_include_directories(
+  gstkalman_gobject
+  SYSTEM
+  INTERFACE ${GOBJECT_INCLUDE})
 
 target_link_libraries(gstkalman_gobject INTERFACE ${GOBJECT_LIBRARY})
