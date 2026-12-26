@@ -38,13 +38,18 @@ For more information, please refer to <https://unlicense.org> */
 
 #include <glib-object.h>
 #include <gst/gst.h>
-#include <scope.h>
 
 #include <cassert>
+#include <memory>
 #include <string>
 
 namespace fcarouge::sample {
 namespace {
+
+//! @brief Releases a resource by the function of its C library.
+template <auto Function> struct release {
+  static void operator()(auto *resource) { Function(resource); }
+};
 
 //! @brief Signal callback to link raw video pad to sink.
 void link_pad_callback(GstElement *source, GstPad *pad, GstElement *sink);
@@ -66,13 +71,13 @@ void gst_pipeline_destroy(GstElement *pipeline);
   gst_init(nullptr, nullptr);
 
   // Create a top-level bin media pipeline to manage media streaming.
-  const sr::unique_resource pipeline{gst_pipeline_new(nullptr),
-                                     gst_pipeline_destroy};
+  const std::unique_ptr<GstElement, release<gst_pipeline_destroy>> pipeline{
+      gst_pipeline_new(nullptr)};
   assert(pipeline.get() && "Failed to create the pipeline.");
 
   // Create the execution context main loop where computation takes place.
-  const sr::unique_resource loop{g_main_loop_new(nullptr, 0),
-                                 g_main_loop_unref};
+  const std::unique_ptr<GMainLoop, release<g_main_loop_unref>> loop{
+      g_main_loop_new(nullptr, 0)};
   assert(loop.get() && "Failed to create the event loop.");
 
   // Create a decoder bin element from URI to source the media.
@@ -109,14 +114,14 @@ void gst_pipeline_destroy(GstElement *pipeline);
                           converter));
 
   // Obtain the bus of the pipeline to instrument it.
-  const sr::unique_resource bus{gst_element_get_bus(pipeline.get()),
-                                gst_object_unref};
+  const std::unique_ptr<GstBus, release<gst_object_unref>> bus{
+      gst_element_get_bus(pipeline.get())};
   assert(bus.get() && "Failed to obtain the pipeline bus.");
 
   // Watch the bus with a callback stopping the execution on error or media end.
-  const sr::unique_resource watch_id{
-      gst_bus_add_watch(bus.get(), quit_callback, loop.get()), g_source_remove};
-  assert(watch_id.get() != 0 && "Failed to add the bus watch callback.");
+  const guint watch_id{gst_bus_add_watch(bus.get(), quit_callback, loop.get())};
+  assert(watch_id != 0 && "Failed to add the bus watch callback.");
+  const std::unique_ptr<GstBus, release<gst_bus_remove_watch>> watch{bus.get()};
 
   // Prepare the pipeline to run.
   const GstStateChangeReturn state_changed{
@@ -134,8 +139,8 @@ void link_pad_callback(GstElement *source, GstPad *pad, GstElement *sink) {
   static_cast<void>(source);
 
   // Obtain the media capabilities of the pad.
-  const sr::unique_resource pad_capabilities{gst_pad_get_current_caps(pad),
-                                             gst_caps_unref};
+  const std::unique_ptr<GstCaps, release<gst_caps_unref>> pad_capabilities{
+      gst_pad_get_current_caps(pad)};
   assert(pad_capabilities.get() && "Failed to obtain the pad's capabilities.");
 
   // Obtain the capabilities data.
@@ -154,8 +159,8 @@ void link_pad_callback(GstElement *source, GstPad *pad, GstElement *sink) {
   }
 
   // Obtain the existing pad of the sink element.
-  const sr::unique_resource sink_pad{gst_element_get_static_pad(sink, "sink"),
-                                     gst_object_unref};
+  const std::unique_ptr<GstPad, release<gst_object_unref>> sink_pad{
+      gst_element_get_static_pad(sink, "sink")};
   assert(sink_pad.get() && "Failed to obtain the sink pad.");
 
   // Link the source and sink pads together.

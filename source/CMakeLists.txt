@@ -77,7 +77,6 @@ target_link_libraries(
           gstkalman_gobject
           gstkalman_gstreamer
           fcarouge-kalman::kalman
-          ScopeGuard
           TBB::tbb)
 install(
   TARGETS gstkalman_library

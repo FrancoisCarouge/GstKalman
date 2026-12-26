@@ -67,16 +67,6 @@ find_package(GObject)
 find_package(GStreamer)
 find_package(TBB)
 
-set(SCOPEGUARD_UNITTEST
-    OFF
-    CACHE BOOL "Build Unit Tests")
-FetchContent_Declare(
-  ScopeGuard
-  GIT_REPOSITORY "https://github.com/offa/scope-guard"
-  GIT_SHALLOW TRUE
-  FIND_PACKAGE_ARGS NAMES ScopeGuard)
-FetchContent_MakeAvailable(ScopeGuard)
-
 FetchContent_Declare(
   fcarouge-kalman
   GIT_REPOSITORY "https://github.com/FrancoisCarouge/Kalman"
