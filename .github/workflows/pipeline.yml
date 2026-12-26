@@ -1,0 +1,65 @@
+name: 'Pipeline'
+
+on:
+  push:
+    branches: [ 'master' ]
+  pull_request:
+    branches: [ 'master' ]
+  schedule:
+  - cron: '0 0 * * */5'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - { os: 'ubuntu-26.04', cxx: 'clang++-20', cc: 'clang-20', generator: 'Ninja' }
+        - { os: 'ubuntu-26.04', cxx: 'clang++-21', cc: 'clang-21', generator: 'Ninja' }
+        - { os: 'ubuntu-26.04', cxx: 'clang++-23', cc: 'clang-23', generator: 'Ninja', llvm: '23', packages: 'clang-23' }
+        - { os: 'ubuntu-26.04', cxx: 'g++-14', cc: 'gcc-14', generator: 'Unix Makefiles' }
+        - { os: 'ubuntu-26.04', cxx: 'g++-15', cc: 'gcc-15', generator: 'Unix Makefiles' }
+        - { os: 'ubuntu-26.04', cxx: 'g++-16', cc: 'gcc-16', generator: 'Unix Makefiles', packages: 'gcc-16 g++-16' }
+    name: '${{ matrix.os }} / ${{ matrix.cxx }} / ${{ matrix.generator }}'
+    runs-on: '${{ matrix.os }}'
+    permissions:
+      contents: read
+    steps:
+    - name: Harden Runner
+      uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+      with:
+        egress-policy: audit
+    - name: 'Checkout'
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: 'Install: Latest CMake'
+      uses: lukka/get-cmake@a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4 # v4.5.1
+    - name: 'Install: LLVM repository'
+      if: ${{ matrix.llvm }}
+      env:
+        LLVM: '${{ matrix.llvm }}'
+      run: |
+        sudo install -d -m 0755 /etc/apt/keyrings
+        sudo curl -fsSL -o /etc/apt/keyrings/apt.llvm.org.asc https://apt.llvm.org/llvm-snapshot.gpg.key
+        echo "deb [signed-by=/etc/apt/keyrings/apt.llvm.org.asc] https://apt.llvm.org/resolute/ llvm-toolchain-resolute-${LLVM} main" | sudo tee "/etc/apt/sources.list.d/llvm-${LLVM}.list"
+    - name: 'Install: Packages'
+      env:
+        PACKAGES: 'gstreamer1.0-plugins-base gstreamer1.0-tools libgstreamer1.0-dev libtbb-dev ${{ matrix.packages }}'
+      run: |
+        sudo apt update
+        read -ra packages <<< "${PACKAGES}"
+        sudo apt install -y "${packages[@]}"
+    - name: 'Configure'
+      env:
+        CXX: '${{ matrix.cxx }}'
+        CC: '${{ matrix.cc }}'
+      run: cmake -S . -B 'build' -G '${{ matrix.generator }}'
+    - name: 'Build'
+      run: cmake --build 'build' --verbose --parallel 4
+    - name: 'Test'
+      run: ctest --test-dir 'build' --timeout 60 --verbose --parallel 4
+    - name: 'Install'
+      run: cmake --install 'build' --prefix 'install' --verbose

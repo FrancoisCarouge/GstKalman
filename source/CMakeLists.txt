@@ -40,11 +40,11 @@ if(WIN32)
   set(OPTIONS "/EHsc" "/W4")
 else()
   set(OPTIONS
-      "-ansi"
       "-fno-check-new"
       "-fno-common"
       "-fstrict-aliasing"
       "-pedantic"
+      "-UNDEBUG"
       "-Wall"
       "-Wcast-align"
       "-Wchar-subscripts"
@@ -66,7 +66,6 @@ endif()
 
 add_library(gstkalman INTERFACE)
 target_compile_options(gstkalman INTERFACE ${OPTIONS})
-target_compile_features(gstkalman INTERFACE cxx_std_23)
 
 add_library(gstkalman_library SHARED "gstkalman.cpp")
 set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
@@ -77,7 +76,7 @@ target_link_libraries(
           gstkalman_glib
           gstkalman_gobject
           gstkalman_gstreamer
-          kalman::kalman
+          fcarouge-kalman::kalman
           ScopeGuard
           TBB::tbb)
 install(
