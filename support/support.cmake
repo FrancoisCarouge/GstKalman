@@ -40,8 +40,9 @@ For more information, please refer to <https://unlicense.org> ]]
 #
 # The test passes when its file compiles, links, and runs to completion: its
 # verifications are assertions. It loads the plugin from the build tree, and no
-# other, with a registry of its own. The test is named after the directory it is
-# declared in, and its file name: `gstkalman_<directory>_<name>_pass`.
+# other, in its own process, with a registry of its own. The test is named after
+# the directory it is declared in, and its file name:
+# `gstkalman_<directory>_<name>_pass`.
 #
 # * NAME The name of the test file without extension.
 function(pass NAME)
@@ -61,6 +62,6 @@ function(pass NAME)
     ${TEST_TARGET}
     PROPERTIES
       ENVIRONMENT
-      "GST_PLUGIN_PATH=$<TARGET_FILE_DIR:gstkalman_library>;GST_PLUGIN_SYSTEM_PATH_1_0=;GST_REGISTRY=${CMAKE_CURRENT_BINARY_DIR}/${TEST_TARGET}.bin"
+      "GST_PLUGIN_PATH=$<TARGET_FILE_DIR:gstkalman_library>;GST_PLUGIN_SYSTEM_PATH_1_0=;GST_REGISTRY_FORK=no;GST_REGISTRY=${CMAKE_CURRENT_BINARY_DIR}/${TEST_TARGET}.bin"
   )
 endfunction(pass)
