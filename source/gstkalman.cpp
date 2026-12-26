@@ -67,11 +67,10 @@ using kalman = decltype(fcarouge::kalman{
 //! @brief The GStreamer Kalman filter video plugin element datastructure.
 //!
 //! @details A GObject, GLib, GStreamer compatible element datastructure. The
-//! name `_GstKalman` conforms to the GObject framework naming expectations. The
 //! framework allocates it as zeroed memory, without calling its constructor nor
 //! its destructor: `gst_kalman_init` and `gst_kalman_finalize` do so for the
 //! filters, and the framework sets the properties to their default values.
-struct _GstKalman {
+struct GstKalman {
   //! @brief The transform base class providing default support.
   GstBaseTransform element;
 
@@ -102,12 +101,11 @@ constexpr std::string_view origin{
     "https://github.com/FrancoisCarouge/GstKalman"};
 constexpr std::string_view capabilities{"video/x-raw"};
 
-// Declares the GstKalman element, a final class, part of the GStreamer module,
-// derived from the base transform element, and defines type support.
-G_DECLARE_FINAL_TYPE(GstKalman, gst_kalman, GST, KALMAN, GstBaseTransform)
-G_DEFINE_TYPE(GstKalman, gst_kalman, GST_TYPE_BASE_TRANSFORM);
-
 auto initialize(GstPlugin *plugin) -> gboolean;
+auto gst_kalman_get_type() -> GType;
+auto gst_kalman_cast(gpointer instance) -> GstKalman *;
+void gst_kalman_class_init(gpointer klass, gpointer data);
+void gst_kalman_init(GTypeInstance *instance, gpointer klass);
 void gst_kalman_finalize(GObject *object);
 void gst_kalman_set_property(GObject *object, guint prop_id,
                              const GValue *value, GParamSpec *pspec);
@@ -128,11 +126,34 @@ auto initialize(GstPlugin *plugin) -> gboolean {
   return GST_ELEMENT_REGISTER(kalman, plugin);
 }
 
+//! @brief Provides the type of the element.
+//!
+//! @details The first call registers the type in the framework: a final class
+//! derived from the base transform element. The element adds nothing to the
+//! class of its parent.
+auto gst_kalman_get_type() -> GType {
+  static const GType type{g_type_register_static_simple(
+      GST_TYPE_BASE_TRANSFORM, "GstKalman", sizeof(GstBaseTransformClass),
+      gst_kalman_class_init, sizeof(GstKalman), gst_kalman_init,
+      G_TYPE_FLAG_FINAL)};
+
+  return type;
+}
+
+//! @brief Provides the element of an instance.
+//!
+//! @details The framework warns when the instance is not of the element's type.
+auto gst_kalman_cast(gpointer instance) -> GstKalman * {
+  return G_TYPE_CHECK_INSTANCE_CAST(instance, gst_kalman_get_type(), GstKalman);
+}
+
 //! @brief Defines the element details.
 //!
 //! @details Sets up the element metadata, static sink and source, in-place
 //! compute, and properties.
-void gst_kalman_class_init(GstKalmanClass *klass) {
+void gst_kalman_class_init(gpointer klass, gpointer data) {
+  static_cast<void>(data);
+
   auto *object_klass{G_OBJECT_CLASS(klass)};
   object_klass->finalize = gst_kalman_finalize;
   object_klass->set_property = gst_kalman_set_property;
@@ -178,7 +199,7 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
                              const GValue *value, GParamSpec *pspec) {
   static_cast<void>(pspec);
 
-  switch (auto *element{GST_KALMAN(object)}; prop_id) {
+  switch (auto *element{gst_kalman_cast(object)}; prop_id) {
   case property::p:
     element->p = g_value_get_float(value);
     break;
@@ -196,7 +217,7 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
                              GParamSpec *pspec) {
   static_cast<void>(pspec);
 
-  switch (const auto *element{GST_KALMAN(object)}; prop_id) {
+  switch (const auto *element{gst_kalman_cast(object)}; prop_id) {
   case property::p:
     g_value_set_float(value, element->p);
     break;
@@ -212,15 +233,17 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
 //! @brief Instantiates the element.
 //!
 //! @details The framework sets the properties to their default values next.
-void gst_kalman_init(GstKalman *element) {
-  std::construct_at(&element->filters);
+void gst_kalman_init(GTypeInstance *instance, gpointer klass) {
+  static_cast<void>(klass);
+
+  std::construct_at(&gst_kalman_cast(instance)->filters);
 }
 
 //! @brief Destroys the element.
 void gst_kalman_finalize(GObject *object) {
-  std::destroy_at(&GST_KALMAN(object)->filters);
+  std::destroy_at(&gst_kalman_cast(object)->filters);
 
-  G_OBJECT_CLASS(gst_kalman_parent_class)->finalize(object);
+  G_OBJECT_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))->finalize(object);
 }
 
 //! @brief Processes the data buffer in-place.
@@ -250,7 +273,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   g_return_val_if_fail(gst_structure_get_int(source_data, "height", &height),
                        GST_FLOW_ERROR);
 
-  auto *element{GST_KALMAN(element_base)};
+  auto *element{gst_kalman_cast(element_base)};
   auto &filters{element->filters};
   const std::size_t resolution{static_cast<std::size_t>(width * height)};
 
