@@ -30,7 +30,7 @@ ctest --test-dir build --verbose
 - The options of `source/CMakeLists.txt` undefine `NDEBUG` (`-UNDEBUG`), so the assertions of the tests and of the sample, and the calls they contain, hold in every configuration.
 - To run a single test, use CTest's `-R`/`--tests-regex`, e.g. `ctest --test-dir build -R gstkalman_kalman_average_pass --output-on-failure`.
 - To run the plugin from the build tree, point GStreamer at it, with a registry of its own rather than the user's: `GST_PLUGIN_PATH=build/source GST_REGISTRY=build/registry.bin gst-launch-1.0 videotestsrc num-buffers=10 ! video/x-raw,format=GRAY8 ! kalman p=100 r=100 ! fakesink`. `gst-inspect-1.0 kalman`, with the same variables, prints the element's properties and capabilities, and `GST_DEBUG=3` the warnings of the framework. Prefer `fakesink` or `filesink` to `autovideosink`, which opens a window.
-- A pipeline that runs proves neither the values nor the memory. Check the values in a test: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory with `-fsanitize=address,undefined`, built with `-shared-libasan` for Clang, on an executable that is itself sanitized, such as a test, with `GST_REGISTRY_FORK=no`: GStreamer otherwise loads the plugin in a helper process without the sanitizer, and drops it.
+- A pipeline that runs proves neither the values nor the memory. Check the values in a test: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory and the undefined behavior with the sanitizers, below.
 - Formatting (enforced by `.github/workflows/format.yml`): `clang-format-22 -i -style=file` on every touched `.hpp`/`.cpp`, and [cmakefmt](https://cmakefmt.dev) (`cmakefmt --in-place <file>`; `pipx install cmakefmt`, upgrade with `pipx upgrade cmakefmt`) on every touched `CMakeLists.txt`/`*.cmake`. There is **no `.clang-format` file** in the repo, so `-style=file` falls back to clang-format's built-in LLVM style (80 columns, 2-space indent); use that exact version, other versions disagree on wrapping.
 - `cmakefmt` reads the repository-root `.cmakefmt.yaml`: 80 columns and 2-space indent (its defaults), `command_case: unchanged` so mixed-case module commands such as `FetchContent_Declare` keep their spelling, and a `commands:` section describing the project's own functions, `pass`. Declare any new project-level CMake function there too; `cmakefmt --list-unknown-commands .` must report none. Recursive discovery honours `.gitignore`, so `build/` is skipped. CI installs its latest release on every run: keep your local install current.
 - Pre-commit hooks (`.pre-commit-config.yaml`, run in CI by `.github/workflows/pre_commit.yml`): `pre-commit install` once per clone installs both the `pre-commit` and `commit-msg` hook types; `pre-commit run -a` runs everything. Covers repository hygiene (LF line endings, whitespace, case/Windows-name conflicts, large files, merge markers), gitleaks, `clang-format` pinned to v22 and `cmakefmt` (the same checks as `format.yml`), codespell, workflow/Dependabot/`CITATION.cff` schema validation, actionlint (`.github/actionlint.yaml` declares the `ubuntu-26.04` runner label), and local checks for the SPDX Unlicense header, `NOLINT`, and the `[tag] description` commit-message form.
@@ -39,7 +39,11 @@ ctest --test-dir build --verbose
   - The exclusions are those shared by the sibling projects, plus two: `clang-analyzer-optin.core.EnumCastOutOfRange` rejects the combined flags of C enumerations, such as `GST_MAP_READWRITE`, and `llvm-prefer-static-over-anonymous-namespace` contradicts `misc-use-anonymous-namespace`.
   - `misc-include-cleaner`: every standard library symbol needs a direct include of its own header, even if transitively available. The headers of GLib and GStreamer are ignored: include `glib-object.h`, `gst/gst.h`, and the header of each additional library, as their documentation asks.
   - `cppcoreguidelines-pro-type-vararg` rejects the variadic functions of GStreamer, which do not check the types of their arguments: set a property by `gst_util_set_object_arg`, and link elements two by two by `gst_element_link`.
-- CI runs the pipeline, the format check, the pre-commit hooks, and `clang-tidy` only. The CppCheck, sanitizer, Valgrind, coverage, and Doxygen checks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and update this file in the pull request that adds one.
+- Sanitizers (`.github/workflows/sanitizer.yml`): address, integer, leak, type, and undefined, each on the tests declared by `pass()`, any report failing the test. Locally, configure with the flags of the workflow, e.g. `CXXFLAGS='-fsanitize=address -O0 -g' cmake -S . -B build-address -DCMAKE_CXX_COMPILER=clang++-23`, then run `ctest --test-dir build-address --tests-regex '_pass$'`.
+  - The executable must be sanitized as the plugin is, and load it in its own process, `GST_REGISTRY_FORK=no`, which `pass()` sets: GStreamer otherwise loads the plugin in a helper process without the sanitizer, and drops it. `gst-launch-1.0`, and so `gstkalman_test_pipeline`, cannot load a sanitized plugin.
+  - `support/sanitizer/ignorelist.txt` ignores the headers of the system for the integer and type sanitizers. Never add a file of the project to it.
+  - The others of the sibling projects do not apply to a plugin of a C framework: the thread sanitizer reports the synchronization of oneTBB, which is not built with it; the memory sanitizer and the control flow integrity need GLib and GStreamer built with them; the real-time sanitizer needs a function declared as such, and the element allocates memory.
+- CI runs the pipeline, the format check, the pre-commit hooks, `clang-tidy`, and the sanitizers only. The CppCheck, Valgrind, coverage, and Doxygen checks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and update this file in the pull request that adds one.
 
 ## Architecture
 
@@ -84,7 +88,7 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 
 - `sample/` — `application.cpp`, a GStreamer application playing a video through the element. It is built, not run as a test: the path of its media is hard-coded.
 - `cmake/` — the find modules of GLib, GObject, and GStreamer.
-- `support/` — `support.cmake`, the function declaring a test.
+- `support/` — `support.cmake`, the function declaring a test, and `sanitizer/`, the ignore list of the sanitizers.
 - `documentation/` — Doxygen configuration and theme.
 
 ### Relation to Kalman, TypedLinearAlgebra, and SparseLinearAlgebra
@@ -99,7 +103,7 @@ The project depends on the three, never the reverse, and shares their convention
 4. **Registration.** Register it in the plugin's `initialize`, with `GST_RANK_NONE`, so that no pipeline selects it automatically.
 5. **Tests.** Cover the negotiation of each format, a missing timestamp, a gap in the stream, a change of format, and a restart, as well as the computed values.
 6. **README.** Add the element, its properties, and an example pipeline.
-7. **Verify.** Run the loop above with GCC and Clang, `gst-inspect-1.0` on the element, and an example pipeline under the address sanitizer.
+7. **Verify.** Run the loop above with GCC and Clang, `gst-inspect-1.0` on the element, and the tests of the element under the sanitizers.
 
 ## Completion checklist
 
