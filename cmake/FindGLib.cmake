@@ -40,21 +40,19 @@ add_library(gstkalman_glib INTERFACE)
 
 pkg_check_modules(GLIB glib-2.0)
 
-find_path(
-  GLIB_INCLUDE
-  NAMES "glib.h"
-  PATH_SUFFIXES "glib-2.0")
+find_path(GLIB_INCLUDE NAMES "glib.h" PATH_SUFFIXES "glib-2.0")
 find_path(
   GLIBCONFIG_INCLUDE
   NAMES "glibconfig.h"
-  HINTS ${GLIB_INCLUDE_DIRS} ${GLIB_INCLUDEDIR}
-  PATH_SUFFIXES "glib-2.0/include")
+  HINTS ${GLIB_INCLUDE_DIRS} ${GLIB_INCLUDEDIR} PATH_SUFFIXES "glib-2.0/include"
+)
 
 find_library(GLIB_LIBRARY NAMES "glib-2.0")
 
 find_package_handle_standard_args(GLib DEFAULT_MSG GLIB_LIBRARY GLIB_INCLUDE)
 
-target_include_directories(gstkalman_glib INTERFACE ${GLIB_INCLUDE}
-                                                    ${GLIBCONFIG_INCLUDE})
+target_include_directories(
+  gstkalman_glib
+  INTERFACE ${GLIB_INCLUDE} ${GLIBCONFIG_INCLUDE})
 
 target_link_libraries(gstkalman_glib INTERFACE ${GLIB_LIBRARY})

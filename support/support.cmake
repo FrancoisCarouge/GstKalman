@@ -53,8 +53,9 @@ function(pass NAME)
   add_dependencies(${TEST_TARGET}_driver gstkalman_library)
   target_link_libraries(
     ${TEST_TARGET}_driver
-    PRIVATE gstkalman gstkalman_glib gstkalman_gobject gstkalman_gstreamer
-            gstkalman_gstreamer_check gstkalman_main)
+    PRIVATE
+      gstkalman gstkalman_glib gstkalman_gobject gstkalman_gstreamer
+      gstkalman_gstreamer_check gstkalman_main)
   add_test(NAME ${TEST_TARGET} COMMAND $<TARGET_FILE:${TEST_TARGET}_driver>)
   set_tests_properties(
     ${TEST_TARGET}

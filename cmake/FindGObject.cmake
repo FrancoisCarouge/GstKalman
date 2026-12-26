@@ -38,15 +38,13 @@ For more information, please refer to <https://unlicense.org> ]]
 
 add_library(gstkalman_gobject INTERFACE)
 
-find_path(
-  GOBJECT_INCLUDE
-  NAMES "gobject/gobject.h"
-  PATH_SUFFIXES "glib-2.0")
+find_path(GOBJECT_INCLUDE NAMES "gobject/gobject.h" PATH_SUFFIXES "glib-2.0")
 
 find_library(GOBJECT_LIBRARY NAMES "gobject-2.0")
 
-find_package_handle_standard_args(GObject DEFAULT_MSG GOBJECT_LIBRARY
-                                  GOBJECT_INCLUDE)
+find_package_handle_standard_args(
+  GObject
+  DEFAULT_MSG GOBJECT_LIBRARY GOBJECT_INCLUDE)
 
 target_include_directories(gstkalman_gobject INTERFACE ${GOBJECT_INCLUDE})
 
