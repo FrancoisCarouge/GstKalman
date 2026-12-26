@@ -45,13 +45,15 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
-//! @test Verifies the default properties apply: the output is certain, and each
-//! measurement replaces the estimate.
+//! @test Verifies the default properties apply: the initial estimate and the
+//! output are equally uncertain, and each pixel is the average of its
+//! measurements.
 [[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
   constexpr std::array<guint8, 8> first{0, 64, 64, 128, 128, 200, 254, 255};
   constexpr std::array<guint8, 8> second{64, 0, 128, 64, 128, 100, 0, 255};
+  constexpr std::array<guint8, 8> average{32, 32, 96, 96, 128, 150, 127, 255};
 
   const std::unique_ptr<GstHarness, decltype(&gst_harness_teardown)> harness{
       gst_harness_new_parse("kalman"), gst_harness_teardown};
@@ -71,8 +73,8 @@ namespace {
       gst_harness_push_and_pull(
           harness.get(), gst_buffer_new_memdup(second.data(), second.size())),
       gst_buffer_unref};
-  assert(gst_buffer_get_size(updated.get()) == second.size());
-  assert(gst_buffer_memcmp(updated.get(), 0, second.data(), second.size()) ==
+  assert(gst_buffer_get_size(updated.get()) == average.size());
+  assert(gst_buffer_memcmp(updated.get(), 0, average.data(), average.size()) ==
          0);
 
   return 0;
