@@ -72,12 +72,9 @@ set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
 target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
   gstkalman_library
-  PRIVATE gstkalman
-          gstkalman_glib
-          gstkalman_gobject
-          gstkalman_gstreamer
-          fcarouge-kalman::kalman
-          TBB::tbb)
+  PRIVATE
+    gstkalman gstkalman_glib gstkalman_gobject gstkalman_gstreamer
+    fcarouge-kalman::kalman TBB::tbb)
 install(
   TARGETS gstkalman_library
   EXPORT "gstkalman-target"

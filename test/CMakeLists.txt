@@ -43,8 +43,17 @@ find_program(GST_LAUNCH "gst-launch-1.0" REQUIRED)
 add_test(
   NAME gstkalman_test_pipeline
   COMMAND
-    ${GST_LAUNCH} videotestsrc num-buffers=10 ! video/x-raw,format=GRAY8 !
-    kalman p=100 r=100 ! fakesink)
+    ${GST_LAUNCH}
+    videotestsrc
+    num-buffers=10
+    !
+    video/x-raw,format=GRAY8
+    !
+    kalman
+    p=100
+    r=100
+    !
+    fakesink)
 set_tests_properties(
   gstkalman_test_pipeline
   PROPERTIES
