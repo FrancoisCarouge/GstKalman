@@ -59,6 +59,7 @@ include(CTest)
 include(FetchContent)
 include(FindPackageHandleStandardArgs)
 include(GNUInstallDirs)
+include(support/support.cmake)
 
 find_package(PkgConfig)
 
