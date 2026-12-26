@@ -50,7 +50,7 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 `source/gstkalman.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, initialized by the first frame and updated by each following one. Its properties `p` and `r` are the initial estimate uncertainty and the output uncertainty.
 
-- `G_DECLARE_FINAL_TYPE` and `G_DEFINE_TYPE` generate the type `GstKalman` from the structure `_GstKalman`, and expect the functions `gst_kalman_class_init` and `gst_kalman_init`: these names are not free.
+- `gst_kalman_get_type` registers the type of the element by `g_type_register_static_simple`, rather than by the macros `G_DECLARE_FINAL_TYPE` and `G_DEFINE_TYPE`: what they generate does not pass `clang-tidy`. The registration names the functions which initialize the class and the instance. The type's name, `GstKalman`, is the one GStreamer shows.
 - GStreamer deduces the name of the plugin's entry point from the file name: `libgstkalman.so` must define the plugin `kalman`. Renaming the library's `OUTPUT_NAME`, or the plugin in `GST_PLUGIN_DEFINE`, alone makes the plugin fail to load. An element's name is independent of both.
 
 ### GObject and C++
