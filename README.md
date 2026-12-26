@@ -91,6 +91,7 @@ Element Properties:
 - [Installation](#installation)
 - [Resources](#resources)
   - [Third Party Acknowledgement](#third-party-acknowledgement)
+  - [Contributors](#contributors)
   - [Sponsors](#sponsors)
     - [Corporations \& Institutions](#corporations--institutions)
     - [Individuals](#individuals)
@@ -131,6 +132,14 @@ The library is designed, developed, and tested with the help of third-party tool
 - [lcov](http://ltp.sourceforge.net/coverage/lcov.php) to process coverage information.
 - [MSVC](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist) for compilation and code sanitizers.
 - [Valgrind](https://valgrind.org) to check for correct memory management.
+
+## Contributors
+
+Thank you to everyone who has contributed code, tests, or documentation!
+
+- [François Carouge](https://github.com/FrancoisCarouge) — creator and maintainer.
+
+See [CONTRIBUTORS.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/CONTRIBUTORS.md) for the full, credited list, [CHANGELOG.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/CHANGELOG.md) for notable changes, and [CONTRIBUTING.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/CONTRIBUTING.md) to join.
 
 ## Sponsors
 

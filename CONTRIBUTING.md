@@ -4,17 +4,19 @@ Human contributors: this file. AI coding agents: see [AGENTS.md](https://github.
 
 Thank you for taking the time to contribute!
 
+By submitting a pull request or a patch, you represent that you have the right to license your contribution to the project owners and the community, agree that your contributions are licensed under the project license, and agree to future changes to the licensing.
+
 ## Code of Conduct
 
 This project and everyone participating in it is governed by the [Code of Conduct](https://github.com/FrancoisCarouge/GstKalman/blob/master/CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to francois.carouge@gmail.com.
 
 ## Reporting Bugs
 
-Please fill out [the bug template](https://github.com/FrancoisCarouge/GstKalman/issues/new/choose), the information it asks for helps us resolve issues faster.
+Please fill out [the bug template](https://github.com/FrancoisCarouge/GstKalman/issues/new/choose), the information it asks for helps us resolve issues faster. Found the fix along with the bug? Feel free to skip the report and open a pull request instead.
 
 ## Requesting Features
 
-Please fill out [the feature template](https://github.com/FrancoisCarouge/GstKalman/issues/new/choose), the information it asks for helps us provide features faster.
+Please fill out [the feature template](https://github.com/FrancoisCarouge/GstKalman/issues/new/choose), the information it asks for helps us provide features faster. Willing to implement it yourself? Pull requests for new features are welcome too.
 
 ## Security Policy
 
@@ -37,3 +39,10 @@ pre-commit run --all-files
 ```
 
 See [.pre-commit-config.yaml](https://github.com/FrancoisCarouge/GstKalman/blob/master/.pre-commit-config.yaml) for the exact hook set and versions. The `cmakefmt` hook uses the release installed on your computer: keep it current with `pipx upgrade cmakefmt`.
+
+## Pull Request Merge Checklist
+
+Before merging a pull request, the maintainer:
+
+- Adds any first-time contributor to [CONTRIBUTORS.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/CONTRIBUTORS.md), linking their GitHub profile and noting what they contributed.
+- Credits the contributor by `@handle` in the [CHANGELOG.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/CHANGELOG.md) entry for the specific change, in addition to the standing entry in `CONTRIBUTORS.md`.
