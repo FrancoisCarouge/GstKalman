@@ -53,6 +53,7 @@ find_package_handle_standard_args(GLib DEFAULT_MSG GLIB_LIBRARY GLIB_INCLUDE)
 
 target_include_directories(
   gstkalman_glib
+  SYSTEM
   INTERFACE ${GLIB_INCLUDE} ${GLIBCONFIG_INCLUDE})
 
 target_link_libraries(gstkalman_glib INTERFACE ${GLIB_LIBRARY})
