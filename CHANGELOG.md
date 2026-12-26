@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to GstKalman are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+No version is released yet. These are the changes since the development of 2022 and 2023, which introduced the `kalman` element.
+
+### Changed
+
+- The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.
+- Requires C++26, up from C++23, and CMake 4.5, up from 3.24.
+- The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), and never uses an installed one.
+
+### Removed
+
+- The ScopeGuard and Trompeloeil dependencies.
+
+### Fixed
+
+- Without any property, `kalman` no longer outputs a black video.
+- The `p` property of `kalman` starts at its default of 1, rather than 0.
+- The `p` and `r` properties of `kalman` read back their value, rather than 0.
+- The memory of the filters is freed with the element.

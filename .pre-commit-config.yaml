@@ -49,6 +49,7 @@ repos:
   rev: 0494aa7fa1314e98913a41227d8f0a515b2c1049 # 0.38.2
   hooks:
   - id: check-citation-file-format
+  - id: check-dependabot
   - id: check-github-workflows
 - repo: https://github.com/rhysd/actionlint
   rev: 914e7df21a07ef503a81201c76d2b11c789d3fca # v1.7.12
