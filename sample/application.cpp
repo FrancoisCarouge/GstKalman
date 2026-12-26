@@ -41,7 +41,7 @@ For more information, please refer to <https://unlicense.org> */
 
 #include <cassert>
 #include <memory>
-#include <string>
+#include <string_view>
 
 namespace fcarouge::sample {
 namespace {
@@ -66,7 +66,7 @@ void gst_pipeline_destroy(GstElement *pipeline);
 //! Plays a file from a URI. Converts the media to raw video. Filters the frames
 //! with a Kalman filter. Plays the video filtered video out. Also sets up a bus
 //! watch and pad linking callbacks in support of the pipeline.
-[[maybe_unused]] const auto application{[] {
+[[maybe_unused]] const auto application{[] -> int {
   // Initialize the GStreamer library to enable framework usage, or terminate.
   gst_init(nullptr, nullptr);
 
@@ -81,21 +81,21 @@ void gst_pipeline_destroy(GstElement *pipeline);
   assert(loop.get() && "Failed to create the event loop.");
 
   // Create a decoder bin element from URI to source the media.
-  auto *const decoder{
-      gst_element_factory_make_full("uridecodebin", "uri",
-                                    "file:///home/dev/cpp/gstkalman/gstkalman/"
-                                    "sample/data/roundhay_garden.mp4",
-                                    nullptr)};
+  auto *const decoder{gst_element_factory_make("uridecodebin", nullptr)};
   assert(decoder && "Failed to create the decoder from URI element.");
+  gst_util_set_object_arg(G_OBJECT(decoder), "uri",
+                          "file:///home/dev/cpp/gstkalman/gstkalman/"
+                          "sample/data/roundhay_garden.mp4");
 
   // Create an element converting formats for compatibility.
   auto *const converter{gst_element_factory_make("videoconvert", nullptr)};
   assert(converter && "Failed to create the video conversion element.");
 
   // Create the Kalman filter element under demonstration.
-  auto *const kalman{
-      gst_element_factory_make_full("kalman", "p", 100., "r", 100., nullptr)};
+  auto *const kalman{gst_element_factory_make("kalman", nullptr)};
   assert(kalman && "Failed to create the kalman filter element.");
+  gst_util_set_object_arg(G_OBJECT(kalman), "p", "100");
+  gst_util_set_object_arg(G_OBJECT(kalman), "r", "100");
 
   // Create an element to play the media out.
   auto *const sink{gst_element_factory_make("autovideosink", nullptr)};
@@ -107,7 +107,8 @@ void gst_pipeline_destroy(GstElement *pipeline);
   }
 
   // Chain the elements of the bin together, in order.
-  assert(gst_element_link_many(converter, kalman, sink, nullptr));
+  assert(gst_element_link(converter, kalman));
+  assert(gst_element_link(kalman, sink));
 
   // Attach a signal callback linking the pad to sink on pad addition.
   assert(g_signal_connect(decoder, "pad-added", G_CALLBACK(link_pad_callback),

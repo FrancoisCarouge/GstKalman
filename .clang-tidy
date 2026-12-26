@@ -1,16 +1,47 @@
+FormatStyle: 'file'
+WarningsAsErrors: '*'
+HeaderFilterRegex: '^$'
 Checks: '*,
-        -altera-struct-pack-align,
-        -altera-unroll-loops,
+        -abseil-*,
+        -altera-*,
+        -android-*,
+        -boost-*,
+        -bugprone-casting-through-void,
+        -bugprone-easily-swappable-parameters,
+        -bugprone-signed-bitwise,
+        -bugprone-throwing-static-initialization,
         -cert-err58-cpp,
-        -cppcoreguidelines-pro-type-vararg,
+        -cppcoreguidelines-avoid-c-arrays,
+        -cppcoreguidelines-avoid-magic-numbers,
+        -cppcoreguidelines-owning-memory,
+        -cppcoreguidelines-pro-bounds-array-to-pointer-decay,
+        -cppcoreguidelines-pro-bounds-avoid-unchecked-container-access,
+        -cppcoreguidelines-pro-bounds-pointer-arithmetic,
+        -cppcoreguidelines-pro-type-cstyle-cast,
+        -darwin-*,
+        -fuchsia-default-arguments-calls,
         -fuchsia-overloaded-operator,
         -fuchsia-statically-constructed-objects,
         -fuchsia-trailing-return,
-        -hicpp-vararg,
-        -llvmlibc-callee-namespace,
-        -llvmlibc-implementation-in-namespace,
-        -llvmlibc-restrict-system-libc-headers'
-
+        -hicpp-avoid-c-arrays,
+        -hicpp-move-const-arg,
+        -hicpp-no-array-decay,
+        -hicpp-signed-bitwise,
+        -linuxkernel-*,
+        -llvm-prefer-static-over-anonymous-namespace,
+        -llvmlibc-*,
+        -modernize-avoid-c-arrays,
+        -mpi-*,
+        -objc-*,
+        -openmp-*,
+        -portability-simd-intrinsics,
+        -readability-function-cognitive-complexity,
+        -readability-identifier-length,
+        -readability-magic-numbers,
+        -readability-trailing-comma,
+        -zircon-*'
 CheckOptions:
-  - key: misc-non-private-member-variables-in-classes.IgnoreClassesWithAllMemberVariablesBeingPublic
-    value: 1
+  misc-const-correctness.WarnPointersAsPointers: false
+  misc-header-include-cycle.IgnoredFilesList: 'glib-object\.h;gst/gst\.h'
+  misc-include-cleaner.IgnoreHeaders: 'glib.*;gst/.*'
+  modernize-use-std-numbers.DiffThreshold: '0.000001'
