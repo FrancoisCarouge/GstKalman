@@ -67,7 +67,10 @@ using kalman = decltype(fcarouge::kalman{
 //! @brief The GStreamer Kalman filter video plugin element datastructure.
 //!
 //! @details A GObject, GLib, GStreamer compatible element datastructure. The
-//! name `_GstKalman` conforms to the GObject framework naming expectations.
+//! name `_GstKalman` conforms to the GObject framework naming expectations. The
+//! framework allocates it as zeroed memory, without calling its constructor nor
+//! its destructor: `gst_kalman_init` and `gst_kalman_finalize` do so for the
+//! filters, and the framework sets the properties to their default values.
 struct _GstKalman {
   //! @brief The transform base class providing default support.
   GstBaseTransform element;
@@ -76,10 +79,10 @@ struct _GstKalman {
   std::vector<kalman> filters;
 
   //! @brief The filter's initialization estimate uncertainty characteristics.
-  float p{1.F};
+  float p;
 
   //! @brief The filter's initialization output uncertainty characteristics.
-  float r{0.F};
+  float r;
 };
 
 //! @brief The GStreamer Kalman filter element properties.
@@ -105,6 +108,7 @@ G_DECLARE_FINAL_TYPE(GstKalman, gst_kalman, GST, KALMAN, GstBaseTransform)
 G_DEFINE_TYPE(GstKalman, gst_kalman, GST_TYPE_BASE_TRANSFORM);
 
 auto initialize(GstPlugin *plugin) -> gboolean;
+void gst_kalman_finalize(GObject *object);
 void gst_kalman_set_property(GObject *object, guint prop_id,
                              const GValue *value, GParamSpec *pspec);
 void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
@@ -129,14 +133,14 @@ auto initialize(GstPlugin *plugin) -> gboolean {
 //! @details Sets up the element metadata, static sink and source, in-place
 //! compute, and properties.
 void gst_kalman_class_init(GstKalmanClass *klass) {
-  static_cast<void>(gst_kalman_parent_class);
-
   auto *object_klass{G_OBJECT_CLASS(klass)};
+  object_klass->finalize = gst_kalman_finalize;
   object_klass->set_property = gst_kalman_set_property;
   object_klass->get_property = gst_kalman_get_property;
 
   constexpr GParamFlags described_readwrite{
       static_cast<GParamFlags>(static_cast<unsigned>(G_PARAM_READWRITE) |
+                               static_cast<unsigned>(G_PARAM_CONSTRUCT) |
                                static_cast<unsigned>(G_PARAM_STATIC_STRINGS))};
   constexpr auto max_float{std::numeric_limits<float>::max()};
   g_object_class_install_property(
@@ -200,8 +204,17 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
 
 //! @brief Instantiates the element.
 //!
-//! @details Nothing to do for now.
-void gst_kalman_init(GstKalman *element) { static_cast<void>(element); }
+//! @details The framework sets the properties to their default values next.
+void gst_kalman_init(GstKalman *element) {
+  std::construct_at(&element->filters);
+}
+
+//! @brief Destroys the element.
+void gst_kalman_finalize(GObject *object) {
+  std::destroy_at(&GST_KALMAN(object)->filters);
+
+  G_OBJECT_CLASS(gst_kalman_parent_class)->finalize(object);
+}
 
 //! @brief Processes the data buffer in-place.
 //!

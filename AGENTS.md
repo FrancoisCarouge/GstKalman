@@ -51,7 +51,7 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 ### GObject and C++
 
-GObject allocates an instance as zeroed memory and calls neither its constructor nor its destructor: a default member initializer never runs, and a member that owns memory leaks. An element with C++ members constructs them in its instance initialization, `gst_<element>_init`, and destroys them in its `finalize`, which then calls the parent class's. `kalman` does not do so yet: its `p` and `r` start at zero, whatever its structure says, and its filters leak.
+GObject allocates an instance as zeroed memory and calls neither its constructor nor its destructor: a default member initializer never runs, and a member that owns memory leaks. An element with C++ members constructs them in its instance initialization, `gst_<element>_init`, and destroys them in its `finalize`, which then calls the parent class's. A property takes its default value from its specification alone, whose `G_PARAM_CONSTRUCT` flag makes GObject set it after the instance initialization.
 
 - Own a C resource by a smart pointer of the standard library from the statement that acquires it. The functions of GStreamer document whether they transfer the ownership of what they return, or take that of their argument.
 - No exception may leave a function called by GStreamer. Report a failure by the function's own result, `GST_FLOW_ERROR` for example.
