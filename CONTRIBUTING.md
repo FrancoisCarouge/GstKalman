@@ -1,5 +1,7 @@
 # Contributing
 
+Human contributors: this file. AI coding agents: see [AGENTS.md](https://github.com/FrancoisCarouge/GstKalman/blob/master/AGENTS.md).
+
 Thank you for taking the time to contribute!
 
 ## Code of Conduct
