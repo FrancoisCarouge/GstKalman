@@ -192,14 +192,21 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
 }
 
 //! @brief Provides the element instance data on property request.
-//!
-//! @todo Implement and test.
 void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
                              GParamSpec *pspec) {
-  static_cast<void>(object);
-  static_cast<void>(prop_id);
-  static_cast<void>(value);
   static_cast<void>(pspec);
+
+  switch (const auto *element{GST_KALMAN(object)}; prop_id) {
+  case property::p:
+    g_value_set_float(value, element->p);
+    break;
+  case property::r:
+    g_value_set_float(value, element->r);
+    break;
+  default:
+    G_OBJECT_WARN_INVALID_PROPERTY_ID(object, prop_id, pspec);
+    break;
+  }
 }
 
 //! @brief Instantiates the element.
