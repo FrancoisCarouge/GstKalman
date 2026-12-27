@@ -36,6 +36,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
+add_subdirectory("install")
 add_subdirectory("kalman")
 add_subdirectory("plugin")
 

@@ -12,10 +12,12 @@ No version is released yet. These are the changes since the development of 2022 
 - Requires C++26, up from C++23, and CMake 4.5, up from 3.24.
 - The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), and never uses an installed one.
 - The build finds GStreamer by its pkg-config packages: it follows `PKG_CONFIG_PATH`, and stops with a clear error without GStreamer.
+- The plugin is installed in the plugin directory of GStreamer, which finds it without `GST_PLUGIN_PATH`, rather than in `/usr/local/lib`.
 
 ### Removed
 
 - The ScopeGuard and Trompeloeil dependencies.
+- The CMake package and the headers of Kalman, installed with the plugin: GStreamer loads the plugin when it runs, and no project links to it.
 
 ### Fixed
 

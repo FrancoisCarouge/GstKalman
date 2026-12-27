@@ -107,10 +107,9 @@ Element Properties:
 
 # Examples
 
-Filter the sample video, from the directory of the [installation](#installation) commands. GStreamer does not search the directory where the plugin is installed, so the first command points it to the build. On Ubuntu, reading this video takes the `gstreamer1.0-plugins-good` and `gstreamer1.0-libav` packages.
+Once the plugin is [installed](#installation), filter the sample video, from the directory of the installation commands. On Ubuntu, reading this video takes the `gstreamer1.0-plugins-good` and `gstreamer1.0-libav` packages.
 
 ```shell
-export GST_PLUGIN_PATH="$PWD/build/source"
 gst-launch-1.0 uridecodebin uri="file://$PWD/gstkalman/sample/data/roundhay_garden.mp4" \
   ! videoconvert ! kalman p=100 r=100 ! autovideosink
 ```

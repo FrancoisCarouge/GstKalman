@@ -19,6 +19,14 @@ cmake --build "build" --parallel
 sudo cmake --install "build"
 ```
 
+The plugin is installed in the plugin directory of GStreamer, `/usr/lib/x86_64-linux-gnu/gstreamer-1.0` on Ubuntu for example, where every GStreamer application finds it:
+
+```shell
+gst-inspect-1.0 kalman
+```
+
+To install it elsewhere, add `--prefix <directory>` to the last command, then set the `GST_PLUGIN_PATH` environment variable to the directory where the plugin is installed, which the command prints.
+
 # Development Build & Run
 
 ## Installation Packages

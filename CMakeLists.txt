@@ -56,19 +56,28 @@ set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_SOURCE_DIR}/LICENSE.txt")
 include(CPack)
 include(CTest)
 include(FetchContent)
-include(GNUInstallDirs)
 include(support/support.cmake)
 
 cmake_pkg_config(IMPORT "gstreamer-1.0" REQUIRED)
 cmake_pkg_config(IMPORT "gstreamer-base-1.0" REQUIRED)
 cmake_pkg_config(IMPORT "gstreamer-check-1.0" REQUIRED)
 
+find_package(PkgConfig REQUIRED)
 find_package(TBB)
+
+pkg_get_variable(GSTREAMER_PREFIX "gstreamer-1.0" "prefix")
+pkg_get_variable(GSTREAMER_PLUGINS "gstreamer-1.0" "pluginsdir")
+cmake_path(RELATIVE_PATH GSTREAMER_PLUGINS BASE_DIRECTORY "${GSTREAMER_PREFIX}")
+
+if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT)
+  set_property(CACHE CMAKE_INSTALL_PREFIX PROPERTY VALUE "${GSTREAMER_PREFIX}")
+endif()
 
 FetchContent_Declare(
   fcarouge-kalman
   GIT_REPOSITORY "https://github.com/FrancoisCarouge/Kalman"
   GIT_SHALLOW TRUE
+  EXCLUDE_FROM_ALL
   SYSTEM)
 FetchContent_MakeAvailable(fcarouge-kalman)
 
