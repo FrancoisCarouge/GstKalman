@@ -4,6 +4,19 @@ GStreamer is a pipeline-based multimedia framework that links together a wide va
 
 This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms.
 
+See the [documentation](https://francoiscarouge.github.io/GstKalman/index.xhtml) of the latest version.
+
+[![Pipeline](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml)
+[![Sanitizer](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml)
+[![Format](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml)
+[![ClangTidy](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml)
+[![CppCheck](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml)
+[![Doxygen](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml)
+[![Valgrind](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml)
+[![Public Domain](https://img.shields.io/badge/License-Public%20Domain%20%F0%9F%94%97-brightgreen)](https://raw.githubusercontent.com/francoiscarouge/GstKalman/master/LICENSE.txt)
+[![Deploy Doxygen](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_doxygen.yml/badge.svg)](https://francoiscarouge.github.io/GstKalman/index.xhtml)
+[![Sponsor](https://img.shields.io/badge/Support-Sponsor%20%F0%9F%94%97-brightgreen)](http://paypal.me/francoiscarouge)
+
 The GStreamer inspected plugin information:
 ```
 Plugin Details:
@@ -34,7 +47,7 @@ Factory Details:
 Plugin Details:
   Name                     kalman
   Description              A video Kalman filter plugin.
-  Filename                 /mnt/f/Drive/Projects/cpp/gstkalman/build/source/libgstkalman.so
+  Filename                 build/source/libgstkalman.so
   Version                  0.1.0
   License                  Unlicense
   Source module            kalman
@@ -69,37 +82,36 @@ Pads:
     Pad Template: 'src'
 
 Element Properties:
+
   name                : The name of the object
-                        flags: readable, writable, 0x2000
+                        flags: readable, writable
                         String. Default: "kalman0"
+
   p                   : Initialize estimate uncertainty.
                         flags: readable, writable
                         Float. Range:               0 -    3.402823e+38 Default:               1
+
   parent              : The parent of the object
-                        flags: readable, writable, 0x2000
+                        flags: readable, writable
                         Object of type "GstObject"
+
   qos                 : Handle Quality-of-Service events
                         flags: readable, writable
                         Boolean. Default: false
+
   r                   : Initialize output uncertainty.
                         flags: readable, writable
                         Float. Range:               0 -    3.402823e+38 Default:               1
 ```
 
-- [Examples](#examples)
-- [Installation](#installation)
-- [Resources](#resources)
-  - [Third Party Acknowledgement](#third-party-acknowledgement)
-  - [Contributors](#contributors)
-  - [Sponsors](#sponsors)
-    - [Corporations \& Institutions](#corporations--institutions)
-    - [Individuals](#individuals)
-- [License](#license)
-
 # Examples
 
+Filter the sample video, from the directory of the [installation](#installation) commands. GStreamer does not search the directory where the plugin is installed, so the first command points it to the build. On Ubuntu, reading this video takes the `gstreamer1.0-plugins-good` and `gstreamer1.0-libav` packages.
+
 ```shell
-gst-launch-1.0 uridecodebin uri="file:///path/to/roundhay_garden.mp4" ! videoconvert ! kalman p=100 r=100 ! autovideosink
+export GST_PLUGIN_PATH="$PWD/build/source"
+gst-launch-1.0 uridecodebin uri="file://$PWD/gstkalman/sample/data/roundhay_garden.mp4" \
+  ! videoconvert ! kalman p=100 r=100 ! autovideosink
 ```
 
 # Installation
@@ -119,17 +131,27 @@ sudo cmake --install "build"
 
 The library is designed, developed, and tested with the help of third-party tools and services acknowledged and thanked here:
 
+- [actionlint](https://github.com/rhysd/actionlint) for GitHub Actions workflow linting.
 - [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) to upload the documentation to GitHub pages.
+- [check-jsonschema](https://github.com/python-jsonschema/check-jsonschema) for workflow, Dependabot, and citation file schema validation.
 - [Clang](https://clang.llvm.org) for compilation and code sanitizers.
+- [clang-format](https://clang.llvm.org/docs/ClangFormat.html) for code formatting.
+- [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) for static analysis.
 - [CMake](https://cmake.org) for build automation.
-- [cmakelang](https://pypi.org/project/cmakelang) for pretty CMake list files.
-- [Coveralls](https://coveralls.io) to measure [code coverage](https://coveralls.io/github/FrancoisCarouge/Kalman).
+- [cmakefmt](https://cmakefmt.dev) for pretty CMake list files.
+- [CodeQL](https://codeql.github.com) for code scanning.
+- [codespell](https://github.com/codespell-project/codespell) for spell checking.
 - [cppcheck](https://cppcheck.sourceforge.io) for static analysis.
 - [Doxygen](https://doxygen.nl) for documentation generation.
 - [Doxygen Awesome](https://github.com/jothepro/doxygen-awesome-css) for pretty documentation.
 - [GCC](https://gcc.gnu.org) for compilation and code sanitizers.
+- [gitleaks](https://github.com/gitleaks/gitleaks) for secret scanning.
+- [GStreamer](https://gstreamer.freedesktop.org) for the multimedia framework.
+- [Kalman](https://github.com/FrancoisCarouge/Kalman) for the Kalman filter.
 - [lcov](http://ltp.sourceforge.net/coverage/lcov.php) to process coverage information.
-- [MSVC](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist) for compilation and code sanitizers.
+- [oneTBB](https://github.com/uxlfoundation/oneTBB) for parallel execution.
+- [OpenSSF Scorecard](https://github.com/ossf/scorecard) for supply-chain security assessment.
+- [pre-commit](https://pre-commit.com) for repository hygiene hooks.
 - [Valgrind](https://valgrind.org) to check for correct memory management.
 
 ## Contributors
@@ -158,7 +180,7 @@ Thanks everyone!
 
 # License
 
-<img align="right" src="http://opensource.org/trademarks/opensource/OSI-Approved-License-100x137.png">
+<img align="right" width="100" src="https://opensource.org/wp-content/uploads/2006/09/OSIApproved.png" alt="Open Source Initiative Approved License">
 
 GStreamer Kalman Filter Video Plugin is public domain:
 

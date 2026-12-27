@@ -10,7 +10,7 @@ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-tools libgstreamer1.0-de
 
 ## From Repository Sources
 
-Install and use the library in your projects by cloning the repository, configuring, and installing the project on all platforms:
+Install the plugin on Linux by cloning the repository, configuring, building, and installing the project:
 
 ```shell
 git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
@@ -23,20 +23,9 @@ sudo cmake --install "build"
 
 ## Installation Packages
 
-### Linux
-
 ```shell
 git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
 cmake -S "gstkalman" -B "build"
 cmake --build "build" --target "package" --parallel
 cmake --build "build" --target "package_source" --parallel
-```
-
-### Windows
-
-```shell
-git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
-cmake -S "gstkalman" -B "build"
-cmake --build "build" --target "package" --parallel --config "Release"
-cmake --build "build" --target "package_source" --parallel --config "Release"
 ```
