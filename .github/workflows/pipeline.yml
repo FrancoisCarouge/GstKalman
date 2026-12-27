@@ -62,4 +62,6 @@ jobs:
     - name: 'Test'
       run: ctest --test-dir 'build' --timeout 60 --verbose --parallel 4
     - name: 'Install'
-      run: cmake --install 'build' --prefix 'install' --verbose
+      run: sudo cmake --install 'build' --verbose
+    - name: 'Inspect'
+      run: gst-inspect-1.0 kalman
