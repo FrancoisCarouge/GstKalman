@@ -77,7 +77,7 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 
 ### Tests
 
-`test/<element>/<name>.cpp` tests an element, declared by a `pass("<name>")` line of the directory's `CMakeLists.txt` in alphabetical order, and named `gstkalman_<element>_<name>_pass` in CTest. The function is in `support/support.cmake`. A test is a static initialization whose verifications are assertions, preceded by its `//! @test` description, and needs neither a display, a network, nor a file outside the repository.
+`test/<element>/<name>.cpp` tests an element, and `test/plugin/<name>.cpp` the plugin itself, declared by a `pass("<name>")` line of the directory's `CMakeLists.txt` in alphabetical order, and named `gstkalman_<element>_<name>_pass` in CTest. The function is in `support/support.cmake`. A test is a static initialization whose verifications are assertions, preceded by its `//! @test` description, and needs neither a display, a network, nor a file outside the repository.
 
 - `GstHarness` runs the element without a pipeline: the test sets the capabilities, pushes a buffer, pulls the result, and compares it to the expected frame. Choose values which the filter computes exactly, so that the comparison is exact too.
 - Rows of raw video are padded to a multiple of four bytes: a frame of a width that is not one needs its padding.
