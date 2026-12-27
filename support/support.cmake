@@ -42,7 +42,9 @@ For more information, please refer to <https://unlicense.org> ]]
 # verifications are assertions. It loads the plugin from the build tree, and no
 # other, in its own process, with a registry of its own. The test is named after
 # the directory it is declared in, and its file name:
-# `gstkalman_<directory>_<name>_pass`.
+# `gstkalman_<directory>_<name>_pass`. The `COMMAND` environment variable, read
+# when configuring, is an optional command to run the test with, Valgrind for
+# example.
 #
 # * NAME The name of the test file without extension.
 function(pass NAME)
@@ -57,7 +59,10 @@ function(pass NAME)
     PRIVATE
       gstkalman gstkalman_glib gstkalman_gobject gstkalman_gstreamer
       gstkalman_gstreamer_check gstkalman_main)
-  add_test(NAME ${TEST_TARGET} COMMAND $<TARGET_FILE:${TEST_TARGET}_driver>)
+  separate_arguments(TEST_COMMAND UNIX_COMMAND "$ENV{COMMAND}")
+  add_test(
+    NAME ${TEST_TARGET}
+    COMMAND ${TEST_COMMAND} $<TARGET_FILE:${TEST_TARGET}_driver>)
   set_tests_properties(
     ${TEST_TARGET}
     PROPERTIES
