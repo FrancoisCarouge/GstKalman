@@ -1,0 +1,55 @@
+name: 'CppCheck'
+
+on:
+  push:
+    branches: [ 'master' ]
+  pull_request:
+    branches: [ 'master' ]
+  schedule:
+  - cron: '0 0 * * */5'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    steps:
+    - name: Harden Runner
+      uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+      with:
+        egress-policy: audit
+    - name: Checkout
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: Install
+      run: |
+        ( cd /tmp
+          git clone --depth 1 'https://github.com/danmar/cppcheck.git'
+          cmake -S 'cppcheck' -B 'cppcheck/build'
+          cmake --build 'cppcheck/build' --parallel 4
+          sudo cmake --install 'cppcheck/build' )
+    # CppCheck describes the macros of GLib, and the one of the plugin is defined
+    # here: given the headers of GStreamer instead, it reports hundreds of casts
+    # in them.
+    #
+    # The findings suppressed are false: the casts are those of the macros of
+    # GLib, GObject zeroes the members of the element, and the entry point of the
+    # plugin uses the function.
+    - name: Verify
+      run: |
+        cppcheck \
+          --check-level=exhaustive \
+          --enable=all \
+          --error-exitcode=1 \
+          --library=gtk \
+          --suppress=cstyleCast:source/gstkalman.cpp \
+          --suppress=missingIncludeSystem \
+          --suppress=uninitMemberVarNoCtor:source/gstkalman.cpp \
+          --suppress=unusedFunction:source/gstkalman.cpp \
+          --verbose \
+          -D 'GST_PLUGIN_DEFINE(...)=' \
+          -i build \
+          .
