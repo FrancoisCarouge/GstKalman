@@ -39,5 +39,6 @@ For more information, please refer to <https://unlicense.org> ]]
 pass("average")
 pass("constant")
 pass("defaults")
+pass("incomplete")
 pass("properties")
 pass("resolution")

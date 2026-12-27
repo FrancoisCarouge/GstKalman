@@ -289,6 +289,11 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
       [&map](GstBuffer *buffer) -> void { gst_buffer_unmap(buffer, &map); }};
   const std::unique_ptr<GstBuffer, decltype(unmap)> mapping{output, unmap};
 
+  // The framework does not verify that the buffer holds a complete frame.
+  if (map.size < resolution) {
+    return GST_FLOW_ERROR;
+  }
+
   //! @todo Support additional formats, hardwares, contexts, and strategies.
   const std::span pixels{map.data, resolution};
 
