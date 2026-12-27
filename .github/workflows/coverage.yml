@@ -43,7 +43,16 @@ jobs:
     - name: 'Coverage: Test'
       run: lcov --gcov-tool gcov-15 --capture --directory 'build' --include '*/source/*' --output-file 'build/test.info'
     - name: 'Coverage: Results'
-      run: lcov --add-tracefile 'build/base.info' --add-tracefile 'build/test.info' --output-file 'build/coverage.info' | sed -nE 's/^\s+((lines|functions)\.+:)/\1/p' | tee 'build/coverage.txt'
+      run: |
+        echo '${{ github.event.pull_request.number }}' > 'build/pull_request_id.txt'
+        lcov --add-tracefile 'build/base.info' --add-tracefile 'build/test.info' --output-file 'build/coverage.info' | sed -nE 's/^\s+((lines|functions)\.+:)/\1/p' | tee 'build/coverage.txt'
+    - name: 'Coverage: Artifacts'
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: coverage-artifact
+        path: |
+          build/pull_request_id.txt
+          build/coverage.txt
     - name: 'Coverage: Uncovered'
       run: |
         awk -F '[:,]' '
