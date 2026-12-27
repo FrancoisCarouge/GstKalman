@@ -51,6 +51,10 @@ ctest --test-dir build --verbose
 - Valgrind (`.github/workflows/valgrind_memory.yml`) runs the same tests, any error or leak failing the test. It also finds the uses of uninitialized memory, which the memory sanitizer cannot find here. Locally, configure with the `COMMAND` and `CXXFLAGS` environment variables of the workflow, then run `ctest --test-dir build --tests-regex '_pass$'`.
   - `_GLIBCXX_USE_TBB_PAR_BACKEND=0` makes the parallel algorithms of the standard library serial: oneTBB otherwise keeps pointers to the filters, which hide their leak, and its threads are reported as lost.
   - `gst-launch-1.0` leaks memory by itself: `gstkalman_test_pipeline` does not run under Valgrind.
+- CodeQL (`.github/workflows/codeql.yml`) analyzes the files that its job compiles for vulnerabilities, such as a use after free. The job succeeds even so: it is GitHub's own `CodeQL` check of the pull request which fails on a new alert of a high severity, and shows it on its line.
+- Dependency Review (`.github/workflows/dependency_review.yml`) rejects a pull request that adds a dependency with a known vulnerability. It knows the actions of the workflows only, not what `FetchContent` fetches nor the packages of the system.
+- Gitleaks (`.github/workflows/gitleaks.yml`) searches for secrets in the commits of a pull request and, on schedule, in the whole history. The pre-commit hook searches the staged changes only. Revoke a secret once pushed: removing it does not remove it from the history.
+- OpenSSF Scorecard (`.github/workflows/openssf_scorecard.yml`) rates the practices of the repository, on `master` only, and publishes the result. It refuses to publish that of a job with a `run` step or an action that it does not approve: leave the job as it is.
 - CI runs the pipeline and the checks above only. The other checks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and describe a check here in the pull request that adds it.
 
 ## Architecture
