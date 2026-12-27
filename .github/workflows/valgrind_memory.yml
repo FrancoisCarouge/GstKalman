@@ -1,0 +1,41 @@
+name: 'Valgrind / Memory'
+
+on:
+  push:
+    branches: [ 'master' ]
+  pull_request:
+    branches: [ 'master' ]
+  schedule:
+  - cron: '0 0 * * */5'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    steps:
+    - name: Harden Runner
+      uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+      with:
+        egress-policy: audit
+    - name: Checkout
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: 'Install: Latest CMake'
+      uses: lukka/get-cmake@bfa51c43844b33e09e8759b33b95d6b66f879944 # v4.5.2
+    - name: 'Install'
+      run: sudo apt update && sudo apt install -y gstreamer1.0-tools libgstreamer1.0-dev libtbb-dev valgrind
+    - name: 'Configure'
+      env:
+        CXX: 'g++-15'
+        CC: 'gcc-15'
+        CXXFLAGS: '-O0 -g -D_GLIBCXX_USE_TBB_PAR_BACKEND=0'
+        COMMAND: 'valgrind --error-exitcode=1 --leak-check=full --track-origins=yes'
+      run: cmake -S . -B 'build'
+    - name: 'Build'
+      run: cmake --build 'build' --verbose --parallel 4
+    - name: 'Test'
+      run: ctest --test-dir 'build' --tests-regex '_pass$' --timeout 60 --verbose --parallel 4
