@@ -60,3 +60,25 @@ For more information, please refer to <https://unlicense.org> */
 //! @brief Unit, integration, regression, and usage tests.
 //!
 //! @details Collection of tests for verification of the library.
+
+/*!
+@page unit_test_coverage Unit Test Code Coverage
+
+@htmlonly
+<iframe
+  src="https://francoiscarouge.github.io/GstKalman/coverage/index.html"
+  title="Unit Test Code Coverage"
+  width="100%"
+  height="1000px"
+  style="border:none;"
+  onload="
+    const frame = this;
+    const page = frame.contentDocument.documentElement;
+    const fit = () => {
+      frame.style.height = `${Math.ceil(page.getBoundingClientRect().height)}px`;
+    };
+    new frame.contentWindow.ResizeObserver(fit).observe(page);
+  "
+  ></iframe>
+@endhtmlonly
+*/

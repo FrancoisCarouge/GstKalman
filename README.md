@@ -14,6 +14,7 @@ See the [documentation](https://francoiscarouge.github.io/GstKalman/index.xhtml)
 [![Doxygen](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml)
 [![Valgrind](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml/badge.svg)](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml)
 [![Public Domain](https://img.shields.io/badge/License-Public%20Domain%20%F0%9F%94%97-brightgreen)](https://raw.githubusercontent.com/francoiscarouge/GstKalman/master/LICENSE.txt)
+[![Deploy Unit Test Code Coverage](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_coverage.yml/badge.svg)](https://francoiscarouge.github.io/GstKalman/unit_test_coverage.xhtml)
 [![Deploy Doxygen](https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_doxygen.yml/badge.svg)](https://francoiscarouge.github.io/GstKalman/index.xhtml)
 [![Sponsor](https://img.shields.io/badge/Support-Sponsor%20%F0%9F%94%97-brightgreen)](http://paypal.me/francoiscarouge)
 
