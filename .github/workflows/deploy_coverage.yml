@@ -1,0 +1,52 @@
+name: 'Deploy / Coverage'
+
+on:
+  workflow_run:
+    workflows: ['Deploy / Doxygen']
+    types:
+      - completed
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+    - name: Harden Runner
+      uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+      with:
+        egress-policy: audit
+    - name: Checkout
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: 'Install: Latest CMake'
+      uses: lukka/get-cmake@bfa51c43844b33e09e8759b33b95d6b66f879944 # v4.5.2
+    - name: 'Install'
+      run: sudo apt update && sudo apt install -y gstreamer1.0-plugins-base gstreamer1.0-tools lcov libgstreamer1.0-dev libtbb-dev
+    - name: 'Configure'
+      env:
+        CXX: 'g++-15'
+        CC: 'gcc-15'
+        CXXFLAGS: '-O0 -g --coverage -fno-inline -fprofile-update=atomic'
+      run: cmake -S . -B 'build'
+    - name: 'Build'
+      run: cmake --build 'build' --verbose --parallel 4
+    - name: 'Coverage: Base'
+      run: lcov --gcov-tool gcov-15 --capture --initial --directory 'build' --include '*/source/*' --output-file 'build/base.info'
+    - name: 'Test'
+      run: ctest --test-dir 'build' --timeout 60 --verbose --parallel 4
+    - name: 'Coverage: Test'
+      run: lcov --gcov-tool gcov-15 --capture --directory 'build' --include '*/source/*' --output-file 'build/test.info'
+    - name: 'Coverage: Results'
+      run: lcov --add-tracefile 'build/base.info' --add-tracefile 'build/test.info' --output-file 'build/coverage.info'
+    - name: 'Coverage: Web Results'
+      run: genhtml --title 'FrancoisCarouge/GstKalman' --legend --output-directory 'build/coverage' 'build/coverage.info'
+    - name: Deploy
+      uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./build/coverage
+        destination_dir: ./coverage
