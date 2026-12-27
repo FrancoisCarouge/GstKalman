@@ -48,20 +48,6 @@ For more information, please refer to <https://unlicense.org> */
 //! using-declarations or namespace-alias-definition per your project
 //! guidelines.
 
-//! @namespace fcarouge::benchmark
-//!
-//! @brief Benchmark implementation.
-//!
-//! @details Supporting benchmarking code and tools supporting verifications and
-//! evaluations of the library.
-
-//! @namespace fcarouge::internal
-//!
-//! @brief Internal implementation details.
-//!
-//! @details Solely intended for this library usage. Do not rely on these
-//! details in your projects.
-
 //! @namespace fcarouge::sample
 //!
 //! @brief Examples, tutorials, demonstrators of the library.
