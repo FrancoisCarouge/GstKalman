@@ -27,6 +27,7 @@ ctest --test-dir build --verbose
 - Requires CMake ≥ 4.5 (`cmake_minimum_required(VERSION "4.5")`), a C++26 compiler, GStreamer, and oneTBB: INSTALL.md lists the Ubuntu packages. Local builds use whatever `cc`/`c++` resolve to on `$PATH` unless you pass `-DCMAKE_CXX_COMPILER=`; a distribution default such as GCC 13 is too old for C++26, so pass e.g. `-DCMAKE_CXX_COMPILER=clang++-21`.
 - Linux only for now. CI exercises `clang++-20`, `clang++-21`, `clang++-23` (Ninja) and `g++-14`, `g++-15`, `g++-16` (Unix Makefiles) on `ubuntu-26.04`, all with libstdc++, whose parallel algorithms run on oneTBB.
 - The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), at its default branch head, never an installed or pinned version: an upstream change there can break this build without any change here, which the scheduled pipeline shows. Keep `SYSTEM` on its declaration, so that the project's `-Werror` flags never apply to its headers, and `GIT_SHALLOW TRUE`, as its full history is large. To build against a local checkout, pass its absolute path: `-DFETCHCONTENT_SOURCE_DIR_FCAROUGE-KALMAN=/path/to/kalman`.
+- GStreamer is found by its pkg-config packages, read by CMake itself with `cmake_pkg_config(IMPORT ...)`: import the package of each of its libraries that a target uses, and link `PkgConfig::<package>`, which brings GLib and GObject. CMake asks the `pkg-config` program only for the directories to search, in addition to `PKG_CONFIG_PATH`. Do not use `pkg_check_modules()`: it finds GStreamer without its include directories where the `libunwind-dev` package of LLVM, a dependency of its `libc++-dev`, replaces that of the distribution.
 - The options of `source/CMakeLists.txt` undefine `NDEBUG` (`-UNDEBUG`), so the assertions of the tests and of the sample, and the calls they contain, hold in every configuration.
 - To run a single test, use CTest's `-R`/`--tests-regex`, e.g. `ctest --test-dir build -R gstkalman_kalman_average_pass --output-on-failure`.
 - To run the plugin from the build tree, point GStreamer at it, with a registry of its own rather than the user's: `GST_PLUGIN_PATH=build/source GST_REGISTRY=build/registry.bin gst-launch-1.0 videotestsrc num-buffers=10 ! video/x-raw,format=GRAY8 ! kalman p=100 r=100 ! fakesink`. `gst-inspect-1.0 kalman`, with the same variables, prints the element's properties and capabilities, and `GST_DEBUG=3` the warnings of the framework. Prefer `fakesink` or `filesink` to `autovideosink`, which opens a window.
@@ -103,7 +104,6 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 ### Other directories
 
 - `sample/` — `application.cpp`, a GStreamer application playing a video through the element. It is built, not run as a test: the path of its media is hard-coded.
-- `cmake/` — the find modules of GLib, GObject, and GStreamer.
 - `support/` — `support.cmake`, the function declaring a test, and `sanitizer/`, the ignore list of the sanitizers.
 - `documentation/` — Doxygen configuration and theme.
 

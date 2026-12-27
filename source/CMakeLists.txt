@@ -73,8 +73,7 @@ target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
   gstkalman_library
   PRIVATE
-    gstkalman gstkalman_glib gstkalman_gobject gstkalman_gstreamer
-    fcarouge-kalman::kalman TBB::tbb)
+    gstkalman PkgConfig::gstreamer-base-1.0 fcarouge-kalman::kalman TBB::tbb)
 install(
   TARGETS gstkalman_library
   EXPORT "gstkalman-target"

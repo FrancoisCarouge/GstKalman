@@ -11,6 +11,7 @@ No version is released yet. These are the changes since the development of 2022 
 - The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.
 - Requires C++26, up from C++23, and CMake 4.5, up from 3.24.
 - The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), and never uses an installed one.
+- The build finds GStreamer by its pkg-config packages: it follows `PKG_CONFIG_PATH`, and stops with a clear error without GStreamer.
 
 ### Removed
 
