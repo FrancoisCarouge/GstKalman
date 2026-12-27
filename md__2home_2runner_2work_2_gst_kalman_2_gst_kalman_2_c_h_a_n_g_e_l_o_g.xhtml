@@ -127,6 +127,7 @@ Changed</h2>
 <li>The <span class="tt">r</span> property of <span class="tt">kalman</span>, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.</li>
 <li>Requires C++26, up from C++23, and CMake 4.5, up from 3.24.</li>
 <li>The build always fetches the latest <a href="https://github.com/FrancoisCarouge/Kalman">Kalman</a>, and never uses an installed one.</li>
+<li>The build finds GStreamer by its pkg-config packages: it follows <span class="tt">PKG_CONFIG_PATH</span>, and stops with a clear error without GStreamer.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="removed"></a>
 Removed</h2>
