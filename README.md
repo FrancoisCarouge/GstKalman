@@ -86,7 +86,6 @@ Element Properties:
                         Float. Range:               0 -    3.402823e+38 Default:               1
 ```
 
-- [A GStreamer Kalman Filter Video Plugin](#a-gstreamer-kalman-filter-video-plugin-in-c)
 - [Examples](#examples)
 - [Installation](#installation)
 - [Resources](#resources)

@@ -1,0 +1,38 @@
+name: 'Deploy / Doxygen'
+
+on:
+  push:
+    branches: [ 'master' ]
+  schedule:
+  - cron: '0 0 * * */5'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+    - name: Harden Runner
+      uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
+      with:
+        egress-policy: audit
+    - name: Checkout
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: Graphviz
+      run: |
+        sudo apt-get update
+        sudo apt-get install --yes graphviz
+    - name: Doxygen
+      uses: ssciwr/doxygen-install@fd93124e8e362a6d3d5729760a200a5478a6b0e1 # v2.0.4
+    - name: Documentation
+      working-directory: documentation
+      run: doxygen Doxyfile
+    - name: Deploy
+      uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./documentation/html

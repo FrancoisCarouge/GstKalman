@@ -104,7 +104,6 @@ constexpr const gchar *capabilities{"video/x-raw"};
 
 auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
-auto gst_kalman_cast(gpointer instance) -> GstKalman *;
 void gst_kalman_class_init(gpointer klass, gpointer data);
 void gst_kalman_init(GTypeInstance *instance, gpointer klass);
 void gst_kalman_finalize(GObject *object);
@@ -250,10 +249,8 @@ void gst_kalman_finalize(GObject *object) {
   G_OBJECT_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))->finalize(object);
 }
 
-//! @brief Processes the data buffer in-place.
-//!
-//! @details Filters the frame pixels. Reset and reinitialize the filters on
-//! resolution change.
+//! @brief Filters the pixels of the frame in place, and initializes the filters
+//! again on a change of resolution.
 auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                                    GstBuffer *output) -> GstFlowReturn {
 

@@ -56,6 +56,8 @@ ctest --test-dir build --verbose
 - Dependency Review (`.github/workflows/dependency_review.yml`) rejects a pull request that adds a dependency with a known vulnerability. It knows the actions of the workflows only, not what `FetchContent` fetches nor the packages of the system.
 - Gitleaks (`.github/workflows/gitleaks.yml`) searches for secrets in the commits of a pull request and, on schedule, in the whole history. The pre-commit hook searches the staged changes only. Revoke a secret once pushed: removing it does not remove it from the history.
 - OpenSSF Scorecard (`.github/workflows/openssf_scorecard.yml`) rates the practices of the repository, on `master` only, and publishes the result. It refuses to publish that of a job with a `run` step or an action that it does not approve: leave the job as it is.
+- Doxygen (`.github/workflows/doxygen.yml`) generates the documentation, any warning failing the check, and `.github/workflows/deploy_doxygen.yml` publishes that of `master` on the [site](https://francoiscarouge.github.io/GstKalman/). Locally, run `doxygen Doxyfile` from `documentation/`, with the version that the action of the workflow installs, then open `documentation/html/index.xhtml`.
+  - Doxygen 1.18 warns that it finds no matching member for a function which is declared, then defined with a detailed description and a trailing return type: describe it by a `@brief` alone, or on its declaration.
 - CI runs the pipeline and the checks above only. The other checks of the sibling projects are not set up here yet: write code that meets them, run what you can locally, and describe a check here in the pull request that adds it.
 
 ## Architecture
