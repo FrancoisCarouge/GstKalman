@@ -111,8 +111,9 @@ void gst_pipeline_destroy(GstElement *pipeline);
   assert(gst_element_link(kalman, sink));
 
   // Attach a signal callback linking the pad to sink on pad addition.
-  assert(g_signal_connect(decoder, "pad-added", G_CALLBACK(link_pad_callback),
-                          converter));
+  const gulong handler_id{g_signal_connect(
+      decoder, "pad-added", G_CALLBACK(link_pad_callback), converter)};
+  assert(handler_id != 0 && "Failed to connect the pad callback.");
 
   // Obtain the bus of the pipeline to instrument it.
   const std::unique_ptr<GstBus, release<gst_object_unref>> bus{
