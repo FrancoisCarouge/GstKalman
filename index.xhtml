@@ -119,6 +119,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="textblock"><p><a class="anchor" id="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_r_e_a_d_m_e"></a></p>
 <p>GStreamer is a pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows. The Kalman filter is a Bayesian filter that uses multivariate Gaussians.</p>
 <p>This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms.</p>
+<p>See the <a href="https://francoiscarouge.github.io/GstKalman/index.xhtml">documentation</a> of the latest version.</p>
+<p><a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml/badge.svg" alt="Pipeline" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml/badge.svg" alt="Sanitizer" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml/badge.svg" alt="Format" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml/badge.svg" alt="ClangTidy" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml/badge.svg" alt="CppCheck" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml/badge.svg" alt="Doxygen" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml/badge.svg" alt="Valgrind" style="pointer-events: none;" class="inline"/></a> <a href="https://raw.githubusercontent.com/francoiscarouge/GstKalman/master/LICENSE.txt"><img src="https://img.shields.io/badge/License-Public%20Domain%20%F0%9F%94%97-brightgreen" alt="Public Domain" class="inline"/></a> <a href="https://francoiscarouge.github.io/GstKalman/index.xhtml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_doxygen.yml/badge.svg" alt="Deploy Doxygen" style="pointer-events: none;" class="inline"/></a> <a href="http://paypal.me/francoiscarouge"><img src="https://img.shields.io/badge/Support-Sponsor%20%F0%9F%94%97-brightgreen" alt="Sponsor" class="inline"/></a></p>
 <p>The GStreamer inspected plugin information: </p><div class="fragment"><div class="line">Plugin Details:</div>
 <div class="line">  Name                     kalman</div>
 <div class="line">  Description              A video Kalman filter plugin.</div>
@@ -143,7 +145,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="line">Plugin Details:</div>
 <div class="line">  Name                     kalman</div>
 <div class="line">  Description              A video Kalman filter plugin.</div>
-<div class="line">  Filename                 /mnt/f/Drive/Projects/cpp/gstkalman/build/source/libgstkalman.so</div>
+<div class="line">  Filename                 build/source/libgstkalman.so</div>
 <div class="line">  Version                  0.1.0</div>
 <div class="line">  License                  Unlicense</div>
 <div class="line">  Source module            kalman</div>
@@ -178,39 +180,32 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="line">    Pad Template: &#39;src&#39;</div>
 <div class="line"> </div>
 <div class="line">Element Properties:</div>
+<div class="line"> </div>
 <div class="line">  name                : The name of the object</div>
-<div class="line">                        flags: readable, writable, 0x2000</div>
+<div class="line">                        flags: readable, writable</div>
 <div class="line">                        String. Default: &quot;kalman0&quot;</div>
+<div class="line"> </div>
 <div class="line">  p                   : Initialize estimate uncertainty.</div>
 <div class="line">                        flags: readable, writable</div>
 <div class="line">                        Float. Range:               0 -    3.402823e+38 Default:               1</div>
+<div class="line"> </div>
 <div class="line">  parent              : The parent of the object</div>
-<div class="line">                        flags: readable, writable, 0x2000</div>
+<div class="line">                        flags: readable, writable</div>
 <div class="line">                        Object of type &quot;GstObject&quot;</div>
+<div class="line"> </div>
 <div class="line">  qos                 : Handle Quality-of-Service events</div>
 <div class="line">                        flags: readable, writable</div>
 <div class="line">                        Boolean. Default: false</div>
+<div class="line"> </div>
 <div class="line">  r                   : Initialize output uncertainty.</div>
 <div class="line">                        flags: readable, writable</div>
 <div class="line">                        Float. Range:               0 -    3.402823e+38 Default:               1</div>
-</div><!-- fragment --><ul>
-<li><a class="el" href="#examples" title="Examples">Examples</a></li>
-<li><a class="el" href="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation" title="installation">Installation</a></li>
-<li><a class="el" href="#resources" title="Resources">Resources</a><ul>
-<li><a class="el" href="#third-party-acknowledgement" title="Third Party Acknowledgement">Third Party Acknowledgement</a></li>
-<li><a class="el" href="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_o_r_s.xhtml#contributors" title="contributors">Contributors</a></li>
-<li><a class="el" href="#sponsors" title="Sponsors">Sponsors</a><ul>
-<li><a class="el" href="#corporations--institutions" title="Corporations &amp; Institutions">Corporations &amp; Institutions</a></li>
-<li><a class="el" href="#individuals" title="Individuals">Individuals</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><a class="el" href="#license" title="License">License</a></li>
-</ul>
-<h1 class="doxsection"><a class="anchor" id="examples"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="examples"></a>
 Examples</h1>
-<div class="fragment"><div class="line">gst-launch-1.0 uridecodebin uri=&quot;file:///path/to/roundhay_garden.mp4&quot; ! videoconvert ! kalman p=100 r=100 ! autovideosink</div>
+<p>Filter the sample video, from the directory of the <a class="el" href="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation" title="installation">installation</a> commands. GStreamer does not search the directory where the plugin is installed, so the first command points it to the build. On Ubuntu, reading this video takes the <span class="tt">gstreamer1.0-plugins-good</span> and <span class="tt">gstreamer1.0-libav</span> packages.</p>
+<div class="fragment"><div class="line">export GST_PLUGIN_PATH=&quot;$PWD/build/source&quot;</div>
+<div class="line">gst-launch-1.0 uridecodebin uri=&quot;file://$PWD/gstkalman/sample/data/roundhay_garden.mp4&quot; \</div>
+<div class="line">  ! videoconvert ! kalman p=100 r=100 ! autovideosink</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="installation-1"></a>
 Installation</h1>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
@@ -224,17 +219,27 @@ Resources</h1>
 Third Party Acknowledgement</h2>
 <p>The library is designed, developed, and tested with the help of third-party tools and services acknowledged and thanked here:</p>
 <ul>
+<li><a href="https://github.com/rhysd/actionlint">actionlint</a> for GitHub Actions workflow linting.</li>
 <li><a href="https://github.com/peaceiris/actions-gh-pages">actions-gh-pages</a> to upload the documentation to GitHub pages.</li>
+<li><a href="https://github.com/python-jsonschema/check-jsonschema">check-jsonschema</a> for workflow, Dependabot, and citation file schema validation.</li>
 <li><a href="https://clang.llvm.org">Clang</a> for compilation and code sanitizers.</li>
+<li><a href="https://clang.llvm.org/docs/ClangFormat.html">clang-format</a> for code formatting.</li>
+<li><a href="https://clang.llvm.org/extra/clang-tidy/">clang-tidy</a> for static analysis.</li>
 <li><a href="https://cmake.org">CMake</a> for build automation.</li>
-<li><a href="https://pypi.org/project/cmakelang">cmakelang</a> for pretty CMake list files.</li>
-<li><a href="https://coveralls.io">Coveralls</a> to measure <a href="https://coveralls.io/github/FrancoisCarouge/Kalman">code coverage</a>.</li>
+<li><a href="https://cmakefmt.dev">cmakefmt</a> for pretty CMake list files.</li>
+<li><a href="https://codeql.github.com">CodeQL</a> for code scanning.</li>
+<li><a href="https://github.com/codespell-project/codespell">codespell</a> for spell checking.</li>
 <li><a href="https://cppcheck.sourceforge.io">cppcheck</a> for static analysis.</li>
 <li><a href="https://doxygen.nl">Doxygen</a> for documentation generation.</li>
 <li><a href="https://github.com/jothepro/doxygen-awesome-css">Doxygen Awesome</a> for pretty documentation.</li>
 <li><a href="https://gcc.gnu.org">GCC</a> for compilation and code sanitizers.</li>
+<li><a href="https://github.com/gitleaks/gitleaks">gitleaks</a> for secret scanning.</li>
+<li><a href="https://gstreamer.freedesktop.org">GStreamer</a> for the multimedia framework.</li>
+<li><a href="https://github.com/FrancoisCarouge/Kalman">Kalman</a> for the Kalman filter.</li>
 <li><a href="http://ltp.sourceforge.net/coverage/lcov.php">lcov</a> to process coverage information.</li>
-<li><a href="https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist">MSVC</a> for compilation and code sanitizers.</li>
+<li><a href="https://github.com/uxlfoundation/oneTBB">oneTBB</a> for parallel execution.</li>
+<li><a href="https://github.com/ossf/scorecard">OpenSSF Scorecard</a> for supply-chain security assessment.</li>
+<li><a href="https://pre-commit.com">pre-commit</a> for repository hygiene hooks.</li>
 <li><a href="https://valgrind.org">Valgrind</a> to check for correct memory management.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="contributors-1"></a>
@@ -257,7 +262,7 @@ Individuals</h3>
 <p>Thanks everyone!</p>
 <h1 class="doxsection"><a class="anchor" id="license"></a>
 License</h1>
-<p><img src="http://opensource.org/trademarks/opensource/OSI-Approved-License-100x137.png" alt="" align="right" class="inline"/></p>
+<p><img src="https://opensource.org/wp-content/uploads/2006/09/OSIApproved.png" alt="Open Source Initiative Approved License" align="right" width="100" class="inline"/></p>
 <p>GStreamer Kalman Filter Video Plugin is public domain:</p>
 <p>This is free and unencumbered software released into the public domain.</p>
 <p>Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any means.</p>

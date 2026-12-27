@@ -54,10 +54,7 @@ var NAVTREE =
       [ "Prerequisite", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#prerequisite", null ],
       [ "From Repository Sources", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#from-repository-sources", null ],
       [ "Development Build &amp; Run", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#development-build--run", [
-        [ "Installation Packages", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation-packages", [
-          [ "Linux", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#linux", null ],
-          [ "Windows", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#windows", null ]
-        ] ]
+        [ "Installation Packages", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation-packages", null ]
       ] ]
     ] ],
     [ "Security Policy", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml", [

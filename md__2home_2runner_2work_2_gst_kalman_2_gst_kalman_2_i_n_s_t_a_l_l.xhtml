@@ -123,7 +123,7 @@ Prerequisite</h1>
 <div class="fragment"><div class="line">sudo apt install gstreamer1.0-plugins-base gstreamer1.0-tools libgstreamer1.0-dev libtbb-dev</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="from-repository-sources"></a>
 From Repository Sources</h1>
-<p>Install and use the library in your projects by cloning the repository, configuring, and installing the project on all platforms:</p>
+<p>Install the plugin on Linux by cloning the repository, configuring, building, and installing the project:</p>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
 <div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot;</div>
 <div class="line">cmake --build &quot;build&quot; --parallel</div>
@@ -132,18 +132,10 @@ From Repository Sources</h1>
 Development Build &amp; Run</h1>
 <h2 class="doxsection"><a class="anchor" id="installation-packages"></a>
 Installation Packages</h2>
-<h3 class="doxsection"><a class="anchor" id="linux"></a>
-Linux</h3>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
 <div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot;</div>
 <div class="line">cmake --build &quot;build&quot; --target &quot;package&quot; --parallel</div>
 <div class="line">cmake --build &quot;build&quot; --target &quot;package_source&quot; --parallel</div>
-</div><!-- fragment --><h3 class="doxsection"><a class="anchor" id="windows"></a>
-Windows</h3>
-<div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
-<div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot;</div>
-<div class="line">cmake --build &quot;build&quot; --target &quot;package&quot; --parallel --config &quot;Release&quot;</div>
-<div class="line">cmake --build &quot;build&quot; --target &quot;package_source&quot; --parallel --config &quot;Release&quot;</div>
 </div><!-- fragment --> </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
