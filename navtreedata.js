@@ -50,6 +50,7 @@ var NAVTREE =
       [ "Pull Request Merge Checklist", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pull-request-merge-checklist", null ]
     ] ],
     [ "Contributors", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_o_r_s.xhtml", null ],
+    [ "Unit Test Code Coverage", "unit_test_coverage.xhtml", null ],
     [ "Installation", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml", [
       [ "Prerequisite", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#prerequisite", null ],
       [ "From Repository Sources", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#from-repository-sources", null ],
