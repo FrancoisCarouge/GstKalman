@@ -111,6 +111,7 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
                              const GValue *value, GParamSpec *pspec);
 void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
                              GParamSpec *pspec);
+auto gst_kalman_stop(GstBaseTransform *base) -> gboolean;
 auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output)
     -> GstFlowReturn;
 
@@ -193,7 +194,9 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
   gst_element_class_add_pad_template(
       gstelement_klass, gst_static_pad_template_get(&source_template));
 
-  GST_BASE_TRANSFORM_CLASS(klass)->transform_ip =
+  auto *transform_klass{GST_BASE_TRANSFORM_CLASS(klass)};
+  transform_klass->stop = GST_DEBUG_FUNCPTR(gst_kalman_stop);
+  transform_klass->transform_ip =
       GST_DEBUG_FUNCPTR(gst_kalman_transform_in_place);
 }
 
@@ -247,6 +250,13 @@ void gst_kalman_finalize(GObject *object) {
   std::destroy_at(&gst_kalman_cast(object)->filters);
 
   G_OBJECT_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))->finalize(object);
+}
+
+//! @brief Frees the filters when the stream stops, as the next one starts anew.
+auto gst_kalman_stop(GstBaseTransform *base) -> gboolean {
+  gst_kalman_cast(base)->filters = std::vector<kalman>{};
+
+  return TRUE;
 }
 
 //! @brief Filters the pixels of the frame in place, and initializes the filters

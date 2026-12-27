@@ -26,3 +26,4 @@ No version is released yet. These are the changes since the development of 2022 
 - The `p` and `r` properties of `kalman` read back their value, rather than 0.
 - The memory of the filters is freed with the element.
 - `kalman` fails on a buffer smaller than its frame, rather than read and write past its end.
+- `kalman` stopped, then played again, starts new filters, rather than continue those of the previous stream.
