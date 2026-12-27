@@ -1,0 +1,11 @@
+<map id="/home/runner/work/GstKalman/GstKalman/test/plugin/registration.cpp" name="/home/runner/work/GstKalman/GstKalman/test/plugin/registration.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="36,5,312,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,63,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,53,70,92,68,88,135,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="87,98,165,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="164,49,143,86,140,82,159,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="189,98,258,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="188,48,210,85,205,84,186,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="281,98,358,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="213,48,286,90,280,90,212,53"/>
+</map>

@@ -1,0 +1,30 @@
+<map id="anonymous_namespace{gstkalman::cpp}::gst_kalman_init" name="anonymous_namespace{gstkalman::cpp}::gst_kalman_init">
+<area shape="rect" id="Node000001" title="Instantiates the element." alt="" coords="944,295,1123,356"/>
+<area shape="poly" id="edge20_Node000001_Node000001" title=" " alt="" coords="1068,280,1056,276,1033,273,1014,275,1001,280,994,286,993,296,989,293,990,284,998,276,1013,270,1033,268,1057,271,1073,281"/>
+<area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7ba44df34039247984f79c41fef6b5f0" title="Provides the type of the element." alt="" coords="716,340,896,402"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="931,346,897,356,896,350,926,347"/>
+<area shape="poly" id="edge19_Node000002_Node000002" title=" " alt="" coords="841,325,828,321,806,319,786,321,774,325,767,332,766,342,762,338,762,330,771,321,785,315,806,313,830,316,846,326"/>
+<area shape="rect" id="Node000003" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a27b2b0ba6191fcff11406b3222123ae7" title="Provides the element of an instance." alt="" coords="489,248,668,310"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="712,334,656,313,657,308,717,334"/>
+<area shape="poly" id="edge12_Node000003_Node000001" title=" " alt="" coords="684,283,896,302,946,311,940,311,895,307,684,288"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="613,234,601,229,579,227,559,229,546,233,540,240,539,249,534,246,535,238,543,229,558,223,579,221,603,224,619,234"/>
+<area shape="rect" id="Node000004" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252" title="Destroys the element." alt="" coords="247,29,426,91"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="549,234,503,169,473,135,439,105,424,94,424,89,443,101,477,131,507,166,555,235"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a2005b7da4040905ab49fdf8e36e86226" title="Provides the element instance data on property request." alt="" coords="247,139,426,200"/>
+<area shape="poly" id="edge9_Node000003_Node000006" title=" " alt="" coords="499,241,440,215,415,204,415,198,442,210,505,241"/>
+<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6a53fd8fd93200ec66472eced6154291" title="Update the element instance data on property change." alt="" coords="247,248,426,310"/>
+<area shape="poly" id="edge13_Node000003_Node000007" title=" " alt="" coords="471,279,428,281,427,276,476,278"/>
+<area shape="rect" id="Node000008" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228" title="Filters the pixels of the frame in place, and initializes the filters again on a change of resolution..." alt="" coords="233,357,441,419"/>
+<area shape="poly" id="edge16_Node000003_Node000008" title=" " alt="" coords="497,316,408,359,406,354,492,317"/>
+<area shape="poly" id="edge8_Node000004_Node000004" title=" " alt="" coords="374,16,361,11,337,8,316,10,302,15,295,21,294,30,289,28,291,19,299,10,315,5,337,3,362,5,379,14"/>
+<area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7c3013b1fd2a20d434a0f201002be809" title="Defines the element details." alt="" coords="5,248,185,310"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="235,101,234,105,197,139,164,177,116,249,111,246,160,174,193,135,231,101,239,97"/>
+<area shape="poly" id="edge7_Node000005_Node000002" title=" " alt="" coords="122,320,144,350,169,380,199,408,234,428,297,450,364,461,432,463,500,457,565,446,626,432,726,403,731,402,627,437,566,452,500,462,432,468,364,466,296,455,232,433,196,412,165,384,139,353,120,325"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="132,235,119,229,95,227,74,229,60,233,54,240,53,248,47,247,49,237,58,229,73,223,95,221,120,224,137,233"/>
+<area shape="poly" id="edge10_Node000006_Node000005" title=" " alt="" coords="242,208,234,215,160,250,157,245,232,210,247,205"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="374,125,361,120,337,117,316,119,302,124,295,131,294,140,289,137,291,128,299,119,315,114,337,112,362,115,379,124"/>
+<area shape="poly" id="edge14_Node000007_Node000005" title=" " alt="" coords="229,280,186,281,185,276,234,278"/>
+<area shape="poly" id="edge15_Node000007_Node000007" title=" " alt="" coords="374,234,361,229,337,227,316,229,302,233,295,240,294,249,290,247,291,237,299,229,315,223,337,221,362,224,379,233"/>
+<area shape="poly" id="edge17_Node000008_Node000005" title=" " alt="" coords="251,352,165,313,165,308,256,349"/>
+<area shape="poly" id="edge18_Node000008_Node000008" title=" " alt="" coords="374,343,361,339,337,336,316,338,302,343,295,349,294,359,290,356,291,347,299,338,315,333,337,331,362,333,379,343"/>
+</map>

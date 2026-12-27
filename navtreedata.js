@@ -25,46 +25,46 @@
 var NAVTREE =
 [
   [ "GstKalman", "index.xhtml", [
-    [ "A GStreamer Kalman Filter Video Plugin in C++", "index.xhtml", [
-      [ "Examples", "index.xhtml#autotoc_md23", null ],
-      [ "Installation", "index.xhtml#autotoc_md24", null ],
-      [ "Resources", "index.xhtml#autotoc_md25", [
-        [ "Third Party Acknowledgement", "index.xhtml#autotoc_md26", null ],
-        [ "Sponsors", "index.xhtml#autotoc_md27", [
-          [ "Corporations & Institutions", "index.xhtml#autotoc_md28", null ],
-          [ "Individuals", "index.xhtml#autotoc_md29", null ]
-        ] ]
-      ] ],
-      [ "License", "index.xhtml#autotoc_md30", null ]
+    [ "A GStreamer Kalman Filter Video Plugin", "index.xhtml", "index" ],
+    [ "Changelog", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml", [
+      [ "[Unreleased]", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#unreleased", [
+        [ "Changed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#changed", null ],
+        [ "Removed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#removed", null ],
+        [ "Fixed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#fixed", null ]
+      ] ]
     ] ],
-    [ "Contributor Covenant Code of Conduct", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml", [
-      [ "Our Pledge", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md2", null ],
-      [ "Our Standards", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md5", null ],
-      [ "Our Responsibilities", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md8", null ],
-      [ "Scope", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md9", null ],
-      [ "Enforcement", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md10", null ],
-      [ "Attribution", "md__github_workspace__c_o_d_e__o_f__c_o_n_d_u_c_t.xhtml#autotoc_md11", null ]
+    [ "Contributor Covenant Code of Conduct", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml", [
+      [ "Our Pledge", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#our-pledge", null ],
+      [ "Our Standards", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#our-standards", null ],
+      [ "Our Responsibilities", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#our-responsibilities", null ],
+      [ "Scope", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#scope", null ],
+      [ "Enforcement", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#enforcement", null ],
+      [ "Attribution", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#attribution", null ]
     ] ],
-    [ "Contributing", "md__github_workspace__c_o_n_t_r_i_b_u_t_i_n_g.xhtml", [
-      [ "Code of Conduct", "md__github_workspace__c_o_n_t_r_i_b_u_t_i_n_g.xhtml#autotoc_md3", null ],
-      [ "Reporting Bugs", "md__github_workspace__c_o_n_t_r_i_b_u_t_i_n_g.xhtml#autotoc_md4", null ],
-      [ "Requesting Features", "md__github_workspace__c_o_n_t_r_i_b_u_t_i_n_g.xhtml#autotoc_md6", null ],
-      [ "Security Policy", "md__github_workspace__c_o_n_t_r_i_b_u_t_i_n_g.xhtml#autotoc_md7", null ]
+    [ "Contributing", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml", [
+      [ "Code of Conduct", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#code-of-conduct", null ],
+      [ "Reporting Bugs", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#reporting-bugs", null ],
+      [ "Requesting Features", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#requesting-features", null ],
+      [ "Security Policy", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#security-policy", null ],
+      [ "Pre-commit Hooks", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pre-commit-hooks", null ],
+      [ "Pull Request Merge Checklist", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pull-request-merge-checklist", null ]
     ] ],
-    [ "Installation", "md__github_workspace__i_n_s_t_a_l_l.xhtml", [
-      [ "Prerequisite", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md13", null ],
-      [ "From Repository Sources", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md14", null ],
-      [ "Development Build & Run", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md15", [
-        [ "Installation Packages", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md16", [
-          [ "Linux", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md17", null ],
-          [ "Windows", "md__github_workspace__i_n_s_t_a_l_l.xhtml#autotoc_md18", null ]
+    [ "Contributors", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_o_r_s.xhtml", null ],
+    [ "Installation", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml", [
+      [ "Prerequisite", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#prerequisite", null ],
+      [ "From Repository Sources", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#from-repository-sources", null ],
+      [ "Development Build &amp; Run", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#development-build--run", [
+        [ "Installation Packages", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation-packages", [
+          [ "Linux", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#linux", null ],
+          [ "Windows", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#windows", null ]
         ] ]
       ] ]
     ] ],
-    [ "Security Policy", "md__github_workspace__s_e_c_u_r_i_t_y.xhtml", [
-      [ "Supported Versions", "md__github_workspace__s_e_c_u_r_i_t_y.xhtml#autotoc_md21", null ],
-      [ "Reporting a Vulnerability", "md__github_workspace__s_e_c_u_r_i_t_y.xhtml#autotoc_md22", null ]
+    [ "Security Policy", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml", [
+      [ "Supported Versions", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#supported-versions", null ],
+      [ "Reporting a Vulnerability", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#reporting-a-vulnerability", null ]
     ] ],
+    [ "Test List", "test.xhtml", null ],
     [ "Todo List", "todo.xhtml", null ],
     [ "Namespaces", "namespaces.xhtml", [
       [ "Namespace List", "namespaces.xhtml", "namespaces_dup" ],
@@ -72,9 +72,7 @@ var NAVTREE =
         [ "All", "namespacemembers.xhtml", null ],
         [ "Functions", "namespacemembers_func.xhtml", null ],
         [ "Variables", "namespacemembers_vars.xhtml", null ],
-        [ "Typedefs", "namespacemembers_type.xhtml", null ],
-        [ "Enumerations", "namespacemembers_enum.xhtml", null ],
-        [ "Enumerator", "namespacemembers_eval.xhtml", null ]
+        [ "Typedefs", "namespacemembers_type.xhtml", null ]
       ] ]
     ] ],
     [ "Classes", "annotated.xhtml", [
@@ -82,6 +80,7 @@ var NAVTREE =
       [ "Class Index", "classes.xhtml", null ],
       [ "Class Members", "functions.xhtml", [
         [ "All", "functions.xhtml", null ],
+        [ "Functions", "functions_func.xhtml", null ],
         [ "Variables", "functions_vars.xhtml", null ]
       ] ]
     ] ],
@@ -89,8 +88,7 @@ var NAVTREE =
       [ "File List", "files.xhtml", "files_dup" ],
       [ "File Members", "globals.xhtml", [
         [ "All", "globals.xhtml", null ],
-        [ "Functions", "globals_func.xhtml", null ],
-        [ "Variables", "globals_vars.xhtml", null ]
+        [ "Functions", "globals_func.xhtml", null ]
       ] ]
     ] ]
   ] ]
@@ -101,5 +99,6 @@ var NAVTREEINDEX =
 "annotated.xhtml"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

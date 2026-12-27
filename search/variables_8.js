@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['kind_0',['KIND',['../_l_i_c_e_n_s_e_8txt.xhtml#a206349c6c29ab1a385b7c7b8d57a2a06',1,'LICENSE.txt']]]
+  ['origin_0',['origin',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae44ae40fd620f5e7bf58e971a118d919',1,'anonymous_namespace{gstkalman.cpp}']]]
 ];

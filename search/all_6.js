@@ -1,11 +1,18 @@
 var searchData=
 [
-  ['anonymous_5fnamespace_7bapplication_2ecpp_7d_0',['anonymous_namespace{application.cpp}',['../namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml',1,'fcarouge::sample']]],
-  ['benchmark_1',['benchmark',['../namespacefcarouge_1_1benchmark.xhtml',1,'fcarouge']]],
-  ['fcarouge_2',['fcarouge',['../namespacefcarouge.xhtml',1,'']]],
-  ['filters_3',['filters',['../structanonymous__namespace_02gstkalman_8cpp_03_1_1___gst_kalman.xhtml#ab1b44cdf78e0ca9c826afff45b509181',1,'anonymous_namespace{gstkalman.cpp}::_GstKalman']]],
-  ['from_4',['FROM',['../_l_i_c_e_n_s_e_8txt.xhtml#ad60b0e989fbef624c6d9ae96f49ff8e5',1,'LICENSE.txt']]],
-  ['internal_5',['internal',['../namespacefcarouge_1_1internal.xhtml',1,'fcarouge']]],
-  ['sample_6',['sample',['../namespacefcarouge_1_1sample.xhtml',1,'fcarouge']]],
-  ['test_7',['test',['../namespacefcarouge_1_1test.xhtml',1,'fcarouge']]]
+  ['gst_5fkalman_5fcast_0',['gst_kalman_cast',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a27b2b0ba6191fcff11406b3222123ae7',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5fclass_5finit_1',['gst_kalman_class_init',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7c3013b1fd2a20d434a0f201002be809',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5ffinalize_2',['gst_kalman_finalize',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5fget_5fproperty_3',['gst_kalman_get_property',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a2005b7da4040905ab49fdf8e36e86226',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5fget_5ftype_4',['gst_kalman_get_type',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7ba44df34039247984f79c41fef6b5f0',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5finit_5',['gst_kalman_init',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5fset_5fproperty_6',['gst_kalman_set_property',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6a53fd8fd93200ec66472eced6154291',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5ftransform_5fin_5fplace_7',['gst_kalman_transform_in_place',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fpipeline_5fdestroy_8',['gst_pipeline_destroy',['../namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a5558ba9a57aa74f9a6029684b70b7cbb',1,'fcarouge::sample::anonymous_namespace{application.cpp}']]],
+  ['gst_5fplugin_5fdefine_9',['GST_PLUGIN_DEFINE',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fplugin_5fstatic_5fdeclare_10',['GST_PLUGIN_STATIC_DECLARE',['../registration_8cpp.xhtml#addc31dffc27a22a07c9d14566f95115c',1,'registration.cpp']]],
+  ['gst_5frank_5fnone_11',['GST_RANK_NONE',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a4b56ff800322fb1efe1ca19043bb50ac',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gstkalman_12',['GstKalman',['../structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gstkalman_2ecpp_13',['gstkalman.cpp',['../gstkalman_8cpp.xhtml',1,'']]],
+  ['gstreamer_20kalman_20filter_20video_20plugin_14',['A GStreamer Kalman Filter Video Plugin',['../index.xhtml',1,'']]]
 ];

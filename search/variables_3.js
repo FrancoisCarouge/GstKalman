@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['description_0',['description',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7c3272f41e32c4920e19477f93bd6f3e',1,'anonymous_namespace{gstkalman.cpp}']]]
+  ['element_0',['element',['../structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml#a5a7ee906469ba669b73c1a8f878e4b7e',1,'anonymous_namespace{gstkalman.cpp}::GstKalman']]]
 ];
