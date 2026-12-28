@@ -38,6 +38,7 @@ For more information, please refer to <https://unlicense.org> ]]
 
 add_subdirectory("install")
 add_subdirectory("kalman")
+add_subdirectory("linalg")
 add_subdirectory("plugin")
 
 find_program(GST_LAUNCH "gst-launch-1.0" REQUIRED)

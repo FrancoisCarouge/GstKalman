@@ -10,7 +10,7 @@ No version is released yet. These are the changes since the development of 2022 
 
 - The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.
 - Requires C++26, up from C++23, and CMake 4.5, up from 3.24.
-- The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), and never uses an installed one.
+- The build always fetches the latest [Kalman](https://github.com/FrancoisCarouge/Kalman), [SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra), [TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra), and [mp-units](https://github.com/mpusz/mp-units), and never uses installed ones.
 - The build finds GStreamer by its pkg-config packages: it follows `PKG_CONFIG_PATH`, and stops with a clear error without GStreamer.
 - The plugin is installed in the plugin directory of GStreamer, which finds it without `GST_PLUGIN_PATH`, rather than in `/usr/local/lib`.
 

@@ -39,5 +39,5 @@ Checks: '*,
         -zircon-*'
 CheckOptions:
   misc-const-correctness.WarnPointersAsPointers: false
-  misc-include-cleaner.IgnoreHeaders: 'glib.*;gst/.*'
+  misc-include-cleaner.IgnoreHeaders: 'fcarouge/linalg\.hpp;fcarouge/sparse\.hpp;fcarouge/sparse_linear_algebra.*;fcarouge/typed_linear_algebra.*;glib.*;gst/.*;mp-units/.*'
   modernize-use-std-numbers.DiffThreshold: '0.000001'

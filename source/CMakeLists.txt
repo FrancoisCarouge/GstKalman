@@ -36,6 +36,21 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
+add_library(gstkalman_linalg INTERFACE)
+target_sources(
+  gstkalman_linalg
+  INTERFACE
+  FILE_SET "linalg_headers"
+    TYPE "HEADERS"
+    FILES "fcarouge/kalman_mp_units.hpp" "fcarouge/kalman_sparse.hpp"
+          "fcarouge/kalman_typed_linear_algebra.hpp" "fcarouge/linalg.hpp"
+          "fcarouge/mp_units.hpp" "fcarouge/sparse.hpp")
+target_link_libraries(
+  gstkalman_linalg
+  INTERFACE
+    fcarouge-kalman::kalman fcarouge-sparse-linear-algebra::slinalg
+    fcarouge-typed-linear-algebra::tlinalg mp-units::mp-units)
+
 add_library(gstkalman_library SHARED "gstkalman.cpp")
 set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
 target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
