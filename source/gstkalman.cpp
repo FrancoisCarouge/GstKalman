@@ -68,7 +68,9 @@ using fcarouge::pixel::level;
 //! @details A GObject, GLib, GStreamer compatible element datastructure. The
 //! framework allocates it as zeroed memory, without calling its constructor nor
 //! its destructor: `gst_kalman_init` and `gst_kalman_finalize` do so for the
-//! filters, and the framework sets the properties to their default values.
+//! filters, and the framework sets the properties to their default values. The
+//! application sets the properties while the stream runs: the object's lock
+//! guards them.
 struct GstKalman {
   //! @brief The transform base class providing default support.
   GstBaseTransform element;
@@ -208,10 +210,14 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
 
   switch (auto *element{gst_kalman_cast(object)}; prop_id) {
   case property::p:
+    GST_OBJECT_LOCK(object);
     element->p = g_value_get_float(value);
+    GST_OBJECT_UNLOCK(object);
     break;
   case property::r:
+    GST_OBJECT_LOCK(object);
     element->r = g_value_get_float(value);
+    GST_OBJECT_UNLOCK(object);
     break;
   default:
     G_OBJECT_WARN_INVALID_PROPERTY_ID(object, prop_id, pspec);
@@ -226,10 +232,14 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
 
   switch (const auto *element{gst_kalman_cast(object)}; prop_id) {
   case property::p:
+    GST_OBJECT_LOCK(object);
     g_value_set_float(value, element->p);
+    GST_OBJECT_UNLOCK(object);
     break;
   case property::r:
+    GST_OBJECT_LOCK(object);
     g_value_set_float(value, element->r);
+    GST_OBJECT_UNLOCK(object);
     break;
   default:
     G_OBJECT_WARN_INVALID_PROPERTY_ID(object, prop_id, pspec);
@@ -324,13 +334,17 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   //! @todo Should this check be performed as an event, signal, or capabilities
   //! change instead of part of the transform?
   if (resolution != filters.size()) {
+    GST_OBJECT_LOCK(element);
+    const auto p{element->p * pow<2>(level)};
+    const auto r{element->r * pow<2>(level)};
+    GST_OBJECT_UNLOCK(element);
+
     //! @todo Support in-place non-default construction to avoid the secondary
     //! initialization loop?
     const fcarouge::pixel::filter initial{
         fcarouge::state{fcarouge::pixel::state{0.F * level}},
         fcarouge::output<fcarouge::pixel::state>,
-        fcarouge::estimate_uncertainty{element->p * pow<2>(level)},
-        fcarouge::output_uncertainty{element->r * pow<2>(level)}};
+        fcarouge::estimate_uncertainty{p}, fcarouge::output_uncertainty{r}};
     filters.assign(resolution, initial);
     std::transform(
         std::execution::par_unseq, std::begin(pixels), std::end(pixels),
