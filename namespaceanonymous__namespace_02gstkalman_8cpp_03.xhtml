@@ -149,6 +149,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6a53fd8fd93200ec66472eced6154291"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the element instance data on property change.  <br /></td></tr>
 <tr class="memitem:a2005b7da4040905ab49fdf8e36e86226" id="r_a2005b7da4040905ab49fdf8e36e86226"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2005b7da4040905ab49fdf8e36e86226">gst_kalman_get_property</a> (GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</td></tr>
 <tr class="memdesc:a2005b7da4040905ab49fdf8e36e86226"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides the element instance data on property request.  <br /></td></tr>
+<tr class="memitem:a82e5d4c691575b77df55fd25e347652e" id="r_a82e5d4c691575b77df55fd25e347652e"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a82e5d4c691575b77df55fd25e347652e">gst_kalman_stop</a> (GstBaseTransform *base) -&gt; gboolean</td></tr>
+<tr class="memdesc:a82e5d4c691575b77df55fd25e347652e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees the filters when the stream stops, as the next one starts anew.  <br /></td></tr>
 <tr class="memitem:acd1bc2994075c5e9f5a4d2bcfd16a228" id="r_acd1bc2994075c5e9f5a4d2bcfd16a228"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#acd1bc2994075c5e9f5a4d2bcfd16a228">gst_kalman_transform_in_place</a> (GstBaseTransform *element_base, GstBuffer *output) -&gt; GstFlowReturn</td></tr>
 <tr class="memdesc:acd1bc2994075c5e9f5a4d2bcfd16a228"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filters the pixels of the frame in place, and initializes the filters again on a change of resolution.  <br /></td></tr>
 <tr class="memitem:ae1bee63e8af95f1bd63b8fe8b3450ef8" id="r_ae1bee63e8af95f1bd63b8fe8b3450ef8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE</a> (GST_VERSION_MAJOR, GST_VERSION_MINOR, <a class="el" href="#a0954922335c187f1979ec9397004389a">kalman</a>, <a class="el" href="#a70d0f9e7039c94d78608798d46d59f14">description</a>, <a class="el" href="#a4a2b55fe2134ccc60c23ebee93125d84">initialize</a>, <a class="el" href="#a5b514427db41faf515ff2cab39952357">version</a>, <a class="el" href="#a1d8993ede513702bedd2496df37baea7">license</a>, <a class="el" href="#a54879777f51bd23b43d4e1d2c3ddcfb6">name</a>, <a class="el" href="#ae44ae40fd620f5e7bf58e971a118d919">origin</a>) GST_ELEMENT_REGISTER_DEFINE(<a class="el" href="#a0954922335c187f1979ec9397004389a">kalman</a></td></tr>
@@ -207,16 +209,16 @@ Variables</h2></td></tr>
 <p>Provides the element of an instance. </p>
 <p>The framework warns when the instance is not of the element's type. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">144</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  144</span>                                                       {</div>
-<div class="line"><span class="lineno">  145</span>  <span class="keywordflow">return</span> G_TYPE_CHECK_INSTANCE_CAST(instance, <a class="code hl_function" href="#a7ba44df34039247984f79c41fef6b5f0">gst_kalman_get_type</a>(), <a class="code hl_struct" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">GstKalman</a>);</div>
-<div class="line"><span class="lineno">  146</span>}</div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a7ba44df34039247984f79c41fef6b5f0"><div class="ttname"><a href="#a7ba44df34039247984f79c41fef6b5f0">anonymous_namespace{gstkalman.cpp}::gst_kalman_get_type</a></div><div class="ttdeci">auto gst_kalman_get_type() -&gt; GType</div><div class="ttdoc">Provides the type of the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00132">gstkalman.cpp:132</a></div></div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">145</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  145</span>                                                       {</div>
+<div class="line"><span class="lineno">  146</span>  <span class="keywordflow">return</span> G_TYPE_CHECK_INSTANCE_CAST(instance, <a class="code hl_function" href="#a7ba44df34039247984f79c41fef6b5f0">gst_kalman_get_type</a>(), <a class="code hl_struct" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">GstKalman</a>);</div>
+<div class="line"><span class="lineno">  147</span>}</div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a7ba44df34039247984f79c41fef6b5f0"><div class="ttname"><a href="#a7ba44df34039247984f79c41fef6b5f0">anonymous_namespace{gstkalman.cpp}::gst_kalman_get_type</a></div><div class="ttdeci">auto gst_kalman_get_type() -&gt; GType</div><div class="ttdoc">Provides the type of the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00133">gstkalman.cpp:133</a></div></div>
 <div class="ttc" id="astructanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman_xhtml"><div class="ttname"><a href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">anonymous_namespace{gstkalman.cpp}::GstKalman</a></div><div class="ttdoc">The GStreamer Kalman filter video plugin element datastructure.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00073">gstkalman.cpp:73</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">gst_kalman_get_type()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">gst_kalman_get_type()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00246">gst_kalman_finalize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00219">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00239">gst_kalman_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00201">gst_kalman_set_property()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00254">gst_kalman_transform_in_place()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00249">gst_kalman_finalize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00222">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00242">gst_kalman_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00204">gst_kalman_set_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00256">gst_kalman_stop()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00264">gst_kalman_transform_in_place()</a>.</p>
 <div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
@@ -254,69 +256,72 @@ Variables</h2></td></tr>
 <p>Defines the element details. </p>
 <p>Sets up the element metadata, static sink and source, in-place compute, and properties. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">152</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  152</span>                                                          {</div>
-<div class="line"><span class="lineno">  153</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
-<div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>  <span class="keyword">auto</span> *object_klass{G_OBJECT_CLASS(klass)};</div>
-<div class="line"><span class="lineno">  156</span>  object_klass-&gt;finalize = <a class="code hl_function" href="#a972c4295101cdf27a11b8735c24d8252">gst_kalman_finalize</a>;</div>
-<div class="line"><span class="lineno">  157</span>  object_klass-&gt;set_property = <a class="code hl_function" href="#a6a53fd8fd93200ec66472eced6154291">gst_kalman_set_property</a>;</div>
-<div class="line"><span class="lineno">  158</span>  object_klass-&gt;get_property = <a class="code hl_function" href="#a2005b7da4040905ab49fdf8e36e86226">gst_kalman_get_property</a>;</div>
-<div class="line"><span class="lineno">  159</span> </div>
-<div class="line"><span class="lineno">  160</span>  <span class="keyword">constexpr</span> GParamFlags described_readwrite{</div>
-<div class="line"><span class="lineno">  161</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READWRITE) |</div>
-<div class="line"><span class="lineno">  162</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_CONSTRUCT) |</div>
-<div class="line"><span class="lineno">  163</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_STATIC_STRINGS))};</div>
-<div class="line"><span class="lineno">  164</span>  <span class="keyword">constexpr</span> <span class="keyword">auto</span> max_float{std::numeric_limits&lt;float&gt;::max()};</div>
-<div class="line"><span class="lineno">  165</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  166</span>      object_klass, <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>,</div>
-<div class="line"><span class="lineno">  167</span>      g_param_spec_float(<span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;P&quot;</span>, <span class="stringliteral">&quot;Initialize estimate uncertainty.&quot;</span>, 0.,</div>
-<div class="line"><span class="lineno">  168</span>                         max_float, 1., described_readwrite));</div>
-<div class="line"><span class="lineno">  169</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  170</span>      object_klass, <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>,</div>
-<div class="line"><span class="lineno">  171</span>      g_param_spec_float(<span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;R&quot;</span>, <span class="stringliteral">&quot;Initialize output uncertainty.&quot;</span>, 0.,</div>
-<div class="line"><span class="lineno">  172</span>                         max_float, 1., described_readwrite));</div>
-<div class="line"><span class="lineno">  173</span> </div>
-<div class="line"><span class="lineno">  174</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
-<div class="line"><span class="lineno">  175</span>  gst_element_class_set_static_metadata(gstelement_klass, <a class="code hl_variable" href="#a25616ba288e73ce04c3f243229adffb0">long_name</a>,</div>
-<div class="line"><span class="lineno">  176</span>                                        <a class="code hl_variable" href="#a1095e765dd84efc922ddc472b0ac5198">classification</a>, <a class="code hl_variable" href="#a70d0f9e7039c94d78608798d46d59f14">description</a>, <a class="code hl_variable" href="#ae461282402a21c2d5b4981edafacd2fa">author</a>);</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>  GstStaticPadTemplate sink_template{</div>
-<div class="line"><span class="lineno">  179</span>      .name_template = <span class="stringliteral">&quot;sink&quot;</span>,</div>
-<div class="line"><span class="lineno">  180</span>      .direction = GstPadDirection::GST_PAD_SINK,</div>
-<div class="line"><span class="lineno">  181</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
-<div class="line"><span class="lineno">  182</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#a7055cfe18c5f0a6ad6ed87ff71218fc2">capabilities</a>),</div>
-<div class="line"><span class="lineno">  183</span>  };</div>
-<div class="line"><span class="lineno">  184</span>  gst_element_class_add_pad_template(</div>
-<div class="line"><span class="lineno">  185</span>      gstelement_klass, gst_static_pad_template_get(&amp;sink_template));</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>  GstStaticPadTemplate source_template{</div>
-<div class="line"><span class="lineno">  188</span>      .name_template = <span class="stringliteral">&quot;src&quot;</span>,</div>
-<div class="line"><span class="lineno">  189</span>      .direction = GstPadDirection::GST_PAD_SRC,</div>
-<div class="line"><span class="lineno">  190</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
-<div class="line"><span class="lineno">  191</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#a7055cfe18c5f0a6ad6ed87ff71218fc2">capabilities</a>),</div>
-<div class="line"><span class="lineno">  192</span>  };</div>
-<div class="line"><span class="lineno">  193</span>  gst_element_class_add_pad_template(</div>
-<div class="line"><span class="lineno">  194</span>      gstelement_klass, gst_static_pad_template_get(&amp;source_template));</div>
-<div class="line"><span class="lineno">  195</span> </div>
-<div class="line"><span class="lineno">  196</span>  GST_BASE_TRANSFORM_CLASS(klass)-&gt;transform_ip =</div>
-<div class="line"><span class="lineno">  197</span>      GST_DEBUG_FUNCPTR(<a class="code hl_function" href="#acd1bc2994075c5e9f5a4d2bcfd16a228">gst_kalman_transform_in_place</a>);</div>
-<div class="line"><span class="lineno">  198</span>}</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">153</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  153</span>                                                          {</div>
+<div class="line"><span class="lineno">  154</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
+<div class="line"><span class="lineno">  155</span> </div>
+<div class="line"><span class="lineno">  156</span>  <span class="keyword">auto</span> *object_klass{G_OBJECT_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  157</span>  object_klass-&gt;finalize = <a class="code hl_function" href="#a972c4295101cdf27a11b8735c24d8252">gst_kalman_finalize</a>;</div>
+<div class="line"><span class="lineno">  158</span>  object_klass-&gt;set_property = <a class="code hl_function" href="#a6a53fd8fd93200ec66472eced6154291">gst_kalman_set_property</a>;</div>
+<div class="line"><span class="lineno">  159</span>  object_klass-&gt;get_property = <a class="code hl_function" href="#a2005b7da4040905ab49fdf8e36e86226">gst_kalman_get_property</a>;</div>
+<div class="line"><span class="lineno">  160</span> </div>
+<div class="line"><span class="lineno">  161</span>  <span class="keyword">constexpr</span> GParamFlags described_readwrite{</div>
+<div class="line"><span class="lineno">  162</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READWRITE) |</div>
+<div class="line"><span class="lineno">  163</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_CONSTRUCT) |</div>
+<div class="line"><span class="lineno">  164</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_STATIC_STRINGS))};</div>
+<div class="line"><span class="lineno">  165</span>  <span class="keyword">constexpr</span> <span class="keyword">auto</span> max_float{std::numeric_limits&lt;float&gt;::max()};</div>
+<div class="line"><span class="lineno">  166</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  167</span>      object_klass, <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>,</div>
+<div class="line"><span class="lineno">  168</span>      g_param_spec_float(<span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;P&quot;</span>, <span class="stringliteral">&quot;Initialize estimate uncertainty.&quot;</span>, 0.,</div>
+<div class="line"><span class="lineno">  169</span>                         max_float, 1., described_readwrite));</div>
+<div class="line"><span class="lineno">  170</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  171</span>      object_klass, <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>,</div>
+<div class="line"><span class="lineno">  172</span>      g_param_spec_float(<span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;R&quot;</span>, <span class="stringliteral">&quot;Initialize output uncertainty.&quot;</span>, 0.,</div>
+<div class="line"><span class="lineno">  173</span>                         max_float, 1., described_readwrite));</div>
+<div class="line"><span class="lineno">  174</span> </div>
+<div class="line"><span class="lineno">  175</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  176</span>  gst_element_class_set_static_metadata(gstelement_klass, <a class="code hl_variable" href="#a25616ba288e73ce04c3f243229adffb0">long_name</a>,</div>
+<div class="line"><span class="lineno">  177</span>                                        <a class="code hl_variable" href="#a1095e765dd84efc922ddc472b0ac5198">classification</a>, <a class="code hl_variable" href="#a70d0f9e7039c94d78608798d46d59f14">description</a>, <a class="code hl_variable" href="#ae461282402a21c2d5b4981edafacd2fa">author</a>);</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>  GstStaticPadTemplate sink_template{</div>
+<div class="line"><span class="lineno">  180</span>      .name_template = <span class="stringliteral">&quot;sink&quot;</span>,</div>
+<div class="line"><span class="lineno">  181</span>      .direction = GstPadDirection::GST_PAD_SINK,</div>
+<div class="line"><span class="lineno">  182</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
+<div class="line"><span class="lineno">  183</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#a7055cfe18c5f0a6ad6ed87ff71218fc2">capabilities</a>),</div>
+<div class="line"><span class="lineno">  184</span>  };</div>
+<div class="line"><span class="lineno">  185</span>  gst_element_class_add_pad_template(</div>
+<div class="line"><span class="lineno">  186</span>      gstelement_klass, gst_static_pad_template_get(&amp;sink_template));</div>
+<div class="line"><span class="lineno">  187</span> </div>
+<div class="line"><span class="lineno">  188</span>  GstStaticPadTemplate source_template{</div>
+<div class="line"><span class="lineno">  189</span>      .name_template = <span class="stringliteral">&quot;src&quot;</span>,</div>
+<div class="line"><span class="lineno">  190</span>      .direction = GstPadDirection::GST_PAD_SRC,</div>
+<div class="line"><span class="lineno">  191</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
+<div class="line"><span class="lineno">  192</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#a7055cfe18c5f0a6ad6ed87ff71218fc2">capabilities</a>),</div>
+<div class="line"><span class="lineno">  193</span>  };</div>
+<div class="line"><span class="lineno">  194</span>  gst_element_class_add_pad_template(</div>
+<div class="line"><span class="lineno">  195</span>      gstelement_klass, gst_static_pad_template_get(&amp;source_template));</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>  <span class="keyword">auto</span> *transform_klass{GST_BASE_TRANSFORM_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  198</span>  transform_klass-&gt;stop = GST_DEBUG_FUNCPTR(<a class="code hl_function" href="#a82e5d4c691575b77df55fd25e347652e">gst_kalman_stop</a>);</div>
+<div class="line"><span class="lineno">  199</span>  transform_klass-&gt;transform_ip =</div>
+<div class="line"><span class="lineno">  200</span>      GST_DEBUG_FUNCPTR(<a class="code hl_function" href="#acd1bc2994075c5e9f5a4d2bcfd16a228">gst_kalman_transform_in_place</a>);</div>
+<div class="line"><span class="lineno">  201</span>}</div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property_xhtml_a0449090e5f69497cb69941af1630a085"><div class="ttname"><a href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">anonymous_namespace{gstkalman.cpp}::property::p</a></div><div class="ttdeci">constexpr guint p</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00091">gstkalman.cpp:91</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property_xhtml_aa05155d70561e7f75c5c10386a67145b"><div class="ttname"><a href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">anonymous_namespace{gstkalman.cpp}::property::r</a></div><div class="ttdeci">constexpr guint r</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00092">gstkalman.cpp:92</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a1095e765dd84efc922ddc472b0ac5198"><div class="ttname"><a href="#a1095e765dd84efc922ddc472b0ac5198">anonymous_namespace{gstkalman.cpp}::classification</a></div><div class="ttdeci">constexpr const gchar * classification</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00096">gstkalman.cpp:96</a></div></div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a2005b7da4040905ab49fdf8e36e86226"><div class="ttname"><a href="#a2005b7da4040905ab49fdf8e36e86226">anonymous_namespace{gstkalman.cpp}::gst_kalman_get_property</a></div><div class="ttdeci">void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Provides the element instance data on property request.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00219">gstkalman.cpp:219</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a2005b7da4040905ab49fdf8e36e86226"><div class="ttname"><a href="#a2005b7da4040905ab49fdf8e36e86226">anonymous_namespace{gstkalman.cpp}::gst_kalman_get_property</a></div><div class="ttdeci">void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Provides the element instance data on property request.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00222">gstkalman.cpp:222</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a25616ba288e73ce04c3f243229adffb0"><div class="ttname"><a href="#a25616ba288e73ce04c3f243229adffb0">anonymous_namespace{gstkalman.cpp}::long_name</a></div><div class="ttdeci">constexpr const gchar * long_name</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00097">gstkalman.cpp:97</a></div></div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a6a53fd8fd93200ec66472eced6154291"><div class="ttname"><a href="#a6a53fd8fd93200ec66472eced6154291">anonymous_namespace{gstkalman.cpp}::gst_kalman_set_property</a></div><div class="ttdeci">void gst_kalman_set_property(GObject *object, guint prop_id, const GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Update the element instance data on property change.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00201">gstkalman.cpp:201</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a6a53fd8fd93200ec66472eced6154291"><div class="ttname"><a href="#a6a53fd8fd93200ec66472eced6154291">anonymous_namespace{gstkalman.cpp}::gst_kalman_set_property</a></div><div class="ttdeci">void gst_kalman_set_property(GObject *object, guint prop_id, const GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Update the element instance data on property change.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00204">gstkalman.cpp:204</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a7055cfe18c5f0a6ad6ed87ff71218fc2"><div class="ttname"><a href="#a7055cfe18c5f0a6ad6ed87ff71218fc2">anonymous_namespace{gstkalman.cpp}::capabilities</a></div><div class="ttdeci">constexpr const gchar * capabilities</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00103">gstkalman.cpp:103</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a70d0f9e7039c94d78608798d46d59f14"><div class="ttname"><a href="#a70d0f9e7039c94d78608798d46d59f14">anonymous_namespace{gstkalman.cpp}::description</a></div><div class="ttdeci">constexpr const gchar * description</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00098">gstkalman.cpp:98</a></div></div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a972c4295101cdf27a11b8735c24d8252"><div class="ttname"><a href="#a972c4295101cdf27a11b8735c24d8252">anonymous_namespace{gstkalman.cpp}::gst_kalman_finalize</a></div><div class="ttdeci">void gst_kalman_finalize(GObject *object)</div><div class="ttdoc">Destroys the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00246">gstkalman.cpp:246</a></div></div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_acd1bc2994075c5e9f5a4d2bcfd16a228"><div class="ttname"><a href="#acd1bc2994075c5e9f5a4d2bcfd16a228">anonymous_namespace{gstkalman.cpp}::gst_kalman_transform_in_place</a></div><div class="ttdeci">auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output) -&gt; GstFlowReturn</div><div class="ttdoc">Filters the pixels of the frame in place, and initializes the filters again on a change of resolution...</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00254">gstkalman.cpp:254</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a82e5d4c691575b77df55fd25e347652e"><div class="ttname"><a href="#a82e5d4c691575b77df55fd25e347652e">anonymous_namespace{gstkalman.cpp}::gst_kalman_stop</a></div><div class="ttdeci">auto gst_kalman_stop(GstBaseTransform *base) -&gt; gboolean</div><div class="ttdoc">Frees the filters when the stream stops, as the next one starts anew.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00256">gstkalman.cpp:256</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a972c4295101cdf27a11b8735c24d8252"><div class="ttname"><a href="#a972c4295101cdf27a11b8735c24d8252">anonymous_namespace{gstkalman.cpp}::gst_kalman_finalize</a></div><div class="ttdeci">void gst_kalman_finalize(GObject *object)</div><div class="ttdoc">Destroys the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00249">gstkalman.cpp:249</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_acd1bc2994075c5e9f5a4d2bcfd16a228"><div class="ttname"><a href="#acd1bc2994075c5e9f5a4d2bcfd16a228">anonymous_namespace{gstkalman.cpp}::gst_kalman_transform_in_place</a></div><div class="ttdeci">auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output) -&gt; GstFlowReturn</div><div class="ttdoc">Filters the pixels of the frame in place, and initializes the filters again on a change of resolution...</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00264">gstkalman.cpp:264</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_ae461282402a21c2d5b4981edafacd2fa"><div class="ttname"><a href="#ae461282402a21c2d5b4981edafacd2fa">anonymous_namespace{gstkalman.cpp}::author</a></div><div class="ttdeci">constexpr const gchar * author</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00101">gstkalman.cpp:101</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00101">author</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00103">capabilities</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00096">classification</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">description</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00246">gst_kalman_finalize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00219">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00201">gst_kalman_set_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00254">gst_kalman_transform_in_place()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00097">long_name</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00101">author</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00103">capabilities</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00096">classification</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">description</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00249">gst_kalman_finalize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00222">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00204">gst_kalman_set_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00256">gst_kalman_stop()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00264">gst_kalman_transform_in_place()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00097">long_name</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">gst_kalman_get_type()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">gst_kalman_get_type()</a>.</p>
 <div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary">
 </div>
@@ -349,22 +354,22 @@ Variables</h2></td></tr>
 
 <p>Destroys the element. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00246">246</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  246</span>                                          {</div>
-<div class="line"><span class="lineno">  247</span>  std::destroy_at(&amp;<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)-&gt;filters);</div>
-<div class="line"><span class="lineno">  248</span> </div>
-<div class="line"><span class="lineno">  249</span>  G_OBJECT_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))-&gt;finalize(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  250</span>}</div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a27b2b0ba6191fcff11406b3222123ae7"><div class="ttname"><a href="#a27b2b0ba6191fcff11406b3222123ae7">anonymous_namespace{gstkalman.cpp}::gst_kalman_cast</a></div><div class="ttdeci">auto gst_kalman_cast(gpointer instance) -&gt; GstKalman *</div><div class="ttdoc">Provides the element of an instance.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00144">gstkalman.cpp:144</a></div></div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00249">249</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  249</span>                                          {</div>
+<div class="line"><span class="lineno">  250</span>  std::destroy_at(&amp;<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)-&gt;filters);</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>  G_OBJECT_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))-&gt;finalize(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  253</span>}</div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a27b2b0ba6191fcff11406b3222123ae7"><div class="ttname"><a href="#a27b2b0ba6191fcff11406b3222123ae7">anonymous_namespace{gstkalman.cpp}::gst_kalman_cast</a></div><div class="ttdeci">auto gst_kalman_cast(gpointer instance) -&gt; GstKalman *</div><div class="ttdoc">Provides the element of an instance.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00145">gstkalman.cpp:145</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00246">gst_kalman_finalize()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00249">gst_kalman_finalize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00246">gst_kalman_finalize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00249">gst_kalman_finalize()</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary">
 </div>
 <div id="dynsection-4-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a972c4295101cdf27a11b8735c24d8252_cgraph.svg" width="100%" height="586"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a972c4295101cdf27a11b8735c24d8252_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div id="dynsection-5" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-5-summary" class="dynsummary">
@@ -406,31 +411,31 @@ Variables</h2></td></tr>
 
 <p>Provides the element instance data on property request. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00219">219</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  220</span>                                                {</div>
-<div class="line"><span class="lineno">  221</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>  <span class="keywordflow">switch</span> (<span class="keyword">const</span> <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
-<div class="line"><span class="lineno">  224</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>:</div>
-<div class="line"><span class="lineno">  225</span>    g_value_set_float(value, element-&gt;p);</div>
-<div class="line"><span class="lineno">  226</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  227</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>:</div>
-<div class="line"><span class="lineno">  228</span>    g_value_set_float(value, element-&gt;r);</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00222">222</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>                                                {</div>
+<div class="line"><span class="lineno">  224</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>  <span class="keywordflow">switch</span> (<span class="keyword">const</span> <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
+<div class="line"><span class="lineno">  227</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>:</div>
+<div class="line"><span class="lineno">  228</span>    g_value_set_float(value, element-&gt;p);</div>
 <div class="line"><span class="lineno">  229</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  230</span>  <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  231</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  230</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>:</div>
+<div class="line"><span class="lineno">  231</span>    g_value_set_float(value, element-&gt;r);</div>
 <div class="line"><span class="lineno">  232</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  233</span>  }</div>
-<div class="line"><span class="lineno">  234</span>}</div>
+<div class="line"><span class="lineno">  233</span>  <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  234</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  235</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  236</span>  }</div>
+<div class="line"><span class="lineno">  237</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00219">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00222">gst_kalman_get_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00219">gst_kalman_get_property()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00222">gst_kalman_get_property()</a>.</p>
 <div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary">
 </div>
 <div id="dynsection-6-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a2005b7da4040905ab49fdf8e36e86226_cgraph.svg" width="100%" height="586"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a2005b7da4040905ab49fdf8e36e86226_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div id="dynsection-7" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-7-summary" class="dynsummary">
@@ -459,21 +464,21 @@ Variables</h2></td></tr>
 <p>Provides the type of the element. </p>
 <p>The first call registers the type in the framework: a final class derived from the base transform element. The element adds nothing to the class of its parent. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">132</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  132</span>                                    {</div>
-<div class="line"><span class="lineno">  133</span>  <span class="keyword">static</span> <span class="keyword">const</span> GType type{g_type_register_static_simple(</div>
-<div class="line"><span class="lineno">  134</span>      GST_TYPE_BASE_TRANSFORM, <span class="stringliteral">&quot;GstKalman&quot;</span>, <span class="keyword">sizeof</span>(GstBaseTransformClass),</div>
-<div class="line"><span class="lineno">  135</span>      <a class="code hl_function" href="#a7c3013b1fd2a20d434a0f201002be809">gst_kalman_class_init</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">GstKalman</a>), <a class="code hl_function" href="#a6f9f38a832485d45d37ed3c0e0870af8">gst_kalman_init</a>,</div>
-<div class="line"><span class="lineno">  136</span>      G_TYPE_FLAG_FINAL)};</div>
-<div class="line"><span class="lineno">  137</span> </div>
-<div class="line"><span class="lineno">  138</span>  <span class="keywordflow">return</span> type;</div>
-<div class="line"><span class="lineno">  139</span>}</div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a6f9f38a832485d45d37ed3c0e0870af8"><div class="ttname"><a href="#a6f9f38a832485d45d37ed3c0e0870af8">anonymous_namespace{gstkalman.cpp}::gst_kalman_init</a></div><div class="ttdeci">void gst_kalman_init(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Instantiates the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00239">gstkalman.cpp:239</a></div></div>
-<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a7c3013b1fd2a20d434a0f201002be809"><div class="ttname"><a href="#a7c3013b1fd2a20d434a0f201002be809">anonymous_namespace{gstkalman.cpp}::gst_kalman_class_init</a></div><div class="ttdeci">void gst_kalman_class_init(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the element details.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00152">gstkalman.cpp:152</a></div></div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">133</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  133</span>                                    {</div>
+<div class="line"><span class="lineno">  134</span>  <span class="keyword">static</span> <span class="keyword">const</span> GType type{g_type_register_static_simple(</div>
+<div class="line"><span class="lineno">  135</span>      GST_TYPE_BASE_TRANSFORM, <span class="stringliteral">&quot;GstKalman&quot;</span>, <span class="keyword">sizeof</span>(GstBaseTransformClass),</div>
+<div class="line"><span class="lineno">  136</span>      <a class="code hl_function" href="#a7c3013b1fd2a20d434a0f201002be809">gst_kalman_class_init</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">GstKalman</a>), <a class="code hl_function" href="#a6f9f38a832485d45d37ed3c0e0870af8">gst_kalman_init</a>,</div>
+<div class="line"><span class="lineno">  137</span>      G_TYPE_FLAG_FINAL)};</div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>  <span class="keywordflow">return</span> type;</div>
+<div class="line"><span class="lineno">  140</span>}</div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a6f9f38a832485d45d37ed3c0e0870af8"><div class="ttname"><a href="#a6f9f38a832485d45d37ed3c0e0870af8">anonymous_namespace{gstkalman.cpp}::gst_kalman_init</a></div><div class="ttdeci">void gst_kalman_init(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Instantiates the element.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00242">gstkalman.cpp:242</a></div></div>
+<div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a7c3013b1fd2a20d434a0f201002be809"><div class="ttname"><a href="#a7c3013b1fd2a20d434a0f201002be809">anonymous_namespace{gstkalman.cpp}::gst_kalman_class_init</a></div><div class="ttdeci">void gst_kalman_class_init(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the element details.</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00153">gstkalman.cpp:153</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">gst_kalman_get_type()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00239">gst_kalman_init()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">gst_kalman_get_type()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00242">gst_kalman_init()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">gst_kalman_get_type()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">gst_kalman_get_type()</a>.</p>
 <div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary">
 </div>
@@ -511,16 +516,16 @@ Variables</h2></td></tr>
 <p>Instantiates the element. </p>
 <p>The framework sets the properties to their default values next. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00239">239</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  239</span>                                                              {</div>
-<div class="line"><span class="lineno">  240</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(klass);</div>
-<div class="line"><span class="lineno">  241</span> </div>
-<div class="line"><span class="lineno">  242</span>  std::construct_at(&amp;<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(instance)-&gt;filters);</div>
-<div class="line"><span class="lineno">  243</span>}</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00242">242</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  242</span>                                                              {</div>
+<div class="line"><span class="lineno">  243</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(klass);</div>
+<div class="line"><span class="lineno">  244</span> </div>
+<div class="line"><span class="lineno">  245</span>  std::construct_at(&amp;<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(instance)-&gt;filters);</div>
+<div class="line"><span class="lineno">  246</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00239">gst_kalman_init()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00242">gst_kalman_init()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00132">gst_kalman_get_type()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00239">gst_kalman_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00133">gst_kalman_get_type()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00242">gst_kalman_init()</a>.</p>
 <div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary">
 </div>
@@ -567,37 +572,79 @@ Variables</h2></td></tr>
 
 <p>Update the element instance data on property change. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00201">201</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  202</span>                                                                     {</div>
-<div class="line"><span class="lineno">  203</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
-<div class="line"><span class="lineno">  204</span> </div>
-<div class="line"><span class="lineno">  205</span>  <span class="keywordflow">switch</span> (<span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
-<div class="line"><span class="lineno">  206</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>:</div>
-<div class="line"><span class="lineno">  207</span>    element-&gt;p = g_value_get_float(value);</div>
-<div class="line"><span class="lineno">  208</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  209</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>:</div>
-<div class="line"><span class="lineno">  210</span>    element-&gt;r = g_value_get_float(value);</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00204">204</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  205</span>                                                                     {</div>
+<div class="line"><span class="lineno">  206</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>  <span class="keywordflow">switch</span> (<span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
+<div class="line"><span class="lineno">  209</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085">property::p</a>:</div>
+<div class="line"><span class="lineno">  210</span>    element-&gt;p = g_value_get_float(value);</div>
 <div class="line"><span class="lineno">  211</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  212</span>  <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  213</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  212</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b">property::r</a>:</div>
+<div class="line"><span class="lineno">  213</span>    element-&gt;r = g_value_get_float(value);</div>
 <div class="line"><span class="lineno">  214</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  215</span>  }</div>
-<div class="line"><span class="lineno">  216</span>}</div>
+<div class="line"><span class="lineno">  215</span>  <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  216</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  217</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  218</span>  }</div>
+<div class="line"><span class="lineno">  219</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00201">gst_kalman_set_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00204">gst_kalman_set_property()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00091">anonymous_namespace{gstkalman.cpp}::property::p</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">anonymous_namespace{gstkalman.cpp}::property::r</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00201">gst_kalman_set_property()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00204">gst_kalman_set_property()</a>.</p>
 <div id="dynsection-12" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary">
 </div>
 <div id="dynsection-12-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a6a53fd8fd93200ec66472eced6154291_cgraph.svg" width="100%" height="586"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a6a53fd8fd93200ec66472eced6154291_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div id="dynsection-13" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
 <div id="dynsection-13-summary" class="dynsummary">
 </div>
 <div id="dynsection-13-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a6a53fd8fd93200ec66472eced6154291_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a82e5d4c691575b77df55fd25e347652e" name="a82e5d4c691575b77df55fd25e347652e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82e5d4c691575b77df55fd25e347652e">&#9670;&#160;</a></span>gst_kalman_stop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto anonymous_namespace{gstkalman.cpp}::gst_kalman_stop </td>
+          <td>(</td>
+          <td class="paramtype">GstBaseTransform *</td>          <td class="paramname"><span class="paramname"><em>base</em></span></td><td>)</td>
+          <td> -&gt; gboolean</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Frees the filters when the stream stops, as the next one starts anew. </p>
+
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00256">256</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  256</span>                                                         {</div>
+<div class="line"><span class="lineno">  257</span>  <a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(base)-&gt;filters = std::vector&lt;kalman&gt;{};</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>  <span class="keywordflow">return</span> TRUE;</div>
+<div class="line"><span class="lineno">  260</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00256">gst_kalman_stop()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00256">gst_kalman_stop()</a>.</p>
+<div id="dynsection-14" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-14-summary" class="dynsummary">
+</div>
+<div id="dynsection-14-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a82e5d4c691575b77df55fd25e347652e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div id="dynsection-15" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-15-summary" class="dynsummary">
+</div>
+<div id="dynsection-15-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a82e5d4c691575b77df55fd25e347652e_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -629,89 +676,89 @@ Variables</h2></td></tr>
 <dl class="todo"><dt><b><a class="el" href="todo.xhtml#_todo000005">Todo</a></b></dt><dd>Support in-place non-default construction to avoid the secondary initialization loop? </dd></dl>
 <dl class="todo"><dt><b><a class="el" href="todo.xhtml#_todo000006">Todo</a></b></dt><dd>Use the timestamp of the frame if available? </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00254">254</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  255</span>                                                                       {</div>
-<div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>  <span class="keywordflow">if</span> (GST_CLOCK_TIME_IS_VALID(GST_BUFFER_TIMESTAMP(output))) {</div>
-<div class="line"><span class="lineno">  258</span>    gst_object_sync_values(GST_OBJECT(element_base),</div>
-<div class="line"><span class="lineno">  259</span>                           GST_BUFFER_TIMESTAMP(output));</div>
-<div class="line"><span class="lineno">  260</span>  }</div>
-<div class="line"><span class="lineno">  261</span> </div>
-<div class="line"><span class="lineno">  262</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, release&lt;gst_caps_unref&gt;&gt; source_capabilities{</div>
-<div class="line"><span class="lineno">  263</span>      gst_pad_get_current_caps(element_base-&gt;srcpad)};</div>
-<div class="line"><span class="lineno">  264</span>  g_return_val_if_fail(source_capabilities.get(), GST_FLOW_ERROR);</div>
-<div class="line"><span class="lineno">  265</span> </div>
-<div class="line"><span class="lineno">  266</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *source_data{gst_caps_get_structure(source_capabilities.get(), 0)};</div>
-<div class="line"><span class="lineno">  267</span>  g_return_val_if_fail(source_data, GST_FLOW_ERROR);</div>
-<div class="line"><span class="lineno">  268</span> </div>
-<div class="line"><span class="lineno">  269</span>  gint width{0};</div>
-<div class="line"><span class="lineno">  270</span>  g_return_val_if_fail(gst_structure_get_int(source_data, <span class="stringliteral">&quot;width&quot;</span>, &amp;width),</div>
-<div class="line"><span class="lineno">  271</span>                       GST_FLOW_ERROR);</div>
-<div class="line"><span class="lineno">  272</span> </div>
-<div class="line"><span class="lineno">  273</span>  gint height{0};</div>
-<div class="line"><span class="lineno">  274</span>  g_return_val_if_fail(gst_structure_get_int(source_data, <span class="stringliteral">&quot;height&quot;</span>, &amp;height),</div>
-<div class="line"><span class="lineno">  275</span>                       GST_FLOW_ERROR);</div>
-<div class="line"><span class="lineno">  276</span> </div>
-<div class="line"><span class="lineno">  277</span>  <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(element_base)};</div>
-<div class="line"><span class="lineno">  278</span>  <span class="keyword">auto</span> &amp;filters{element-&gt;filters};</div>
-<div class="line"><span class="lineno">  279</span>  <span class="keyword">const</span> std::size_t resolution{<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(width * height)};</div>
-<div class="line"><span class="lineno">  280</span> </div>
-<div class="line"><span class="lineno">  281</span>  GstMapInfo <a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>;</div>
-<div class="line"><span class="lineno">  282</span>  <span class="keywordflow">if</span> (gst_buffer_map(output, &amp;map, GST_MAP_READWRITE) == FALSE) {</div>
-<div class="line"><span class="lineno">  283</span>    <span class="keywordflow">return</span> GST_FLOW_ERROR;</div>
-<div class="line"><span class="lineno">  284</span>  }</div>
-<div class="line"><span class="lineno">  285</span>  <span class="keyword">const</span> <span class="keyword">auto</span> unmap{</div>
-<div class="line"><span class="lineno">  286</span>      [&amp;<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>](GstBuffer *buffer) -&gt; <span class="keywordtype">void</span> { gst_buffer_unmap(buffer, &amp;map); }};</div>
-<div class="line"><span class="lineno">  287</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstBuffer, <span class="keyword">decltype</span>(unmap)&gt; mapping{output, unmap};</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>  <span class="comment">// The framework does not verify that the buffer holds a complete frame.</span></div>
-<div class="line"><span class="lineno">  290</span>  <span class="keywordflow">if</span> (<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>.size &lt; resolution) {</div>
-<div class="line"><span class="lineno">  291</span>    <span class="keywordflow">return</span> GST_FLOW_ERROR;</div>
-<div class="line"><span class="lineno">  292</span>  }</div>
-<div class="line"><span class="lineno">  293</span></div>
-<div class="line"><span class="lineno">  295</span>  <span class="keyword">const</span> std::span pixels{<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>.data, resolution};</div>
-<div class="line"><span class="lineno">  296</span></div>
-<div class="line"><span class="lineno">  301</span>  <span class="keywordflow">if</span> (resolution != filters.size()) {</div>
-<div class="line"><span class="lineno">  304</span>    filters.assign(resolution,</div>
-<div class="line"><span class="lineno">  305</span>                   <a class="code hl_typedef" href="#a0954922335c187f1979ec9397004389a">kalman</a>{fcarouge::state{0.F}, fcarouge::output&lt;float&gt;,</div>
-<div class="line"><span class="lineno">  306</span>                          fcarouge::estimate_uncertainty{element-&gt;p},</div>
-<div class="line"><span class="lineno">  307</span>                          fcarouge::output_uncertainty{element-&gt;r}});</div>
-<div class="line"><span class="lineno">  308</span>    std::transform(</div>
-<div class="line"><span class="lineno">  309</span>        std::execution::par_unseq, std::begin(pixels), std::end(pixels),</div>
-<div class="line"><span class="lineno">  310</span>        std::begin(filters), std::begin(pixels),</div>
-<div class="line"><span class="lineno">  311</span>        []&lt;<span class="keyword">typename</span> Pixel&gt;(<span class="keyword">const</span> Pixel &amp;pixel, <span class="keyword">auto</span> &amp;filter) -&gt; Pixel {</div>
-<div class="line"><span class="lineno">  312</span>          filter.x(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(pixel));</div>
-<div class="line"><span class="lineno">  313</span>          <span class="keywordflow">return</span> pixel;</div>
-<div class="line"><span class="lineno">  314</span>        });</div>
-<div class="line"><span class="lineno">  315</span>  } <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  317</span>    std::transform(</div>
-<div class="line"><span class="lineno">  318</span>        std::execution::par_unseq, std::begin(pixels), std::end(pixels),</div>
-<div class="line"><span class="lineno">  319</span>        std::begin(filters), std::begin(pixels),</div>
-<div class="line"><span class="lineno">  320</span>        []&lt;<span class="keyword">typename</span> Pixel&gt;(<span class="keyword">const</span> Pixel &amp;pixel, <span class="keyword">auto</span> &amp;filter) -&gt; Pixel {</div>
-<div class="line"><span class="lineno">  321</span>          filter.update(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(pixel));</div>
-<div class="line"><span class="lineno">  322</span>          <span class="keyword">using </span>limit = std::numeric_limits&lt;Pixel&gt;;</div>
-<div class="line"><span class="lineno">  323</span>          <span class="keywordflow">return</span> std::clamp&lt;Pixel&gt;(filter.x(), limit::min(), limit::max());</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00264">264</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  265</span>                                                                       {</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>  <span class="keywordflow">if</span> (GST_CLOCK_TIME_IS_VALID(GST_BUFFER_TIMESTAMP(output))) {</div>
+<div class="line"><span class="lineno">  268</span>    gst_object_sync_values(GST_OBJECT(element_base),</div>
+<div class="line"><span class="lineno">  269</span>                           GST_BUFFER_TIMESTAMP(output));</div>
+<div class="line"><span class="lineno">  270</span>  }</div>
+<div class="line"><span class="lineno">  271</span> </div>
+<div class="line"><span class="lineno">  272</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, release&lt;gst_caps_unref&gt;&gt; source_capabilities{</div>
+<div class="line"><span class="lineno">  273</span>      gst_pad_get_current_caps(element_base-&gt;srcpad)};</div>
+<div class="line"><span class="lineno">  274</span>  g_return_val_if_fail(source_capabilities.get(), GST_FLOW_ERROR);</div>
+<div class="line"><span class="lineno">  275</span> </div>
+<div class="line"><span class="lineno">  276</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *source_data{gst_caps_get_structure(source_capabilities.get(), 0)};</div>
+<div class="line"><span class="lineno">  277</span>  g_return_val_if_fail(source_data, GST_FLOW_ERROR);</div>
+<div class="line"><span class="lineno">  278</span> </div>
+<div class="line"><span class="lineno">  279</span>  gint width{0};</div>
+<div class="line"><span class="lineno">  280</span>  g_return_val_if_fail(gst_structure_get_int(source_data, <span class="stringliteral">&quot;width&quot;</span>, &amp;width),</div>
+<div class="line"><span class="lineno">  281</span>                       GST_FLOW_ERROR);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>  gint height{0};</div>
+<div class="line"><span class="lineno">  284</span>  g_return_val_if_fail(gst_structure_get_int(source_data, <span class="stringliteral">&quot;height&quot;</span>, &amp;height),</div>
+<div class="line"><span class="lineno">  285</span>                       GST_FLOW_ERROR);</div>
+<div class="line"><span class="lineno">  286</span> </div>
+<div class="line"><span class="lineno">  287</span>  <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a27b2b0ba6191fcff11406b3222123ae7">gst_kalman_cast</a>(element_base)};</div>
+<div class="line"><span class="lineno">  288</span>  <span class="keyword">auto</span> &amp;filters{element-&gt;filters};</div>
+<div class="line"><span class="lineno">  289</span>  <span class="keyword">const</span> std::size_t resolution{<span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(width * height)};</div>
+<div class="line"><span class="lineno">  290</span> </div>
+<div class="line"><span class="lineno">  291</span>  GstMapInfo <a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>;</div>
+<div class="line"><span class="lineno">  292</span>  <span class="keywordflow">if</span> (gst_buffer_map(output, &amp;map, GST_MAP_READWRITE) == FALSE) {</div>
+<div class="line"><span class="lineno">  293</span>    <span class="keywordflow">return</span> GST_FLOW_ERROR;</div>
+<div class="line"><span class="lineno">  294</span>  }</div>
+<div class="line"><span class="lineno">  295</span>  <span class="keyword">const</span> <span class="keyword">auto</span> unmap{</div>
+<div class="line"><span class="lineno">  296</span>      [&amp;<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>](GstBuffer *buffer) -&gt; <span class="keywordtype">void</span> { gst_buffer_unmap(buffer, &amp;map); }};</div>
+<div class="line"><span class="lineno">  297</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstBuffer, <span class="keyword">decltype</span>(unmap)&gt; mapping{output, unmap};</div>
+<div class="line"><span class="lineno">  298</span> </div>
+<div class="line"><span class="lineno">  299</span>  <span class="comment">// The framework does not verify that the buffer holds a complete frame.</span></div>
+<div class="line"><span class="lineno">  300</span>  <span class="keywordflow">if</span> (<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>.size &lt; resolution) {</div>
+<div class="line"><span class="lineno">  301</span>    <span class="keywordflow">return</span> GST_FLOW_ERROR;</div>
+<div class="line"><span class="lineno">  302</span>  }</div>
+<div class="line"><span class="lineno">  303</span></div>
+<div class="line"><span class="lineno">  305</span>  <span class="keyword">const</span> std::span pixels{<a class="code hl_function" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">map</a>.data, resolution};</div>
+<div class="line"><span class="lineno">  306</span></div>
+<div class="line"><span class="lineno">  311</span>  <span class="keywordflow">if</span> (resolution != filters.size()) {</div>
+<div class="line"><span class="lineno">  314</span>    filters.assign(resolution,</div>
+<div class="line"><span class="lineno">  315</span>                   <a class="code hl_typedef" href="#a0954922335c187f1979ec9397004389a">kalman</a>{fcarouge::state{0.F}, fcarouge::output&lt;float&gt;,</div>
+<div class="line"><span class="lineno">  316</span>                          fcarouge::estimate_uncertainty{element-&gt;p},</div>
+<div class="line"><span class="lineno">  317</span>                          fcarouge::output_uncertainty{element-&gt;r}});</div>
+<div class="line"><span class="lineno">  318</span>    std::transform(</div>
+<div class="line"><span class="lineno">  319</span>        std::execution::par_unseq, std::begin(pixels), std::end(pixels),</div>
+<div class="line"><span class="lineno">  320</span>        std::begin(filters), std::begin(pixels),</div>
+<div class="line"><span class="lineno">  321</span>        []&lt;<span class="keyword">typename</span> Pixel&gt;(<span class="keyword">const</span> Pixel &amp;pixel, <span class="keyword">auto</span> &amp;filter) -&gt; Pixel {</div>
+<div class="line"><span class="lineno">  322</span>          filter.x(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(pixel));</div>
+<div class="line"><span class="lineno">  323</span>          <span class="keywordflow">return</span> pixel;</div>
 <div class="line"><span class="lineno">  324</span>        });</div>
-<div class="line"><span class="lineno">  325</span>  }</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>  <span class="keywordflow">return</span> GST_FLOW_OK;</div>
-<div class="line"><span class="lineno">  328</span>}</div>
+<div class="line"><span class="lineno">  325</span>  } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  327</span>    std::transform(</div>
+<div class="line"><span class="lineno">  328</span>        std::execution::par_unseq, std::begin(pixels), std::end(pixels),</div>
+<div class="line"><span class="lineno">  329</span>        std::begin(filters), std::begin(pixels),</div>
+<div class="line"><span class="lineno">  330</span>        []&lt;<span class="keyword">typename</span> Pixel&gt;(<span class="keyword">const</span> Pixel &amp;pixel, <span class="keyword">auto</span> &amp;filter) -&gt; Pixel {</div>
+<div class="line"><span class="lineno">  331</span>          filter.update(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(pixel));</div>
+<div class="line"><span class="lineno">  332</span>          <span class="keyword">using </span>limit = std::numeric_limits&lt;Pixel&gt;;</div>
+<div class="line"><span class="lineno">  333</span>          <span class="keywordflow">return</span> std::clamp&lt;Pixel&gt;(filter.x(), limit::min(), limit::max());</div>
+<div class="line"><span class="lineno">  334</span>        });</div>
+<div class="line"><span class="lineno">  335</span>  }</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>  <span class="keywordflow">return</span> GST_FLOW_OK;</div>
+<div class="line"><span class="lineno">  338</span>}</div>
 <div class="ttc" id="anamespaceanonymous__namespace_02gstkalman_8cpp_03_xhtml_a0954922335c187f1979ec9397004389a"><div class="ttname"><a href="#a0954922335c187f1979ec9397004389a">anonymous_namespace{gstkalman.cpp}::kalman</a></div><div class="ttdeci">decltype(fcarouge::kalman{ fcarouge::state{0.F}, fcarouge::output&lt; float &gt;, fcarouge::estimate_uncertainty{1.F}, fcarouge::output_uncertainty{0.F}}) kalman</div><div class="ttdef"><b>Definition</b> <a href="gstkalman_8cpp_source.xhtml#l00063">gstkalman.cpp:63</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_aeb6613250702e8087e85a5f28f0268b9"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9">fcarouge::test::anonymous_namespace{unmappable.cpp}::map</a></div><div class="ttdeci">auto map(GstMemory *memory, gsize size, GstMapFlags flags) -&gt; gpointer</div><div class="ttdoc">Fails to map a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00066">unmappable.cpp:66</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00144">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00254">gst_kalman_transform_in_place()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00145">gst_kalman_cast()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00264">gst_kalman_transform_in_place()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00254">gst_kalman_transform_in_place()</a>.</p>
-<div id="dynsection-14" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-14-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00264">gst_kalman_transform_in_place()</a>.</p>
+<div id="dynsection-16" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-16-summary" class="dynsummary">
 </div>
-<div id="dynsection-14-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_acd1bc2994075c5e9f5a4d2bcfd16a228_cgraph.svg" width="100%" height="586"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-16-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_acd1bc2994075c5e9f5a4d2bcfd16a228_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
-<div id="dynsection-15" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-15-summary" class="dynsummary">
+<div id="dynsection-17" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-17-summary" class="dynsummary">
 </div>
-<div id="dynsection-15-content" class="dyncontent hidden">
+<div id="dynsection-17-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_acd1bc2994075c5e9f5a4d2bcfd16a228_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -771,19 +818,19 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">description</a>, <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00123">initialize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00100">license</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00095">name</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00102">origin</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00099">version</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">description</a>, <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00124">initialize()</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00100">license</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00095">name</a>, <a class="el" href="gstkalman_8cpp_source.xhtml#l00102">origin</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00099">version</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>.</p>
-<div id="dynsection-16" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-16-summary" class="dynsummary">
+<div id="dynsection-18" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-18-summary" class="dynsummary">
 </div>
-<div id="dynsection-16-content" class="dyncontent hidden">
+<div id="dynsection-18-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_ae1bee63e8af95f1bd63b8fe8b3450ef8_cgraph.svg" width="439" height="96"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-17" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-17-summary" class="dynsummary">
+<div id="dynsection-19" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-19-summary" class="dynsummary">
 </div>
-<div id="dynsection-17-content" class="dyncontent hidden">
+<div id="dynsection-19-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_ae1bee63e8af95f1bd63b8fe8b3450ef8_icgraph.svg" width="191" height="96"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -806,24 +853,24 @@ Variables</h2></td></tr>
 
 <p>Registers the plugin element. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00123">123</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  123</span>                                               {</div>
-<div class="line"><span class="lineno">  124</span>  <span class="keywordflow">return</span> GST_ELEMENT_REGISTER(<a class="code hl_typedef" href="#a0954922335c187f1979ec9397004389a">kalman</a>, plugin);</div>
-<div class="line"><span class="lineno">  125</span>}</div>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00124">124</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  124</span>                                               {</div>
+<div class="line"><span class="lineno">  125</span>  <span class="keywordflow">return</span> GST_ELEMENT_REGISTER(<a class="code hl_typedef" href="#a0954922335c187f1979ec9397004389a">kalman</a>, plugin);</div>
+<div class="line"><span class="lineno">  126</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00123">initialize()</a>.</p>
+<p class="reference">References <a class="el" href="gstkalman_8cpp_source.xhtml#l00124">initialize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00123">initialize()</a>.</p>
-<div id="dynsection-18" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-18-summary" class="dynsummary">
+<p class="reference">Referenced by <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>, and <a class="el" href="gstkalman_8cpp_source.xhtml#l00124">initialize()</a>.</p>
+<div id="dynsection-20" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-20-summary" class="dynsummary">
 </div>
-<div id="dynsection-18-content" class="dyncontent hidden">
+<div id="dynsection-20-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a4a2b55fe2134ccc60c23ebee93125d84_cgraph.svg" width="211" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-19" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-19-summary" class="dynsummary">
+<div id="dynsection-21" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-21-summary" class="dynsummary">
 </div>
-<div id="dynsection-19-content" class="dyncontent hidden">
+<div id="dynsection-21-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceanonymous__namespace_02gstkalman_8cpp_03_a4a2b55fe2134ccc60c23ebee93125d84_icgraph.svg" width="439" height="96"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -852,7 +899,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00101">101</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>.</p>
 
 </div>
 </div>
@@ -878,7 +925,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00103">103</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>.</p>
 
 </div>
 </div>
@@ -904,7 +951,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00096">96</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>.</p>
 
 </div>
 </div>
@@ -930,7 +977,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">98</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>, and <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>, and <a class="el" href="#ae1bee63e8af95f1bd63b8fe8b3450ef8">GST_PLUGIN_DEFINE()</a>.</p>
 
 </div>
 </div>
@@ -946,7 +993,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00120">120</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00121">121</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -998,7 +1045,7 @@ Variables</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00097">97</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00152">gst_kalman_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="gstkalman_8cpp_source.xhtml#l00153">gst_kalman_class_init()</a>.</p>
 
 </div>
 </div>

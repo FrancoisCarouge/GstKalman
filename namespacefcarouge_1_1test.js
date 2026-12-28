@@ -21,6 +21,9 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{resolution.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02resolution_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02resolution_8cpp_03.xhtml#af69472f7c2662ad0a4a6a9860c82f68d", null ]
     ] ],
+    [ "anonymous_namespace{restart.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml#aca2cb2d4187354111023dbf7a6f9a540", null ]
+    ] ],
     [ "anonymous_namespace{unknown.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml#a53ae5cc36612fd23798b20e07bef72a2", null ]
     ] ],

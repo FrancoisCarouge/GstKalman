@@ -143,7 +143,8 @@ Fixed</h2>
 <li>The <span class="tt">p</span> property of <span class="tt">kalman</span> starts at its default of 1, rather than 0.</li>
 <li>The <span class="tt">p</span> and <span class="tt">r</span> properties of <span class="tt">kalman</span> read back their value, rather than 0.</li>
 <li>The memory of the filters is freed with the element.</li>
-<li><span class="tt">kalman</span> fails on a buffer smaller than its frame, rather than read and write past its end. </li>
+<li><span class="tt">kalman</span> fails on a buffer smaller than its frame, rather than read and write past its end.</li>
+<li><span class="tt">kalman</span> stopped, then played again, starts new filters, rather than continue those of the previous stream. </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
