@@ -39,6 +39,8 @@ For more information, please refer to <https://unlicense.org> */
 //! @file
 //! @brief The GStreamer Kalman filter video plugin element implementation.
 
+#include "kalman/model.hpp"
+
 #include <fcarouge/kalman.hpp>
 #include <glib-object.h>
 #include <gst/base/gstbasetransform.h>
@@ -59,10 +61,7 @@ template <auto Function> struct release {
   static void operator()(auto *resource) { Function(resource); }
 };
 
-// A single precision, no input, constant system dynamic model Kalman filter.
-using kalman = decltype(fcarouge::kalman{
-    fcarouge::state{0.F}, fcarouge::output<float>,
-    fcarouge::estimate_uncertainty{1.F}, fcarouge::output_uncertainty{0.F}});
+using fcarouge::pixel::level;
 
 //! @brief The GStreamer Kalman filter video plugin element datastructure.
 //!
@@ -75,7 +74,7 @@ struct GstKalman {
   GstBaseTransform element;
 
   //! @brief A Kalman filter for each pixel of the frame.
-  std::vector<kalman> filters;
+  std::vector<fcarouge::pixel::filter> filters;
 
   //! @brief The filter's initialization estimate uncertainty characteristics.
   float p;
@@ -254,7 +253,7 @@ void gst_kalman_finalize(GObject *object) {
 
 //! @brief Frees the filters when the stream stops, as the next one starts anew.
 auto gst_kalman_stop(GstBaseTransform *base) -> gboolean {
-  gst_kalman_cast(base)->filters = std::vector<kalman>{};
+  gst_kalman_cast(base)->filters = std::vector<fcarouge::pixel::filter>{};
 
   return TRUE;
 }
@@ -311,15 +310,17 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   if (resolution != filters.size()) {
     //! @todo Support in-place non-default construction to avoid the secondary
     //! initialization loop?
-    filters.assign(resolution,
-                   kalman{fcarouge::state{0.F}, fcarouge::output<float>,
-                          fcarouge::estimate_uncertainty{element->p},
-                          fcarouge::output_uncertainty{element->r}});
+    const fcarouge::pixel::filter initial{
+        fcarouge::state{fcarouge::pixel::state{0.F * level}},
+        fcarouge::output<fcarouge::pixel::state>,
+        fcarouge::estimate_uncertainty{element->p * pow<2>(level)},
+        fcarouge::output_uncertainty{element->r * pow<2>(level)}};
+    filters.assign(resolution, initial);
     std::transform(
         std::execution::par_unseq, std::begin(pixels), std::end(pixels),
         std::begin(filters), std::begin(pixels),
         []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
-          filter.x(static_cast<float>(pixel));
+          filter.x(static_cast<float>(pixel) * level);
           return pixel;
         });
   } else {
@@ -328,9 +329,11 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
         std::execution::par_unseq, std::begin(pixels), std::end(pixels),
         std::begin(filters), std::begin(pixels),
         []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
-          filter.update(static_cast<float>(pixel));
+          filter.update(static_cast<float>(pixel) * level);
           using limit = std::numeric_limits<Pixel>;
-          return std::clamp<Pixel>(filter.x(), limit::min(), limit::max());
+          const float estimate{
+              filter.x().template at<>().numerical_value_in(level)};
+          return std::clamp<Pixel>(estimate, limit::min(), limit::max());
         });
   }
 

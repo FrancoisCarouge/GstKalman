@@ -40,8 +40,13 @@ pass("average")
 pass("constant")
 pass("defaults")
 pass("incomplete")
+pass("model")
 pass("properties")
 pass("resolution")
 pass("restart")
 pass("unknown")
 pass("unmappable")
+
+target_link_libraries(
+  gstkalman_kalman_model_pass_driver
+  PRIVATE gstkalman_model)
