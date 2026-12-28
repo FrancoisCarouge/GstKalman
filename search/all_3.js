@@ -4,5 +4,7 @@ var searchData=
   ['defaults_2ecpp_1',['defaults.cpp',['../defaults_8cpp.xhtml',1,'']]],
   ['description_2',['description',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a70d0f9e7039c94d78608798d46d59f14',1,'anonymous_namespace{gstkalman.cpp}']]],
   ['development_20build_20run_3',['Development Build &amp;amp; Run',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#development-build--run',1,'']]],
-  ['documentation_2edox_4',['documentation.dox',['../documentation_8dox.xhtml',1,'']]]
+  ['disable_5frepresentation_3c_20fcarouge_3a_3atyped_5fmatrix_3c_20matrix_2c_20rowindexes_2c_20columnindexes_20_3e_20_3e_4',['disable_representation&lt; fcarouge::typed_matrix&lt; Matrix, RowIndexes, ColumnIndexes &gt; &gt;',['../namespacemp__units.xhtml#af3a08efdf480722fdb94ea34eca341bd',1,'mp_units']]],
+  ['documentation_2edox_5',['documentation.dox',['../documentation_8dox.xhtml',1,'']]],
+  ['duration_6',['duration',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#aa107f65925aa4787fae21e5e2d70a4dd',1,'fcarouge::test::anonymous_namespace{motion.cpp}']]]
 ];

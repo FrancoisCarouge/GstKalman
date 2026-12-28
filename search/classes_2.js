@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['multiplies_3c_20type_2c_20magnitude_20_3e_0',['multiplies&lt; Type, Magnitude &gt;',['../structfcarouge_1_1multiplies_3_01_type_00_01_magnitude_01_4.xhtml',1,'fcarouge']]]
+];

@@ -1,13 +1,14 @@
 var indexSectionsWithContent =
 {
-  0: "abcdefghiklmnopqrstuv",
-  1: "gr",
-  2: "af",
-  3: "acdgiprsu",
-  4: "acdgilmoq",
-  5: "acdefglnoprtv",
-  6: "k",
-  7: "abcdefghiklmoprstuv"
+  0: "abcdefghiklmnopqrstuvz",
+  1: "egmr",
+  2: "afm",
+  3: "acdgiklmprsu",
+  4: "acdghilmoq",
+  5: "acdefglnoprtvz",
+  6: "dkmprtv",
+  7: "abcdefghiklmoprstuv",
+  8: "eq"
 };
 
 var indexSectionNames =
@@ -19,7 +20,8 @@ var indexSectionNames =
   4: "functions",
   5: "variables",
   6: "typedefs",
-  7: "pages"
+  7: "pages",
+  8: "concepts"
 };
 
 var indexSectionLabels =
@@ -31,6 +33,7 @@ var indexSectionLabels =
   4: "Functions",
   5: "Variables",
   6: "Typedefs",
-  7: "Pages"
+  7: "Pages",
+  8: "Concepts"
 };
 

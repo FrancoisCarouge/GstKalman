@@ -73,13 +73,15 @@ var NAVTREE =
         [ "Typedefs", "namespacemembers_type.xhtml", null ]
       ] ]
     ] ],
+    [ "Concepts", "concepts.xhtml", "concepts" ],
     [ "Classes", "annotated.xhtml", [
       [ "Class List", "annotated.xhtml", "annotated_dup" ],
       [ "Class Index", "classes.xhtml", null ],
       [ "Class Members", "functions.xhtml", [
         [ "All", "functions.xhtml", null ],
         [ "Functions", "functions_func.xhtml", null ],
-        [ "Variables", "functions_vars.xhtml", null ]
+        [ "Variables", "functions_vars.xhtml", null ],
+        [ "Typedefs", "functions_type.xhtml", null ]
       ] ]
     ] ],
     [ "Files", "files.xhtml", [

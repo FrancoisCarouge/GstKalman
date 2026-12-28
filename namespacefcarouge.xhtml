@@ -122,15 +122,327 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacefcaro
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
+<tr class="memitem:kalman_5Ffilter" id="r_kalman_5Ffilter"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1kalman__filter.xhtml">kalman_filter</a></td></tr>
 <tr class="memitem:sample" id="r_sample"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1sample.xhtml">sample</a></td></tr>
 <tr class="memdesc:namespacefcarouge_1_1sample"><td class="mdescLeft">&#160;</td><td class="mdescRight">Examples, tutorials, demonstrators of the library. <br /></td></tr>
 <tr class="memitem:test" id="r_test"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1test.xhtml">test</a></td></tr>
 <tr class="memdesc:namespacefcarouge_1_1test"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unit, integration, regression, and usage tests. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:element_5Fcaster_3C_20To_2C_20From_20_3E" id="r_element_5Fcaster_3C_20To_2C_20From_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml">element_caster&lt; To, From &gt;</a></td></tr>
+<tr class="memitem:element_5Fcaster_3C_20To_2C_20Magnitude_20_3E" id="r_element_5Fcaster_3C_20To_2C_20Magnitude_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml">element_caster&lt; To, Magnitude &gt;</a></td></tr>
+<tr class="memitem:element_5Fcaster_3C_20To_20_26_2C_20From_20_26_20_3E" id="r_element_5Fcaster_3C_20To_20_26_2C_20From_20_26_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4.xhtml">element_caster&lt; To &amp;, From &amp; &gt;</a></td></tr>
+<tr class="memitem:multiplies_3C_20Type_2C_20Magnitude_20_3E" id="r_multiplies_3C_20Type_2C_20Magnitude_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1multiplies_3_01_type_00_01_magnitude_01_4.xhtml">multiplies&lt; Type, Magnitude &gt;</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-concepts" class="groupheader"><a id="concepts" name="concepts"></a>
+Concepts</h2></td></tr>
+<tr class="memitem:quantity_5Felement_5Ftyped_5Fmatrix" id="r_quantity_5Felement_5Ftyped_5Fmatrix"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfcarouge_1_1quantity__element__typed__matrix.xhtml">quantity_element_typed_matrix</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr id="typedef-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Types</div></td></tr>
+<tr class="memitem:aa3c7b5f0960739ee516816c3f11e5070" id="r_aa3c7b5f0960739ee516816c3f11e5070"><td class="memTemplParams" colspan="2">template&lt;typename Representation, sparsity_pattern auto Pattern, typename RowIndexes = kalman_filter::internal::tuple_n_type&lt;Representation, Pattern.rows&gt;, typename ColumnIndexes = kalman_filter::internal::tuple_n_type&lt;Representation, Pattern.columns&gt;&gt; </td></tr>
+<tr class="memitem:aa3c7b5f0960739ee516816c3f11e5070 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aa3c7b5f0960739ee516816c3f11e5070">typed_sparse_matrix</a></td></tr>
+<tr class="memdesc:aa3c7b5f0960739ee516816c3f11e5070"><td class="mdescLeft">&#160;</td><td class="mdescRight">Typed matrix of a compile-time sparsity pattern.  <br /></td></tr>
+<tr class="memitem:af7bc66861f2dc43d65c488677380f162" id="r_af7bc66861f2dc43d65c488677380f162"><td class="memTemplParams" colspan="2">template&lt;typename Representation, sparsity_pattern auto Pattern, typename... Types&gt; </td></tr>
+<tr class="memitem:af7bc66861f2dc43d65c488677380f162 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#af7bc66861f2dc43d65c488677380f162">typed_sparse_column_vector</a></td></tr>
+<tr class="memdesc:af7bc66861f2dc43d65c488677380f162"><td class="mdescLeft">&#160;</td><td class="mdescRight">Typed column vector of a compile-time sparsity pattern.  <br /></td></tr>
+<tr class="memitem:adbed7401331c73c28c9ed6d0c5bf021c" id="r_adbed7401331c73c28c9ed6d0c5bf021c"><td class="memTemplParams" colspan="2">template&lt;typename Representation, sparsity_pattern auto Pattern, typename... Types&gt; </td></tr>
+<tr class="memitem:adbed7401331c73c28c9ed6d0c5bf021c template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#adbed7401331c73c28c9ed6d0c5bf021c">typed_sparse_row_vector</a></td></tr>
+<tr class="memdesc:adbed7401331c73c28c9ed6d0c5bf021c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Typed row vector of a compile-time sparsity pattern.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a0cde2de5cf9d0259a396e9bbcf4cdfec" id="r_a0cde2de5cf9d0259a396e9bbcf4cdfec"><td class="memTemplParams" colspan="2">template&lt;typename Type, std::size_t Row, std::size_t... Columns&gt; </td></tr>
+<tr class="memitem:a0cde2de5cf9d0259a396e9bbcf4cdfec template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#a0cde2de5cf9d0259a396e9bbcf4cdfec">has_quantity_element_in_row</a> (std::index_sequence&lt; Columns... &gt; columns) -&gt; bool</td></tr>
+<tr class="memitem:a32c6e8d12a8f9ae72cd585ccb3f3d415" id="r_a32c6e8d12a8f9ae72cd585ccb3f3d415"><td class="memTemplParams" colspan="2">template&lt;typename Type, std::size_t... Rows&gt; </td></tr>
+<tr class="memitem:a32c6e8d12a8f9ae72cd585ccb3f3d415 template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#a32c6e8d12a8f9ae72cd585ccb3f3d415">has_quantity_element</a> (std::index_sequence&lt; Rows... &gt; rows) -&gt; bool</td></tr>
+<tr id="func-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Algorithms</div></td></tr>
+<tr class="memitem:aef1c55b1d749b4e637de584faa65cb7c" id="r_aef1c55b1d749b4e637de584faa65cb7c"><td class="memTemplParams" colspan="2">template&lt;typename Type, auto Lhs, auto Rhs&gt; <br />
+requires (Lhs.columns == Rhs.columns &amp;&amp; Rhs.rows != Rhs.columns)</td></tr>
+<tr class="memitem:aef1c55b1d749b4e637de584faa65cb7c template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#aef1c55b1d749b4e637de584faa65cb7c">operator/</a> (const sparse_matrix&lt; Type, Lhs &gt; &amp;lhs, const sparse_matrix&lt; Type, Rhs &gt; &amp;rhs)</td></tr>
+<tr class="memdesc:aef1c55b1d749b4e637de584faa65cb7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Division by a rectangular denominator: the solution <span class="tt">X</span> of <span class="tt">X * rhs = lhs</span>.  <br /></td></tr>
+<tr class="memitem:aa54d0ed1b6c4814802add40c6a87a898" id="r_aa54d0ed1b6c4814802add40c6a87a898"><td class="memTemplParams" colspan="2">template&lt;typename Type, auto Rhs&gt; <br />
+requires (Rhs.columns == 1)</td></tr>
+<tr class="memitem:aa54d0ed1b6c4814802add40c6a87a898 template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#aa54d0ed1b6c4814802add40c6a87a898">operator/</a> (const Type &amp;lhs, const sparse_matrix&lt; Type, Rhs &gt; &amp;rhs)</td></tr>
+<tr class="memdesc:aa54d0ed1b6c4814802add40c6a87a898"><td class="mdescLeft">&#160;</td><td class="mdescRight">Division of a scalar by a column vector: the row vector <span class="tt">X</span> of <span class="tt">X * rhs = lhs</span>.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Francois Carouge's projects namespace. </p>
 <p>The definitions and implementations of the library intended for public usage. Lowers the name conflict probability in large projects. Use using-declarations or namespace-alias-definition per your project guidelines. </p>
-</div></div><!-- contents -->
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="af7bc66861f2dc43d65c488677380f162" name="af7bc66861f2dc43d65c488677380f162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7bc66861f2dc43d65c488677380f162">&#9670;&#160;</a></span>typed_sparse_column_vector</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Representation, sparsity_pattern auto Pattern, typename... Types&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#af7bc66861f2dc43d65c488677380f162">fcarouge::typed_sparse_column_vector</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line"> </div>
+<div class="line">typed_column_vector&lt;sparse_matrix&lt;Representation, Pattern&gt;, Types...&gt;</div>
+</div><!-- fragment -->
+<p>Typed column vector of a compile-time sparsity pattern. </p>
+
+<p class="definition">Definition at line <a class="el" href="sparse_8hpp_source.xhtml#l00085">85</a> of file <a class="el" href="sparse_8hpp_source.xhtml">sparse.hpp</a>.</p>
+
+</div>
+</div>
+<a id="aa3c7b5f0960739ee516816c3f11e5070" name="aa3c7b5f0960739ee516816c3f11e5070"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3c7b5f0960739ee516816c3f11e5070">&#9670;&#160;</a></span>typed_sparse_matrix</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Representation, sparsity_pattern auto Pattern, typename RowIndexes = kalman_filter::internal::tuple_n_type&lt;Representation, Pattern.rows&gt;, typename ColumnIndexes = kalman_filter::internal::tuple_n_type&lt;Representation, Pattern.columns&gt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#aa3c7b5f0960739ee516816c3f11e5070">fcarouge::typed_sparse_matrix</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">typed_matrix&lt;sparse_matrix&lt;Representation, Pattern&gt;,</div>
+<div class="line">                                        RowIndexes, ColumnIndexes&gt;</div>
+</div><!-- fragment -->
+<p>Typed matrix of a compile-time sparsity pattern. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Representation</td><td>The stored element representation type. </td></tr>
+    <tr><td class="paramname">Pattern</td><td>The sparsity pattern, of the indexes' shape. </td></tr>
+    <tr><td class="paramname">RowIndexes</td><td>The row indexes, by default of the representation type. </td></tr>
+    <tr><td class="paramname">ColumnIndexes</td><td>The column indexes, by default of the representation type. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="sparse_8hpp_source.xhtml#l00078">78</a> of file <a class="el" href="sparse_8hpp_source.xhtml">sparse.hpp</a>.</p>
+
+</div>
+</div>
+<a id="adbed7401331c73c28c9ed6d0c5bf021c" name="adbed7401331c73c28c9ed6d0c5bf021c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbed7401331c73c28c9ed6d0c5bf021c">&#9670;&#160;</a></span>typed_sparse_row_vector</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Representation, sparsity_pattern auto Pattern, typename... Types&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#adbed7401331c73c28c9ed6d0c5bf021c">fcarouge::typed_sparse_row_vector</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line"> </div>
+<div class="line">typed_row_vector&lt;sparse_matrix&lt;Representation, Pattern&gt;, Types...&gt;</div>
+</div><!-- fragment -->
+<p>Typed row vector of a compile-time sparsity pattern. </p>
+
+<p class="definition">Definition at line <a class="el" href="sparse_8hpp_source.xhtml#l00092">92</a> of file <a class="el" href="sparse_8hpp_source.xhtml">sparse.hpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a32c6e8d12a8f9ae72cd585ccb3f3d415" name="a32c6e8d12a8f9ae72cd585ccb3f3d415"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32c6e8d12a8f9ae72cd585ccb3f3d415">&#9670;&#160;</a></span>has_quantity_element()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type, std::size_t... Rows&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::has_quantity_element </td>
+          <td>(</td>
+          <td class="paramtype">std::index_sequence&lt; Rows... &gt;</td>          <td class="paramname"><span class="paramname"><em>rows</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="mp__units_8hpp_source.xhtml#l00220">220</a> of file <a class="el" href="mp__units_8hpp_source.xhtml">mp_units.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  221</span>            {</div>
+<div class="line"><span class="lineno">  222</span>  <span class="keywordflow">return</span> (<a class="code hl_function" href="#a0cde2de5cf9d0259a396e9bbcf4cdfec">has_quantity_element_in_row&lt;Type, Rows&gt;</a>(</div>
+<div class="line"><span class="lineno">  223</span>              std::make_index_sequence&lt;std::remove_cvref_t&lt;Type&gt;::columns&gt;{}) or</div>
+<div class="line"><span class="lineno">  224</span>          ...);</div>
+<div class="line"><span class="lineno">  225</span>}</div>
+<div class="ttc" id="anamespacefcarouge_xhtml_a0cde2de5cf9d0259a396e9bbcf4cdfec"><div class="ttname"><a href="#a0cde2de5cf9d0259a396e9bbcf4cdfec">fcarouge::has_quantity_element_in_row</a></div><div class="ttdeci">consteval auto has_quantity_element_in_row(std::index_sequence&lt; Columns... &gt; columns) -&gt; bool</div><div class="ttdef"><b>Definition</b> <a href="mp__units_8hpp_source.xhtml#l00204">mp_units.hpp:204</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="mp__units_8hpp_source.xhtml#l00220">has_quantity_element()</a>, and <a class="el" href="mp__units_8hpp_source.xhtml#l00204">has_quantity_element_in_row()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="mp__units_8hpp_source.xhtml#l00220">has_quantity_element()</a>.</p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a32c6e8d12a8f9ae72cd585ccb3f3d415_cgraph.svg" width="400" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a32c6e8d12a8f9ae72cd585ccb3f3d415_icgraph.svg" width="182" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0cde2de5cf9d0259a396e9bbcf4cdfec" name="a0cde2de5cf9d0259a396e9bbcf4cdfec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cde2de5cf9d0259a396e9bbcf4cdfec">&#9670;&#160;</a></span>has_quantity_element_in_row()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type, std::size_t Row, std::size_t... Columns&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::has_quantity_element_in_row </td>
+          <td>(</td>
+          <td class="paramtype">std::index_sequence&lt; Columns... &gt;</td>          <td class="paramname"><span class="paramname"><em>columns</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="mp__units_8hpp_source.xhtml#l00204">204</a> of file <a class="el" href="mp__units_8hpp_source.xhtml">mp_units.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  205</span>                                                                    {</div>
+<div class="line"><span class="lineno">  206</span>  <span class="keyword">using </span>matrix = std::remove_cvref_t&lt;Type&gt;;</div>
+<div class="line"><span class="lineno">  207</span>  <span class="keyword">using </span>row_index = std::tuple_element_t&lt;Row, typename matrix::row_indexes&gt;;</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>  <span class="keywordflow">return</span> (</div>
+<div class="line"><span class="lineno">  210</span>      mp_units::Quantity&lt;std::remove_cvref_t&lt;std::invoke_result_t&lt;</div>
+<div class="line"><span class="lineno">  211</span>          multiplies&lt;row_index, std::tuple_element_t&lt;</div>
+<div class="line"><span class="lineno">  212</span>                                    Columns, <span class="keyword">typename</span> matrix::column_indexes&gt;&gt;,</div>
+<div class="line"><span class="lineno">  213</span>          row_index,</div>
+<div class="line"><span class="lineno">  214</span>          std::tuple_element_t&lt;Columns, typename matrix::column_indexes&gt;&gt;&gt;&gt; or</div>
+<div class="line"><span class="lineno">  215</span>      ...);</div>
+<div class="line"><span class="lineno">  216</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="mp__units_8hpp_source.xhtml#l00204">has_quantity_element_in_row()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="mp__units_8hpp_source.xhtml#l00220">has_quantity_element()</a>, and <a class="el" href="mp__units_8hpp_source.xhtml#l00204">has_quantity_element_in_row()</a>.</p>
+<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary">
+</div>
+<div id="dynsection-2-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a0cde2de5cf9d0259a396e9bbcf4cdfec_cgraph.svg" width="182" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary">
+</div>
+<div id="dynsection-3-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a0cde2de5cf9d0259a396e9bbcf4cdfec_icgraph.svg" width="400" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aef1c55b1d749b4e637de584faa65cb7c" name="aef1c55b1d749b4e637de584faa65cb7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef1c55b1d749b4e637de584faa65cb7c">&#9670;&#160;</a></span>operator/() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type, auto Lhs, auto Rhs&gt; <br />
+requires (Lhs.columns == Rhs.columns &amp;&amp; Rhs.rows != Rhs.columns)</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::operator/ </td>
+          <td>(</td>
+          <td class="paramtype">const sparse_matrix&lt; Type, Lhs &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>lhs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const sparse_matrix&lt; Type, Rhs &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>rhs</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Division by a rectangular denominator: the solution <span class="tt">X</span> of <span class="tt">X * rhs = lhs</span>. </p>
+<p>The filter deduces the types of its characteristics by dividing its vectors: the state transition is the quotient of the state by the state, the output model of the output by the state. The minimum norm solution <span class="tt">lhs * (rhsᵀ * rhs)⁻¹ * rhsᵀ</span> for a denominator of more rows than columns, a vector included, the least squares solution <span class="tt">lhs * rhsᵀ * (rhs * rhsᵀ)⁻¹</span> otherwise, each exact for a denominator of full rank. Both solve through the division of a square denominator, of the smaller dimension.</p>
+<dl class="section warning"><dt>Warning</dt><dd>The denominator must be of full rank: otherwise its square divides by a zero pivot. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="kalman__sparse_8hpp_source.xhtml#l00120">120</a> of file <a class="el" href="kalman__sparse_8hpp_source.xhtml">kalman_sparse.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  121</span>                                                                            {</div>
+<div class="line"><span class="lineno">  122</span>  <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (Rhs.rows &gt; Rhs.columns) {</div>
+<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">return</span> lhs / (transposed(rhs) * rhs) * transposed(rhs);</div>
+<div class="line"><span class="lineno">  124</span>  } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  125</span>    <span class="keywordflow">return</span> lhs * transposed(rhs) / (rhs * transposed(rhs));</div>
+<div class="line"><span class="lineno">  126</span>  }</div>
+<div class="line"><span class="lineno">  127</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aa54d0ed1b6c4814802add40c6a87a898" name="aa54d0ed1b6c4814802add40c6a87a898"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa54d0ed1b6c4814802add40c6a87a898">&#9670;&#160;</a></span>operator/() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Type, auto Rhs&gt; <br />
+requires (Rhs.columns == 1)</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::operator/ </td>
+          <td>(</td>
+          <td class="paramtype">const Type &amp;</td>          <td class="paramname"><span class="paramname"><em>lhs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const sparse_matrix&lt; Type, Rhs &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>rhs</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Division of a scalar by a column vector: the row vector <span class="tt">X</span> of <span class="tt">X * rhs = lhs</span>. </p>
+<p>The minimum norm solution <span class="tt">lhs * rhsᵀ / (rhsᵀ * rhs)</span>, as the filter deduces the type of the output model of a scalar output.</p>
+<dl class="section warning"><dt>Warning</dt><dd>The denominator must not be zero. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="kalman__sparse_8hpp_source.xhtml#l00138">138</a> of file <a class="el" href="kalman__sparse_8hpp_source.xhtml">kalman_sparse.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>                                                                            {</div>
+<div class="line"><span class="lineno">  140</span>  <span class="keywordflow">return</span> lhs / dot(rhs, rhs) * transposed(rhs);</div>
+<div class="line"><span class="lineno">  141</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+</div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">
 <div id="page-nav-resize-handle"></div>
