@@ -14,10 +14,12 @@ Install the plugin on Linux by cloning the repository, configuring, building, an
 
 ```shell
 git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
-cmake -S "gstkalman" -B "build"
+cmake -S "gstkalman" -B "build" -DCMAKE_BUILD_TYPE="Release"
 cmake --build "build" --parallel
 sudo cmake --install "build"
 ```
+
+The `Release` build type optimizes the plugin: without it, each frame takes several times longer to filter.
 
 The plugin is installed in the plugin directory of GStreamer, `/usr/lib/x86_64-linux-gnu/gstreamer-1.0` on Ubuntu for example, where every GStreamer application finds it:
 
@@ -33,7 +35,7 @@ To install it elsewhere, add `--prefix <directory>` to the last command, then se
 
 ```shell
 git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
-cmake -S "gstkalman" -B "build"
+cmake -S "gstkalman" -B "build" -DCMAKE_BUILD_TYPE="Release"
 cmake --build "build" --target "package" --parallel
 cmake --build "build" --target "package_source" --parallel
 ```

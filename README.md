@@ -118,7 +118,7 @@ gst-launch-1.0 uridecodebin uri="file://$PWD/gstkalman/sample/data/roundhay_gard
 
 ```shell
 git clone --depth 1 "https://github.com/FrancoisCarouge/gstkalman"
-cmake -S "gstkalman" -B "build"
+cmake -S "gstkalman" -B "build" -DCMAKE_BUILD_TYPE="Release"
 cmake --build "build" --parallel
 sudo cmake --install "build"
 ```
