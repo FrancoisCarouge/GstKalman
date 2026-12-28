@@ -56,7 +56,7 @@ function(pass NAME)
   add_dependencies(${TEST_TARGET}_driver gstkalman_library)
   target_link_libraries(
     ${TEST_TARGET}_driver
-    PRIVATE gstkalman PkgConfig::gstreamer-check-1.0 gstkalman_main)
+    PRIVATE gstkalman_options PkgConfig::gstreamer-check-1.0 gstkalman_main)
   separate_arguments(TEST_COMMAND UNIX_COMMAND "$ENV{COMMAND}")
   add_test(
     NAME ${TEST_TARGET}
