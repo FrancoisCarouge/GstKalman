@@ -4,9 +4,9 @@ var namespaceanonymous__namespace_02gstkalman_8cpp_03 =
       [ "p", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085", null ],
       [ "r", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b", null ]
     ] ],
-    [ "release", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release" ],
     [ "GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman" ],
-    [ "kalman", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a0954922335c187f1979ec9397004389a", null ],
+    [ "level", "structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml", null ],
+    [ "release", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release" ],
     [ "gst_kalman_cast", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a27b2b0ba6191fcff11406b3222123ae7", null ],
     [ "gst_kalman_class_init", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7c3013b1fd2a20d434a0f201002be809", null ],
     [ "gst_kalman_finalize", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252", null ],

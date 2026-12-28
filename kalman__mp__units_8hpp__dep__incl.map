@@ -1,7 +1,13 @@
 <map id="/home/runner/work/GstKalman/GstKalman/source/fcarouge/kalman_mp_units.hpp" name="/home/runner/work/GstKalman/GstKalman/source/fcarouge/kalman_mp_units.hpp">
-<area shape="rect" id="Node000001" title="Kalman filter adaptation of the mp&#45;units quantities and units." alt="" coords="17,5,237,67"/>
-<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="17,115,237,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,80,130,115,124,114,126,85"/>
-<area shape="rect" id="Node000003" href="$motion_8cpp.xhtml" title=" " alt="" coords="5,225,249,269"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="129,190,129,225,125,223,125,194"/>
+<area shape="rect" id="Node000001" title="Kalman filter adaptation of the mp&#45;units quantities and units." alt="" coords="280,5,500,67"/>
+<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="280,115,500,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="391,80,392,116,387,113,388,85"/>
+<area shape="rect" id="Node000003" href="$model_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="152,225,372,286"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,185,299,226,296,222,340,188"/>
+<area shape="rect" id="Node000006" href="$motion_8cpp.xhtml" title=" " alt="" coords="396,233,639,278"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="438,184,495,233,489,233,436,189"/>
+<area shape="rect" id="Node000004" href="$gstkalman_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,334,249,379"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="211,295,158,336,155,332,206,297"/>
+<area shape="rect" id="Node000005" href="$model_8cpp.xhtml" title=" " alt="" coords="272,334,523,379"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="316,293,371,334,365,334,315,298"/>
 </map>

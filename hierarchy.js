@@ -1,0 +1,20 @@
+var hierarchy =
+[
+    [ "mp_units::base_dimension", null, [
+      [ "fcarouge::pixel::dimension", "structfcarouge_1_1pixel_1_1dimension.xhtml", null ]
+    ] ],
+    [ "fcarouge::element_caster&lt; To &amp;, From &amp; &gt;", "structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4.xhtml", null ],
+    [ "fcarouge::element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", null ],
+    [ "fcarouge::element_caster&lt; To, Magnitude &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml", null ],
+    [ "anonymous_namespace{gstkalman.cpp}::GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", null ],
+    [ "fcarouge::multiplies&lt; Type, Magnitude &gt;", "structfcarouge_1_1multiplies_3_01_type_00_01_magnitude_01_4.xhtml", null ],
+    [ "mp_units::named_unit", null, [
+      [ "fcarouge::pixel::level", "structfcarouge_1_1pixel_1_1level.xhtml", null ]
+    ] ],
+    [ "mp_units::quantity_spec", null, [
+      [ "fcarouge::pixel::intensity", "structfcarouge_1_1pixel_1_1intensity.xhtml", null ]
+    ] ],
+    [ "anonymous_namespace{gstkalman.cpp}::release&lt; Function &gt;", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", null ],
+    [ "fcarouge::sample::anonymous_namespace{application.cpp}::release&lt; Function &gt;", "structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml", null ],
+    [ "mp_units::representation_underlying_type&lt; fcarouge::typed_matrix&lt; fcarouge::sparse_matrix&lt; Type, Pattern &gt;, RowIndexes, ColumnIndexes &gt; &gt;", "structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml", null ]
+];

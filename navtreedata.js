@@ -77,6 +77,7 @@ var NAVTREE =
     [ "Classes", "annotated.xhtml", [
       [ "Class List", "annotated.xhtml", "annotated_dup" ],
       [ "Class Index", "classes.xhtml", null ],
+      [ "Class Hierarchy", "hierarchy.xhtml", "hierarchy" ],
       [ "Class Members", "functions.xhtml", [
         [ "All", "functions.xhtml", null ],
         [ "Functions", "functions_func.xhtml", null ],
@@ -96,7 +97,8 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"annotated.xhtml"
+"annotated.xhtml",
+"structfcarouge_1_1pixel_1_1intensity.xhtml"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

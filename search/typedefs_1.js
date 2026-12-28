@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['kalman_0',['kalman',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a0954922335c187f1979ec9397004389a',1,'anonymous_namespace{gstkalman.cpp}']]]
+  ['filter_0',['filter',['../namespacefcarouge_1_1pixel.xhtml#a587df7a41aa0645f6520877b5b654d4a',1,'fcarouge::pixel']]]
 ];

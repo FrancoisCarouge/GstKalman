@@ -119,7 +119,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('gstkalman_8cpp
 
 <p>The GStreamer Kalman filter video plugin element implementation.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &lt;fcarouge/kalman.hpp&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="model_8hpp_source.xhtml">kalman/model.hpp</a>&quot;</code><br />
+<code>#include &lt;fcarouge/kalman.hpp&gt;</code><br />
 <code>#include &lt;glib-object.h&gt;</code><br />
 <code>#include &lt;gst/base/gstbasetransform.h&gt;</code><br />
 <code>#include &lt;gst/gst.h&gt;</code><br />
@@ -134,7 +135,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('gstkalman_8cpp
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="gstkalman_8cpp__incl.svg" width="100%" height="398"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="gstkalman_8cpp__incl.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="gstkalman_8cpp_source.xhtml">Go to the source code of this file.</a></p>
@@ -145,16 +146,14 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a resource by the function of its C library.  <a href="structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml#details">More...</a><br /></td></tr>
 <tr class="memitem:anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3AGstKalman" id="r_anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3AGstKalman"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">anonymous_namespace{gstkalman.cpp}::GstKalman</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The GStreamer Kalman filter video plugin element datastructure.  <a href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml#details">More...</a><br /></td></tr>
+<tr class="memitem:anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3Alevel" id="r_anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3Alevel"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml">anonymous_namespace{gstkalman.cpp}::level</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The unit of the value of a pixel: the difference of two consecutive integers of its format.  <a href="structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D" id="r_anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml">anonymous_namespace{gstkalman.cpp}</a></td></tr>
 <tr class="memitem:anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3Aproperty" id="r_anonymous_5Fnamespace_7Bgstkalman_2Ecpp_7D_3A_3Aproperty"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml">anonymous_namespace{gstkalman.cpp}::property</a></td></tr>
 <tr class="memdesc:namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property"><td class="mdescLeft">&#160;</td><td class="mdescRight">The identifiers of the GStreamer Kalman filter element properties. <br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:a0954922335c187f1979ec9397004389a" id="r_a0954922335c187f1979ec9397004389a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a0954922335c187f1979ec9397004389a">anonymous_namespace{gstkalman.cpp}::kalman</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -176,7 +175,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a82e5d4c691575b77df55fd25e347652e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frees the filters when the stream stops, as the next one starts anew.  <br /></td></tr>
 <tr class="memitem:acd1bc2994075c5e9f5a4d2bcfd16a228" id="r_acd1bc2994075c5e9f5a4d2bcfd16a228"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228">anonymous_namespace{gstkalman.cpp}::gst_kalman_transform_in_place</a> (GstBaseTransform *element_base, GstBuffer *output) -&gt; GstFlowReturn</td></tr>
 <tr class="memdesc:acd1bc2994075c5e9f5a4d2bcfd16a228"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filters the pixels of the frame in place, and initializes the filters again on a change of resolution.  <br /></td></tr>
-<tr class="memitem:ae1bee63e8af95f1bd63b8fe8b3450ef8" id="r_ae1bee63e8af95f1bd63b8fe8b3450ef8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8">anonymous_namespace{gstkalman.cpp}::GST_PLUGIN_DEFINE</a> (GST_VERSION_MAJOR, GST_VERSION_MINOR, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a0954922335c187f1979ec9397004389a">kalman</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a70d0f9e7039c94d78608798d46d59f14">description</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a4a2b55fe2134ccc60c23ebee93125d84">initialize</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a5b514427db41faf515ff2cab39952357">version</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a1d8993ede513702bedd2496df37baea7">license</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a54879777f51bd23b43d4e1d2c3ddcfb6">name</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae44ae40fd620f5e7bf58e971a118d919">origin</a>) GST_ELEMENT_REGISTER_DEFINE(<a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a0954922335c187f1979ec9397004389a">kalman</a></td></tr>
+<tr class="memitem:ae1bee63e8af95f1bd63b8fe8b3450ef8" id="r_ae1bee63e8af95f1bd63b8fe8b3450ef8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8">anonymous_namespace{gstkalman.cpp}::GST_PLUGIN_DEFINE</a> (GST_VERSION_MAJOR, GST_VERSION_MINOR, kalman, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a70d0f9e7039c94d78608798d46d59f14">description</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a4a2b55fe2134ccc60c23ebee93125d84">initialize</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a5b514427db41faf515ff2cab39952357">version</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a1d8993ede513702bedd2496df37baea7">license</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a54879777f51bd23b43d4e1d2c3ddcfb6">name</a>, <a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae44ae40fd620f5e7bf58e971a118d919">origin</a>) GST_ELEMENT_REGISTER_DEFINE(kalman</td></tr>
 <tr class="memitem:a27b2b0ba6191fcff11406b3222123ae7" id="r_a27b2b0ba6191fcff11406b3222123ae7"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a27b2b0ba6191fcff11406b3222123ae7">anonymous_namespace{gstkalman.cpp}::gst_kalman_cast</a> (gpointer instance) -&gt; <a class="el" href="structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml">GstKalman</a> *</td></tr>
 <tr class="memdesc:a27b2b0ba6191fcff11406b3222123ae7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides the element of an instance.  <br /></td></tr>
 </table><table class="memberdecls">

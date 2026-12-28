@@ -1,13 +1,24 @@
 var annotated_dup =
 [
     [ "anonymous_namespace{gstkalman.cpp}", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml", [
-      [ "release", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release" ],
-      [ "GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman" ]
+      [ "GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman" ],
+      [ "level", "structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml", null ],
+      [ "release", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release" ]
     ] ],
     [ "fcarouge", "namespacefcarouge.xhtml", [
+      [ "pixel", "namespacefcarouge_1_1pixel.xhtml", [
+        [ "dimension", "structfcarouge_1_1pixel_1_1dimension.xhtml", null ],
+        [ "intensity", "structfcarouge_1_1pixel_1_1intensity.xhtml", null ],
+        [ "level", "structfcarouge_1_1pixel_1_1level.xhtml", null ]
+      ] ],
       [ "sample", "namespacefcarouge_1_1sample.xhtml", [
         [ "anonymous_namespace{application.cpp}", "namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml", [
           [ "release", "structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml", "structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release" ]
+        ] ]
+      ] ],
+      [ "test", "namespacefcarouge_1_1test.xhtml", [
+        [ "anonymous_namespace{model.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03.xhtml", [
+          [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1level.xhtml", null ]
         ] ]
       ] ],
       [ "element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4" ],

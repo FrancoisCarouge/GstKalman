@@ -1,0 +1,23 @@
+var NAVTREEINDEX1 =
+{
+"structfcarouge_1_1pixel_1_1intensity.xhtml":[12,0,1,0,1],
+"structfcarouge_1_1pixel_1_1level.xhtml":[10,0,1,1,2],
+"structfcarouge_1_1pixel_1_1level.xhtml":[12,0,1,0,2],
+"structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml":[10,0,1,2,0,0],
+"structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml":[12,0,1,1,0,0],
+"structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml#a4a3c53576340bc799f06435b2be0e467":[10,0,1,2,0,0,0],
+"structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml#a4a3c53576340bc799f06435b2be0e467":[12,0,1,1,0,0,0],
+"structfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1level.xhtml":[10,0,1,3,4,0],
+"structfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1level.xhtml":[12,0,1,2,0,0],
+"structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml":[10,0,2,0],
+"structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml":[12,0,2,0],
+"structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml#a0d4852d35856032eddcc554ddcdd859c":[10,0,2,0,0],
+"structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml#a0d4852d35856032eddcc554ddcdd859c":[12,0,2,0,0],
+"test.xhtml":[8],
+"todo.xhtml":[9],
+"unit_test_coverage.xhtml":[5],
+"unknown_8cpp.xhtml":[13,0,2,0,8],
+"unknown_8cpp_source.xhtml":[13,0,2,0,8],
+"unmappable_8cpp.xhtml":[13,0,2,0,9],
+"unmappable_8cpp_source.xhtml":[13,0,2,0,9]
+};

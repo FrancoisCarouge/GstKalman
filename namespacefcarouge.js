@@ -1,6 +1,7 @@
 var namespacefcarouge =
 [
     [ "kalman_filter", "namespacefcarouge_1_1kalman__filter.xhtml", "namespacefcarouge_1_1kalman__filter" ],
+    [ "pixel", "namespacefcarouge_1_1pixel.xhtml", "namespacefcarouge_1_1pixel" ],
     [ "sample", "namespacefcarouge_1_1sample.xhtml", "namespacefcarouge_1_1sample" ],
     [ "test", "namespacefcarouge_1_1test.xhtml", "namespacefcarouge_1_1test" ],
     [ "element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4" ],
