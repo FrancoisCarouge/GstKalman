@@ -56,7 +56,7 @@ jobs:
       env:
         CXX: '${{ matrix.cxx }}'
         CC: '${{ matrix.cc }}'
-      run: cmake -S . -B 'build' -G '${{ matrix.generator }}'
+      run: cmake -S . -B 'build' -G '${{ matrix.generator }}' -DCMAKE_BUILD_TYPE='Release'
     - name: 'Build'
       run: cmake --build 'build' --verbose --parallel 4
     - name: 'Test'

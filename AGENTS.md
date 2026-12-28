@@ -19,7 +19,7 @@ Human contributors: see [CONTRIBUTING.md](CONTRIBUTING.md). AI coding agents: th
 The repository root is the CMake source directory. The canonical loop — the same one CI runs (`.github/workflows/pipeline.yml`) — is:
 
 ```shell
-cmake -S . -B build -G Ninja
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ctest --test-dir build --verbose
 ```
@@ -32,6 +32,7 @@ ctest --test-dir build --verbose
 - GStreamer is found by its pkg-config packages, read by CMake itself with `cmake_pkg_config(IMPORT ...)`: import the package of each of its libraries that a target uses, and link `PkgConfig::<package>`, which brings GLib and GObject. CMake asks the `pkg-config` program only for the directories to search, in addition to `PKG_CONFIG_PATH`. Do not use `pkg_check_modules()`: it finds GStreamer without its include directories where the `libunwind-dev` package of LLVM, a dependency of its `libc++-dev`, replaces that of the distribution.
 - The plugin is installed in the plugin directory of GStreamer, the `pluginsdir` variable of its pkg-config package, relative to the installation prefix, whose default is that of GStreamer: `/usr` on Ubuntu, so pass `--prefix` to try an installation. Nothing else is installed: keep `EXCLUDE_FROM_ALL` on the declaration of each dependency, or its headers are too.
 - The options of `support/CMakeLists.txt` undefine `NDEBUG` (`-UNDEBUG`), so the assertions of the tests and of the sample, and the calls they contain, hold in every configuration.
+- The pipeline builds what the users install, with the `Release` build type. Without one, nothing is optimized, and each frame takes several times longer: never measure nor install such a build. The sanitizers, the coverage, and Valgrind set no build type, as `Release` would replace the `-O0` of their own flags.
 - To run a single test, use CTest's `-R`/`--tests-regex`, e.g. `ctest --test-dir build -R gstkalman_kalman_average_pass --output-on-failure`.
 - To run the plugin from the build tree, point GStreamer at it, with a registry of its own rather than the user's: `GST_PLUGIN_PATH=build/source GST_REGISTRY=build/registry.bin gst-launch-1.0 videotestsrc num-buffers=10 ! video/x-raw,format=GRAY8 ! kalman p=100 r=100 ! fakesink`. `gst-inspect-1.0 kalman`, with the same variables, prints the element's properties and capabilities, and `GST_DEBUG=3` the warnings of the framework. Prefer `fakesink` or `filesink` to `autovideosink`, which opens a window.
 - A pipeline that runs proves neither the values nor the memory. Check the values in a test: with `p` equal to `r`, the output is the running mean of the frames, within the conversion to 8 bits. Check the memory and the undefined behavior with the sanitizers and Valgrind, below.
