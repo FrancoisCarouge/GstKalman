@@ -125,10 +125,11 @@ Prerequisite</h1>
 From Repository Sources</h1>
 <p>Install the plugin on Linux by cloning the repository, configuring, building, and installing the project:</p>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
-<div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot;</div>
+<div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot; -DCMAKE_BUILD_TYPE=&quot;Release&quot;</div>
 <div class="line">cmake --build &quot;build&quot; --parallel</div>
 <div class="line">sudo cmake --install &quot;build&quot;</div>
-</div><!-- fragment --><p>The plugin is installed in the plugin directory of GStreamer, <span class="tt">/usr/lib/x86_64-linux-gnu/gstreamer-1.0</span> on Ubuntu for example, where every GStreamer application finds it:</p>
+</div><!-- fragment --><p>The <span class="tt">Release</span> build type optimizes the plugin: without it, each frame takes several times longer to filter.</p>
+<p>The plugin is installed in the plugin directory of GStreamer, <span class="tt">/usr/lib/x86_64-linux-gnu/gstreamer-1.0</span> on Ubuntu for example, where every GStreamer application finds it:</p>
 <div class="fragment"><div class="line">gst-inspect-1.0 kalman</div>
 </div><!-- fragment --><p>To install it elsewhere, add <span class="tt">--prefix &lt;directory&gt;</span> to the last command, then set the <span class="tt">GST_PLUGIN_PATH</span> environment variable to the directory where the plugin is installed, which the command prints.</p>
 <h1 class="doxsection"><a class="anchor" id="development-build--run"></a>
@@ -136,7 +137,7 @@ Development Build &amp; Run</h1>
 <h2 class="doxsection"><a class="anchor" id="installation-packages"></a>
 Installation Packages</h2>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
-<div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot;</div>
+<div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot; -DCMAKE_BUILD_TYPE=&quot;Release&quot;</div>
 <div class="line">cmake --build &quot;build&quot; --target &quot;package&quot; --parallel</div>
 <div class="line">cmake --build &quot;build&quot; --target &quot;package_source&quot; --parallel</div>
 </div><!-- fragment --> </div></div><!-- contents -->

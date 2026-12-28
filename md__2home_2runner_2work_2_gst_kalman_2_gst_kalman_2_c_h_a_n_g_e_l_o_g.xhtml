@@ -128,6 +128,7 @@ Changed</h2>
 <li>Requires C++26, up from C++23, and CMake 4.5, up from 3.24.</li>
 <li>The build always fetches the latest <a href="https://github.com/FrancoisCarouge/Kalman">Kalman</a>, <a href="https://github.com/FrancoisCarouge/SparseLinearAlgebra">SparseLinearAlgebra</a>, <a href="https://github.com/FrancoisCarouge/TypedLinearAlgebra">TypedLinearAlgebra</a>, and <a href="https://github.com/mpusz/mp-units">mp-units</a>, and never uses installed ones.</li>
 <li>The build finds GStreamer by its pkg-config packages: it follows <span class="tt">PKG_CONFIG_PATH</span>, and stops with a clear error without GStreamer.</li>
+<li>The installation instructions build an optimized plugin, several times faster.</li>
 <li>The plugin is installed in the plugin directory of GStreamer, which finds it without <span class="tt">GST_PLUGIN_PATH</span>, rather than in <span class="tt">/usr/local/lib</span>.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="removed"></a>
