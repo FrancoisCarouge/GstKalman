@@ -111,6 +111,7 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
 void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
                              GParamSpec *pspec);
 auto gst_kalman_stop(GstBaseTransform *base) -> gboolean;
+auto gst_kalman_sink_event(GstBaseTransform *base, GstEvent *event) -> gboolean;
 auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output)
     -> GstFlowReturn;
 
@@ -195,6 +196,7 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
 
   auto *transform_klass{GST_BASE_TRANSFORM_CLASS(klass)};
   transform_klass->stop = GST_DEBUG_FUNCPTR(gst_kalman_stop);
+  transform_klass->sink_event = GST_DEBUG_FUNCPTR(gst_kalman_sink_event);
   transform_klass->transform_ip =
       GST_DEBUG_FUNCPTR(gst_kalman_transform_in_place);
 }
@@ -256,6 +258,20 @@ auto gst_kalman_stop(GstBaseTransform *base) -> gboolean {
   gst_kalman_cast(base)->filters = std::vector<fcarouge::pixel::filter>{};
 
   return TRUE;
+}
+
+//! @brief Clears the filters when the frames which follow do not continue those
+//! before: after a flush, as a seek does, and when another stream starts.
+auto gst_kalman_sink_event(GstBaseTransform *base, GstEvent *event)
+    -> gboolean {
+  // The framework serializes these events with the frames: no lock is needed.
+  if (const auto type{GST_EVENT_TYPE(event)};
+      type == GST_EVENT_FLUSH_STOP || type == GST_EVENT_STREAM_START) {
+    gst_kalman_cast(base)->filters.clear();
+  }
+
+  return GST_BASE_TRANSFORM_CLASS(g_type_class_peek(GST_TYPE_BASE_TRANSFORM))
+      ->sink_event(base, event);
 }
 
 //! @brief Filters the pixels of the frame in place, and initializes the filters
