@@ -52,6 +52,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CPACK_PACKAGE_CHECKSUM "SHA512")
 set(CPACK_PACKAGE_DESCRIPTION_FILE "${CMAKE_SOURCE_DIR}/README.md")
 set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_SOURCE_DIR}/LICENSE.txt")
+set(MP_UNITS_API_CONTRACTS "NONE")
 
 include(CPack)
 include(CTest)
@@ -79,7 +80,28 @@ FetchContent_Declare(
   GIT_SHALLOW TRUE
   EXCLUDE_FROM_ALL
   SYSTEM)
-FetchContent_MakeAvailable(fcarouge-kalman)
+FetchContent_Declare(
+  fcarouge-sparse-linear-algebra
+  GIT_REPOSITORY "https://github.com/FrancoisCarouge/SparseLinearAlgebra"
+  GIT_SHALLOW TRUE
+  EXCLUDE_FROM_ALL
+  SYSTEM)
+FetchContent_Declare(
+  fcarouge-typed-linear-algebra
+  GIT_REPOSITORY "https://github.com/FrancoisCarouge/TypedLinearAlgebra"
+  GIT_SHALLOW TRUE
+  EXCLUDE_FROM_ALL
+  SYSTEM)
+FetchContent_Declare(
+  mp-units
+  GIT_REPOSITORY "https://github.com/mpusz/mp-units"
+  GIT_SHALLOW TRUE
+  EXCLUDE_FROM_ALL
+  SYSTEM
+  SOURCE_SUBDIR "src")
+
+FetchContent_MakeAvailable(fcarouge-kalman fcarouge-sparse-linear-algebra
+                           fcarouge-typed-linear-algebra mp-units)
 
 add_subdirectory("sample")
 add_subdirectory("source")

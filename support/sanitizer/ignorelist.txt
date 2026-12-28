@@ -33,3 +33,13 @@
 # theirs: the C++ standard library, oneTBB, GLib, and GStreamer.
 src:*/include/c++/*
 src:/usr/include/*
+
+# Ignores the headers of SparseLinearAlgebra for the type sanitizer only: it
+# reports a false positive on every access to an element of an array member of a
+# global object, as each run-time read of the library's operation tables is. The
+# library's own ignore list gives the cause, a reproducer, the upstream reports,
+# and when to remove this one:
+# https://github.com/FrancoisCarouge/SparseLinearAlgebra/blob/master/support/sanitizer/type_ignorelist.txt
+[type]
+src:*/include/fcarouge/sparse_linear_algebra.hpp
+src:*/include/fcarouge/sparse_linear_algebra/*

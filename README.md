@@ -149,9 +149,12 @@ The library is designed, developed, and tested with the help of third-party tool
 - [GStreamer](https://gstreamer.freedesktop.org) for the multimedia framework.
 - [Kalman](https://github.com/FrancoisCarouge/Kalman) for the Kalman filter.
 - [lcov](http://ltp.sourceforge.net/coverage/lcov.php) to process coverage information.
+- [mp-units](https://github.com/mpusz/mp-units) for the quantities and units library.
 - [oneTBB](https://github.com/uxlfoundation/oneTBB) for parallel execution.
 - [OpenSSF Scorecard](https://github.com/ossf/scorecard) for supply-chain security assessment.
 - [pre-commit](https://pre-commit.com) for repository hygiene hooks.
+- [SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra) for the compile-time sparsity patterns.
+- [TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra) for the typed matrices.
 - [Valgrind](https://valgrind.org) to check for correct memory management.
 
 ## Contributors
