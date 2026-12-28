@@ -36,45 +36,12 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
-if(WIN32)
-  set(OPTIONS "/EHsc" "/W4")
-else()
-  set(OPTIONS
-      "-fno-check-new"
-      "-fno-common"
-      "-fstrict-aliasing"
-      "-pedantic"
-      "-UNDEBUG"
-      "-Wall"
-      "-Wcast-align"
-      "-Wchar-subscripts"
-      "-Wdouble-promotion"
-      "-Wenum-conversion"
-      "-Werror"
-      "-Wextra"
-      "-Wformat-security"
-      "-Wno-long-long"
-      "-Wno-psabi"
-      "-Wno-variadic-macros"
-      "-Wnon-virtual-dtor"
-      "-Wpointer-arith"
-      "-Wshadow"
-      "-Wundef"
-      "-Wunused-local-typedefs"
-      "-Wwrite-strings")
-endif()
-
-add_library(gstkalman INTERFACE)
-target_compile_options(gstkalman INTERFACE ${OPTIONS})
-
 add_library(gstkalman_library SHARED "gstkalman.cpp")
 set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
 target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
   gstkalman_library
   PRIVATE
-    gstkalman PkgConfig::gstreamer-base-1.0 fcarouge-kalman::kalman TBB::tbb)
+    gstkalman_options PkgConfig::gstreamer-base-1.0 fcarouge-kalman::kalman
+    TBB::tbb)
 install(TARGETS gstkalman_library DESTINATION "${GSTREAMER_PLUGINS}")
-
-add_library(gstkalman_main "main.cpp")
-target_link_libraries(gstkalman_main PRIVATE gstkalman)

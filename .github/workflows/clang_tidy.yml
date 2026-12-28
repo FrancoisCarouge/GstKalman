@@ -40,5 +40,5 @@ jobs:
       run: cmake -S . -B 'build' -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
     - name: 'Verify'
       run: |
-        mapfile -t FILES < <(find sample source test -type f -name '*.cpp' | sort)
+        mapfile -t FILES < <(find sample source support test -type f -name '*.cpp' | sort)
         run-clang-tidy-23 -j 4 -p 'build' "${FILES[@]}"

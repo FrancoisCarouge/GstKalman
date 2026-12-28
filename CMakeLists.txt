@@ -81,6 +81,7 @@ FetchContent_Declare(
   SYSTEM)
 FetchContent_MakeAvailable(fcarouge-kalman)
 
-add_subdirectory(sample)
-add_subdirectory(source)
-add_subdirectory(test)
+add_subdirectory("sample")
+add_subdirectory("source")
+add_subdirectory("support")
+add_subdirectory("test")
