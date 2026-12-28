@@ -74,7 +74,7 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 ### Plugin and element
 
-`source/gstkalman.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, initialized by the first frame and updated by each following one, until the stream stops. Its properties `p` and `r` are the initial estimate uncertainty and the output uncertainty.
+`source/gstkalman.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`, whose filter is in `source/kalman/model.hpp`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, initialized by the first frame and updated by each following one, until the stream stops. Its properties `p` and `r` are the initial estimate uncertainty and the output uncertainty.
 
 - `gst_kalman_get_type` registers the type of the element by `g_type_register_static_simple`, rather than by the macros `G_DECLARE_FINAL_TYPE` and `G_DEFINE_TYPE`, which impose the names of the functions and a structure name reserved by C++, `_GstKalman`. The registration names the functions which initialize the class and the instance. The type's name, `GstKalman`, is the one GStreamer shows.
 - GStreamer deduces the name of the plugin's entry point from the file name: `libgstkalman.so` must define the plugin `kalman`. Renaming the library's `OUTPUT_NAME`, or the plugin in `GST_PLUGIN_DEFINE`, alone makes the plugin fail to load. An element's name is independent of both.
@@ -90,9 +90,9 @@ GObject allocates an instance as zeroed memory and calls neither its constructor
 
 ### Filters
 
-The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), declared by its named arguments. They are strongly typed: the elements of the states, outputs, and matrices are quantities of [mp-units](https://github.com/mpusz/mp-units), indexed by [TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra), and stored in the sparsity patterns of [SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra). A position, a size, a velocity, a duration, and a pixel value are different types: mixing them must not compile. The pixel filter of `kalman`, a plain `float`, predates this rule: do not take it as a model.
+The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), declared by its named arguments. They are strongly typed: the elements of the states, outputs, and matrices are quantities of [mp-units](https://github.com/mpusz/mp-units), indexed by [TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra), and stored in the sparsity patterns of [SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra). A position, a size, a velocity, a duration, and a pixel value are different types: mixing them must not compile.
 
-- Keep a filter's model apart from its element, in a header without GStreamer, so that it is tested on its own. Convert at the boundary: from the buffer or metadata to a quantity on the way in, and back on the way out.
+- Keep a filter's model apart from its element, in a header without GStreamer, `source/<element>/model.hpp`, so that it is tested on its own, in `test/<element>/`. The headers are those of the `gstkalman_model` target. Convert at the boundary: from the buffer or metadata to a quantity on the way in, and back on the way out.
 - Implement a model from its paper or specification, cited by `@see`, never from the source of another project whose license is not the Unlicense.
 - Kalman does not install the linear algebra facades of its `support/` directory: those of its `mp_units_sparse` backend are copied in `source/fcarouge/`, as every filter of the plugin needs them. Keep them synchronized, and unchanged but for the SPDX header. Link `gstkalman_linalg` and include `fcarouge/linalg.hpp`.
 
