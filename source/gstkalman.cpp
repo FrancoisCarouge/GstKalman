@@ -51,6 +51,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <execution>
 #include <limits>
 #include <memory>
+#include <numeric>
 #include <span>
 #include <vector>
 
@@ -335,8 +336,20 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 
   auto *element{gst_kalman_cast(element_base)};
   auto &filters{element->filters};
-  const std::size_t resolution{static_cast<std::size_t>(width) *
-                               static_cast<std::size_t>(height)};
+
+  // The framework does not verify that the frame has pixels.
+  if (width <= 0 or height <= 0) {
+    return GST_FLOW_ERROR;
+  }
+
+  const auto columns{static_cast<std::size_t>(width)};
+  const auto rows{static_cast<std::size_t>(height)};
+  const std::size_t resolution{columns * rows};
+
+  // Each row is padded to a multiple of four bytes: the framework provides
+  // other strides only to the elements which declare their support.
+  constexpr std::size_t alignment{4};
+  const std::size_t stride{(columns + alignment - 1) / alignment * alignment};
 
   GstMapInfo map;
   if (gst_buffer_map(output, &map, GST_MAP_READWRITE) == FALSE) {
@@ -347,12 +360,27 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   const std::unique_ptr<GstBuffer, decltype(unmap)> mapping{output, unmap};
 
   // The framework does not verify that the buffer holds a complete frame.
-  if (map.size < resolution) {
+  if (map.size < stride * rows) {
     return GST_FLOW_ERROR;
   }
 
   //! @todo Support additional formats, hardwares, contexts, and strategies.
-  const std::span pixels{map.data, resolution};
+  const std::span luma{map.data, stride * rows};
+
+  // The processors share the rows, as each one is too short to be shared.
+  std::vector<std::size_t> indices(rows);
+  std::ranges::iota(indices, std::size_t{0});
+  const auto transform_pixels{[&](auto function) -> void {
+    std::for_each(std::execution::par, std::begin(indices), std::end(indices),
+                  [&](std::size_t row) -> void {
+                    const auto pixels{luma.subspan(row * stride, columns)};
+                    const auto estimators{
+                        std::span{filters}.subspan(row * columns, columns)};
+                    std::transform(std::execution::unseq, std::begin(pixels),
+                                   std::end(pixels), std::begin(estimators),
+                                   std::begin(pixels), function);
+                  });
+  }};
 
   //! @todo Resolution is a poor indicator of the need to re-initialized the
   //! filters.
@@ -373,31 +401,27 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
         fcarouge::estimate_uncertainty{p}, fcarouge::process_uncertainty{q},
         fcarouge::output_uncertainty{r}};
     filters.assign(resolution, initial);
-    std::transform(
-        std::execution::par_unseq, std::begin(pixels), std::end(pixels),
-        std::begin(filters), std::begin(pixels),
+    transform_pixels(
         []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
           filter.x(static_cast<float>(pixel) * level);
           return pixel;
         });
   } else {
     //! @todo Use the timestamp of the frame if available?
-    std::transform(
-        std::execution::par_unseq, std::begin(pixels), std::end(pixels),
-        std::begin(filters), std::begin(pixels),
-        []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
-          filter.predict();
-          filter.update(static_cast<float>(pixel) * level);
-          using limit = std::numeric_limits<Pixel>;
-          constexpr float minimum{limit::min()};
-          constexpr float maximum{limit::max()};
-          constexpr float half{0.5F};
-          const float estimate{
-              filter.x().template at<>().numerical_value_in(level)};
-          // In this order, an estimate which is not a number is the minimum.
-          return static_cast<Pixel>(
-              std::min(std::max(minimum, estimate), maximum) + half);
-        });
+    transform_pixels([]<typename Pixel>(const Pixel &pixel,
+                                        auto &filter) -> Pixel {
+      filter.predict();
+      filter.update(static_cast<float>(pixel) * level);
+      using limit = std::numeric_limits<Pixel>;
+      constexpr float minimum{limit::min()};
+      constexpr float maximum{limit::max()};
+      constexpr float half{0.5F};
+      const float estimate{
+          filter.x().template at<>().numerical_value_in(level)};
+      // In this order, an estimate which is not a number is the minimum.
+      return static_cast<Pixel>(std::min(std::max(minimum, estimate), maximum) +
+                                half);
+    });
   }
 
   return GST_FLOW_OK;
