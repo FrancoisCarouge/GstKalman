@@ -79,6 +79,7 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 - `gst_kalman_get_type` registers the type of the element by `g_type_register_static_simple`, rather than by the macros `G_DECLARE_FINAL_TYPE` and `G_DEFINE_TYPE`, which impose the names of the functions and a structure name reserved by C++, `_GstKalman`. The registration names the functions which initialize the class and the instance. The type's name, `GstKalman`, is the one GStreamer shows.
 - GStreamer deduces the name of the plugin's entry point from the file name: `libgstkalman.so` must define the plugin `kalman`. Renaming the library's `OUTPUT_NAME`, or the plugin in `GST_PLUGIN_DEFINE`, alone makes the plugin fail to load. An element's name is independent of both.
+- `capabilities` lists the formats the element accepts: those which start by the luma of the picture, on its own, of one byte per pixel. The element filters the luma, and leaves the colors unchanged. Add a format there only once the element filters it properly: a pipeline converts the others, by `videoconvert`, or stops with an error.
 
 ### GObject and C++
 
