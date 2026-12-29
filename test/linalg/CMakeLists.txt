@@ -36,7 +36,12 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
+pass("elements")
 pass("motion")
+
+target_link_libraries(
+  gstkalman_linalg_elements_pass_driver
+  PRIVATE gstkalman_linalg)
 target_link_libraries(
   gstkalman_linalg_motion_pass_driver
   PRIVATE gstkalman_linalg)

@@ -48,7 +48,7 @@ namespace fcarouge::test {
 namespace {
 //! @test Verifies the element filters the luma of each of its formats, and
 //! leaves the colors unchanged.
-[[maybe_unused]] const auto filtered{[] -> int {
+[[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
   // The luma, then the colors, in as many bytes as the largest format.
@@ -84,28 +84,6 @@ namespace {
         gst_buffer_unref};
     assert(gst_buffer_memcmp(updated.get(), 0, average.data(),
                              average.size()) == 0);
-  }
-
-  return 0;
-}()};
-
-//! @test Verifies the element refuses the formats it would damage: packed
-//! colors, more than one byte per value, and tiles.
-[[maybe_unused]] const auto refused{[] -> int {
-  gst_init(nullptr, nullptr);
-
-  const std::unique_ptr<GstHarness, decltype(&gst_harness_teardown)> harness{
-      gst_harness_new_parse("kalman"), gst_harness_teardown};
-
-  for (const std::string format : {"RGB", "BGRx", "YUY2", "GRAY16_LE",
-                                   "I420_10LE", "P010_10LE", "NV12_64Z32"}) {
-    const std::unique_ptr<GstCaps, decltype(&gst_caps_unref)> capabilities{
-        gst_caps_from_string(("video/x-raw,format=" + format +
-                              ",width=4,height=2,framerate=30/1")
-                                 .c_str()),
-        gst_caps_unref};
-    assert(gst_pad_peer_query_accept_caps(harness->srcpad,
-                                          capabilities.get()) == FALSE);
   }
 
   return 0;

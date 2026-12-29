@@ -51,7 +51,6 @@ using mp_units::si::unit_symbols::m2;
 using mp_units::si::unit_symbols::s;
 using mp_units::si::unit_symbols::s2;
 
-using duration = mp_units::quantity<s>;
 using position = mp_units::quantity<mp_units::isq::length[m]>;
 using velocity = mp_units::quantity<mp_units::isq::velocity[m / s]>;
 using reciprocal_position = mp_units::quantity<one / mp_units::isq::length[m]>;
@@ -73,22 +72,6 @@ using motion_transition =
 using position_model =
     typed_sparse_matrix<double, sparse::pattern{sparse::shape<1, 2>, {{0, 0}}},
                         std::tuple<position>, reciprocal_motion>;
-
-//! @brief A value of the type is what the velocity is multiplied by to give the
-//! change of position.
-template <typename Type>
-concept elapsed = requires(motion_transition transition, Type value) {
-  transition.at<0, 1>(value);
-};
-
-//! @test Verifies only the element of the right dimension is accepted, and the
-//! structural zeros are not stored.
-static_assert(elapsed<duration>);
-static_assert(not elapsed<position>);
-static_assert(not elapsed<double>);
-static_assert(sizeof(motion_noise) == 2 * sizeof(double));
-static_assert(sizeof(motion_transition) == 3 * sizeof(double));
-static_assert(sizeof(position_model) == sizeof(double));
 
 //! @test Verifies a filter of quantities stored in their sparsity patterns
 //! estimates a velocity from a measured position, at values computed by hand.
