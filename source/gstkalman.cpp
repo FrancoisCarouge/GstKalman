@@ -63,6 +63,7 @@ template <auto Function> struct release {
 };
 
 using fcarouge::pixel::level;
+using mp_units::si::second;
 
 //! @brief The GStreamer Kalman filter video plugin element datastructure.
 //!
@@ -90,6 +91,12 @@ struct GstKalman {
 
   //! @brief The filter's initialization output uncertainty characteristics.
   float r;
+
+  //! @brief The process uncertainty of the filters, by unit of time.
+  fcarouge::pixel::variance_rate rate;
+
+  //! @brief The timestamp of the last frame filtered, if it had one.
+  GstClockTime timestamp;
 };
 
 //! @brief The identifiers of the GStreamer Kalman filter element properties.
@@ -185,7 +192,7 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
       object_klass, property::q,
       g_param_spec_float("q", "Q",
                          "Initialize process uncertainty: the variance of the "
-                         "change of a pixel between two frames.",
+                         "change of a pixel in one second.",
                          0., max_float, 0., described_readwrite));
   g_object_class_install_property(
       object_klass, property::r,
@@ -312,14 +319,31 @@ auto gst_kalman_sink_event(GstBaseTransform *base, GstEvent *event)
       ->sink_event(base, event);
 }
 
+//! @brief Provides the time elapsed between two frames, whichever comes first,
+//! by their timestamps, or by the frame rate, if any, when either has none.
+auto gst_kalman_elapsed(const GstStructure *data, GstClockTime previous,
+                        GstClockTime current) -> fcarouge::pixel::duration {
+  gint frames{0};
+  gint seconds{1};
+  gst_structure_get_fraction(data, "framerate", &frames, &seconds);
+  GstClockTime elapsed{
+      frames > 0 ? gst_util_uint64_scale_int(GST_SECOND, seconds, frames) : 0};
+
+  if (GST_CLOCK_TIME_IS_VALID(previous) and GST_CLOCK_TIME_IS_VALID(current)) {
+    elapsed = std::max(previous, current) - std::min(previous, current);
+  }
+
+  return static_cast<float>(elapsed) * mp_units::si::nano<second>;
+}
+
 //! @brief Filters the pixels of the frame in place, and initializes the filters
 //! again on a change of resolution.
 auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                                    GstBuffer *output) -> GstFlowReturn {
 
-  if (GST_CLOCK_TIME_IS_VALID(GST_BUFFER_TIMESTAMP(output))) {
-    gst_object_sync_values(GST_OBJECT(element_base),
-                           GST_BUFFER_TIMESTAMP(output));
+  const GstClockTime timestamp{GST_BUFFER_TIMESTAMP(output)};
+  if (GST_CLOCK_TIME_IS_VALID(timestamp)) {
+    gst_object_sync_values(GST_OBJECT(element_base), timestamp);
   }
 
   const std::unique_ptr<GstCaps, release<gst_caps_unref>> source_capabilities{
@@ -392,7 +416,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 
     GST_OBJECT_LOCK(element);
     const auto p{element->p * pow<2>(level)};
-    const auto q{element->q * pow<2>(level)};
+    element->rate = element->q * pow<2>(level) / second;
     const auto r{element->r * pow<2>(level)};
     GST_OBJECT_UNLOCK(element);
 
@@ -401,7 +425,8 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
     const fcarouge::pixel::filter initial{
         fcarouge::state{fcarouge::pixel::state{0.F * level}},
         fcarouge::output<fcarouge::pixel::state>,
-        fcarouge::estimate_uncertainty{p}, fcarouge::process_uncertainty{q},
+        fcarouge::estimate_uncertainty{p},
+        fcarouge::process_uncertainty{fcarouge::pixel::variance{}},
         fcarouge::output_uncertainty{r}};
     filters.assign(resolution, initial);
     transform_pixels(
@@ -410,9 +435,12 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
           return pixel;
         });
   } else {
-    //! @todo Use the timestamp of the frame if available?
-    transform_pixels([]<typename Pixel>(const Pixel &pixel,
-                                        auto &filter) -> Pixel {
+    const auto elapsed{
+        gst_kalman_elapsed(source_data, element->timestamp, timestamp)};
+    const fcarouge::pixel::variance q{element->rate * elapsed};
+    transform_pixels([q]<typename Pixel>(const Pixel &pixel,
+                                         auto &filter) -> Pixel {
+      filter.q(q);
       filter.predict();
       filter.update(static_cast<float>(pixel) * level);
       using limit = std::numeric_limits<Pixel>;
@@ -426,6 +454,8 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                                 half);
     });
   }
+
+  element->timestamp = timestamp;
 
   return GST_FLOW_OK;
 }
