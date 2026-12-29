@@ -101,7 +101,11 @@ constexpr const gchar *version{"0.1.0"};
 constexpr const gchar *license{"Unlicense"};
 constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
 constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
-constexpr const gchar *capabilities{"video/x-raw"};
+
+//! @brief The formats of the element: those which start by the luma of the
+//! picture, on its own, of one byte per pixel.
+constexpr const gchar *capabilities{
+    "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444}"};
 
 auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
