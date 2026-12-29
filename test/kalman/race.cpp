@@ -40,7 +40,6 @@ For more information, please refer to <https://unlicense.org> */
 #include <gst/gst.h>
 
 #include <array>
-#include <atomic>
 #include <cassert>
 #include <future>
 #include <memory>
@@ -60,24 +59,25 @@ namespace {
       harness.get(),
       "video/x-raw,format=GRAY8,width=4,height=2,framerate=30/1");
 
-  std::atomic<bool> filtering{true};
-  const auto application{
-      std::async(std::launch::async, [&harness, &filtering] -> void {
-        auto *object{G_OBJECT(harness->element)};
+  // Each thread counts its own repetitions: repeating until the other is done
+  // could starve it under Valgrind, which runs one thread at a time.
+  constexpr int repetitions{500};
+  const auto application{std::async(std::launch::async, [&harness] -> void {
+    auto *object{G_OBJECT(harness->element)};
 
-        while (filtering) {
-          gst_util_set_object_arg(object, "p", "100");
-          gst_util_set_object_arg(object, "r", "100");
+    for (int count{0}; count < repetitions; ++count) {
+      gst_util_set_object_arg(object, "p", "100");
+      gst_util_set_object_arg(object, "r", "100");
 
-          GValue value{};
-          g_object_get_property(object, "p", &value);
-          assert(g_value_get_float(&value) == 100.F);
-        }
-      })};
+      GValue value{};
+      g_object_get_property(object, "p", &value);
+      assert(g_value_get_float(&value) == 100.F);
+    }
+  })};
 
   // The element reads the properties when it initializes its filters: at each
   // frame here, as each follows the start of a stream.
-  for (int count{0}; count < 500; ++count) {
+  for (int count{0}; count < repetitions; ++count) {
     assert(gst_harness_push_event(harness.get(),
                                   gst_event_new_stream_start("stream")));
 
@@ -89,7 +89,6 @@ namespace {
            0);
   }
 
-  filtering = false;
   application.wait();
 
   return 0;
