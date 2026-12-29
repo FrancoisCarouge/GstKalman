@@ -46,7 +46,7 @@ For more information, please refer to <https://unlicense.org> */
 namespace fcarouge::test {
 namespace {
 //! @test Verifies a buffer smaller than its frame is an error, whether it holds
-//! a part of the frame or nothing.
+//! a part of the frame or nothing, and however large the frame is.
 [[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
@@ -62,6 +62,15 @@ namespace {
                           gst_buffer_new_memdup(part.data(), part.size())) ==
          GST_FLOW_ERROR);
   assert(gst_harness_push(harness.get(), gst_buffer_new()) == GST_FLOW_ERROR);
+
+  // The number of pixels of this frame does not fit in an `int`.
+  gst_harness_set_src_caps_str(
+      harness.get(),
+      "video/x-raw,format=GRAY8,width=65536,height=65536,framerate=30/1");
+
+  assert(gst_harness_push(harness.get(),
+                          gst_buffer_new_memdup(part.data(), part.size())) ==
+         GST_FLOW_ERROR);
 
   return 0;
 }()};
