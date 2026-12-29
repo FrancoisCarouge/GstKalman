@@ -38,6 +38,12 @@ For more information, please refer to <https://unlicense.org> ]]
 
 add_subdirectory("main")
 
+if(CMAKE_CXX_FLAGS MATCHES "-fsanitize=thread")
+  target_sources(
+    gstkalman_main
+    INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/sanitizer/glib.cpp")
+endif()
+
 if(WIN32)
   set(OPTIONS "/EHsc" "/W4")
 else()
