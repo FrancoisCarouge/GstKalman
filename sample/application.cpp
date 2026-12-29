@@ -40,6 +40,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <gst/gst.h>
 
 #include <cassert>
+#include <cstdlib>
 #include <iostream>
 #include <memory>
 #include <string_view>
@@ -195,7 +196,7 @@ auto main(int argc, char **argv) -> int {
 
   if (argc != 2) {
     std::cerr << "Usage: gstkalman_sample_application_driver <file or URI>\n";
-    return 1;
+    return EXIT_FAILURE;
   }
 
   const gchar *const media{argv[1]};
@@ -206,5 +207,5 @@ auto main(int argc, char **argv) -> int {
 
   fcarouge::sample::application(uri.get());
 
-  return 0;
+  return EXIT_SUCCESS;
 }
