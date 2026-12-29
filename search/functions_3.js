@@ -7,9 +7,10 @@ var searchData=
   ['gst_5fkalman_5fget_5ftype_4',['gst_kalman_get_type',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7ba44df34039247984f79c41fef6b5f0',1,'anonymous_namespace{gstkalman.cpp}']]],
   ['gst_5fkalman_5finit_5',['gst_kalman_init',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8',1,'anonymous_namespace{gstkalman.cpp}']]],
   ['gst_5fkalman_5fset_5fproperty_6',['gst_kalman_set_property',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6a53fd8fd93200ec66472eced6154291',1,'anonymous_namespace{gstkalman.cpp}']]],
-  ['gst_5fkalman_5fstop_7',['gst_kalman_stop',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a82e5d4c691575b77df55fd25e347652e',1,'anonymous_namespace{gstkalman.cpp}']]],
-  ['gst_5fkalman_5ftransform_5fin_5fplace_8',['gst_kalman_transform_in_place',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228',1,'anonymous_namespace{gstkalman.cpp}']]],
-  ['gst_5fpipeline_5fdestroy_9',['gst_pipeline_destroy',['../namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a5558ba9a57aa74f9a6029684b70b7cbb',1,'fcarouge::sample::anonymous_namespace{application.cpp}']]],
-  ['gst_5fplugin_5fdefine_10',['GST_PLUGIN_DEFINE',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8',1,'anonymous_namespace{gstkalman.cpp}']]],
-  ['gst_5fplugin_5fstatic_5fdeclare_11',['GST_PLUGIN_STATIC_DECLARE',['../registration_8cpp.xhtml#addc31dffc27a22a07c9d14566f95115c',1,'registration.cpp']]]
+  ['gst_5fkalman_5fsink_5fevent_7',['gst_kalman_sink_event',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#aa472c982d77b36f049fbd379c2c1a1ea',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5fstop_8',['gst_kalman_stop',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a82e5d4c691575b77df55fd25e347652e',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fkalman_5ftransform_5fin_5fplace_9',['gst_kalman_transform_in_place',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fpipeline_5fdestroy_10',['gst_pipeline_destroy',['../namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a5558ba9a57aa74f9a6029684b70b7cbb',1,'fcarouge::sample::anonymous_namespace{application.cpp}']]],
+  ['gst_5fplugin_5fdefine_11',['GST_PLUGIN_DEFINE',['../namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8',1,'anonymous_namespace{gstkalman.cpp}']]],
+  ['gst_5fplugin_5fstatic_5fdeclare_12',['GST_PLUGIN_STATIC_DECLARE',['../registration_8cpp.xhtml#addc31dffc27a22a07c9d14566f95115c',1,'registration.cpp']]]
 ];

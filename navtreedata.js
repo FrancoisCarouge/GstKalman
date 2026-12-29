@@ -98,7 +98,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.xhtml",
-"structfcarouge_1_1pixel_1_1intensity.xhtml"
+"structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

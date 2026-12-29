@@ -9,8 +9,14 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{defaults.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02defaults_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02defaults_8cpp_03.xhtml#a8a5ce1251995f8c713bd25a412ef0e24", null ]
     ] ],
+    [ "anonymous_namespace{event.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02event_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02event_8cpp_03.xhtml#a60b546aa888b9cb152120b5d1ef694ea", null ]
+    ] ],
     [ "anonymous_namespace{incomplete.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03.xhtml#a322a2aed6b1bf364facb0982929e7197", null ]
+    ] ],
+    [ "anonymous_namespace{lock.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml#ab79f47edbefed9fcf0c29b53b3e01ed6", null ]
     ] ],
     [ "anonymous_namespace{model.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03" ],
     [ "anonymous_namespace{motion.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03" ],
@@ -25,6 +31,12 @@ var namespacefcarouge_1_1test =
     ] ],
     [ "anonymous_namespace{restart.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml#aca2cb2d4187354111023dbf7a6f9a540", null ]
+    ] ],
+    [ "anonymous_namespace{seek.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml#abbceab0b00669e28fdf0e730bd196066", null ]
+    ] ],
+    [ "anonymous_namespace{stream.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02stream_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02stream_8cpp_03.xhtml#a8d88ef1b80c6ad7fa7d7e1f1a151067d", null ]
     ] ],
     [ "anonymous_namespace{unknown.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml#a53ae5cc36612fd23798b20e07bef72a2", null ]

@@ -10,6 +10,7 @@ var gstkalman_8cpp =
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_get_type", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7ba44df34039247984f79c41fef6b5f0", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_init", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_set_property", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6a53fd8fd93200ec66472eced6154291", null ],
+    [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_sink_event", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#aa472c982d77b36f049fbd379c2c1a1ea", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_stop", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a82e5d4c691575b77df55fd25e347652e", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_transform_in_place", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228", null ],
     [ "anonymous_namespace{gstkalman.cpp}::GST_PLUGIN_DEFINE", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#ae1bee63e8af95f1bd63b8fe8b3450ef8", null ],
