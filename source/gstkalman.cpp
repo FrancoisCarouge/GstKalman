@@ -79,6 +79,9 @@ struct GstKalman {
   //! @brief A Kalman filter for each pixel of the frame.
   std::vector<fcarouge::pixel::filter> filters;
 
+  //! @brief The width of the frame of the filters, in pixels.
+  gint width;
+
   //! @brief The filter's initialization estimate uncertainty characteristics.
   float p;
 
@@ -382,11 +385,11 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                   });
   }};
 
-  //! @todo Resolution is a poor indicator of the need to re-initialized the
-  //! filters.
   //! @todo Should this check be performed as an event, signal, or capabilities
   //! change instead of part of the transform?
-  if (resolution != filters.size()) {
+  if (resolution != filters.size() or width != element->width) {
+    element->width = width;
+
     GST_OBJECT_LOCK(element);
     const auto p{element->p * pow<2>(level)};
     const auto q{element->q * pow<2>(level)};
