@@ -109,8 +109,8 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 
 ### Other directories
 
-- `sample/` — `application.cpp`, a GStreamer application playing a video through the element. It is built, not run as a test: the path of its media is hard-coded.
-- `support/` — the compile options of every target, `support.cmake`, the function declaring a test, `main/`, the empty `main` of the sample and of the tests, and `sanitizer/`, the ignore list of the sanitizers.
+- `sample/` — `application.cpp`, a GStreamer application playing the video given as its argument, a path or a URI, through the element. It is built, not run as a test: it opens a window.
+- `support/` — the compile options of every target, `support.cmake`, the function declaring a test, `main/`, the empty `main` of the tests, and `sanitizer/`, the ignore list of the sanitizers.
 - `documentation/` — Doxygen configuration and theme.
 
 ### Relation to Kalman, TypedLinearAlgebra, and SparseLinearAlgebra

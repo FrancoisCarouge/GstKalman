@@ -40,6 +40,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <gst/gst.h>
 
 #include <cassert>
+#include <iostream>
 #include <memory>
 #include <string_view>
 
@@ -66,10 +67,7 @@ void gst_pipeline_destroy(GstElement *pipeline);
 //! Plays a file from a URI. Converts the media to raw video. Filters the frames
 //! with a Kalman filter. Plays the video filtered video out. Also sets up a bus
 //! watch and pad linking callbacks in support of the pipeline.
-[[maybe_unused]] const auto application{[] -> int {
-  // Initialize the GStreamer library to enable framework usage, or terminate.
-  gst_init(nullptr, nullptr);
-
+constexpr auto application{[](const gchar *uri) -> void {
   // Create a top-level bin media pipeline to manage media streaming.
   const std::unique_ptr<GstElement, release<gst_pipeline_destroy>> pipeline{
       gst_pipeline_new(nullptr)};
@@ -83,9 +81,7 @@ void gst_pipeline_destroy(GstElement *pipeline);
   // Create a decoder bin element from URI to source the media.
   auto *const decoder{gst_element_factory_make("uridecodebin", nullptr)};
   assert(decoder && "Failed to create the decoder from URI element.");
-  gst_util_set_object_arg(G_OBJECT(decoder), "uri",
-                          "file:///home/dev/cpp/gstkalman/gstkalman/"
-                          "sample/data/roundhay_garden.mp4");
+  gst_util_set_object_arg(G_OBJECT(decoder), "uri", uri);
 
   // Create an element converting formats for compatibility.
   auto *const converter{gst_element_factory_make("videoconvert", nullptr)};
@@ -133,9 +129,7 @@ void gst_pipeline_destroy(GstElement *pipeline);
 
   // Run! The loop will return on error or end of media.
   g_main_loop_run(loop.get());
-
-  return 0;
-}()};
+}};
 
 void link_pad_callback(GstElement *source, GstPad *pad, GstElement *sink) {
   static_cast<void>(source);
@@ -193,3 +187,24 @@ void gst_pipeline_destroy(GstElement *pipeline) {
 
 } // namespace
 } // namespace fcarouge::sample
+
+//! @brief Plays the media given as its argument, the path of a file or a URI.
+auto main(int argc, char **argv) -> int {
+  // Initialize the GStreamer library to enable framework usage, or terminate.
+  gst_init(&argc, &argv);
+
+  if (argc != 2) {
+    std::cerr << "Usage: gstkalman_sample_application_driver <file or URI>\n";
+    return 1;
+  }
+
+  const gchar *const media{argv[1]};
+  const std::unique_ptr<gchar, fcarouge::sample::release<g_free>> uri{
+      gst_uri_is_valid(media) == TRUE ? g_strdup(media)
+                                      : gst_filename_to_uri(media, nullptr)};
+  assert(uri.get() && "Failed to convert the path of the media to a URI.");
+
+  fcarouge::sample::application(uri.get());
+
+  return 0;
+}
