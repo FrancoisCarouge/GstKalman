@@ -149,9 +149,18 @@ Variables</h2></td></tr>
 <div class="line">         GST_FLOW_ERROR);</div>
 <div class="line">  assert(gst_harness_push(harness.get(), gst_buffer_new()) == GST_FLOW_ERROR);</div>
 <div class="line"> </div>
+<div class="line">  </div>
+<div class="line">  gst_harness_set_src_caps_str(</div>
+<div class="line">      harness.get(),</div>
+<div class="line">      <span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=65536,height=65536,framerate=30/1&quot;</span>);</div>
+<div class="line"> </div>
+<div class="line">  assert(gst_harness_push(harness.get(),</div>
+<div class="line">                          gst_buffer_new_memdup(part.data(), part.size())) ==</div>
+<div class="line">         GST_FLOW_ERROR);</div>
+<div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000005">Test</a></b></dt><dd>Verifies a buffer smaller than its frame is an error, whether it holds a part of the frame or nothing. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000004">Test</a></b></dt><dd>Verifies a buffer smaller than its frame is an error, whether it holds a part of the frame or nothing, and however large the frame is. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="incomplete_8cpp_source.xhtml#l00050">50</a> of file <a class="el" href="incomplete_8cpp_source.xhtml">incomplete.cpp</a>.</p>
 

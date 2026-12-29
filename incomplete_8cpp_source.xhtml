@@ -181,12 +181,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('incomplete_8cp
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>         GST_FLOW_ERROR);</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  assert(gst_harness_push(harness.get(), gst_buffer_new()) == GST_FLOW_ERROR);</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>}()};</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  <span class="comment">// The number of pixels of this frame does not fit in an `int`.</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  gst_harness_set_src_caps_str(</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>      harness.get(),</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>      <span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=65536,height=65536,framerate=30/1&quot;</span>);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  assert(gst_harness_push(harness.get(),</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>                          gst_buffer_new_memdup(part.data(), part.size())) ==</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>         GST_FLOW_ERROR);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>}()};</div>
 </div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>} <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>} <span class="comment">// namespace</span></div>
 </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>} <span class="comment">// namespace fcarouge::test</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>} <span class="comment">// namespace fcarouge::test</span></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03_xhtml_a322a2aed6b1bf364facb0982929e7197"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03.xhtml#a322a2aed6b1bf364facb0982929e7197">fcarouge::test::anonymous_namespace{incomplete.cpp}::test</a></div><div class="ttdeci">const auto test</div><div class="ttdef"><b>Definition</b> <a href="#l00050">incomplete.cpp:50</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1test.xhtml">fcarouge::test</a></div><div class="ttdoc">Unit, integration, regression, and usage tests.</div></div>
 </div><!-- fragment --></div><!-- contents -->

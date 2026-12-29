@@ -146,17 +146,20 @@ Variables</h2></td></tr>
 <div class="line">  }};</div>
 <div class="line"> </div>
 <div class="line">  assert(read(<span class="stringliteral">&quot;p&quot;</span>) == 1.F);</div>
+<div class="line">  assert(read(<span class="stringliteral">&quot;q&quot;</span>) == 0.F);</div>
 <div class="line">  assert(read(<span class="stringliteral">&quot;r&quot;</span>) == 1.F);</div>
 <div class="line"> </div>
 <div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;100&quot;</span>);</div>
+<div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;q&quot;</span>, <span class="stringliteral">&quot;0.5&quot;</span>);</div>
 <div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;25.5&quot;</span>);</div>
 <div class="line"> </div>
 <div class="line">  assert(read(<span class="stringliteral">&quot;p&quot;</span>) == 100.F);</div>
+<div class="line">  assert(read(<span class="stringliteral">&quot;q&quot;</span>) == 0.5F);</div>
 <div class="line">  assert(read(<span class="stringliteral">&quot;r&quot;</span>) == 25.5F);</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000011">Test</a></b></dt><dd>Verifies the properties read back their default values, then the values they are set to. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000010">Test</a></b></dt><dd>Verifies the properties read back their default values, then the values they are set to. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="properties_8cpp_source.xhtml#l00049">49</a> of file <a class="el" href="properties_8cpp_source.xhtml">properties.cpp</a>.</p>
 

@@ -4,7 +4,7 @@
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="391,80,392,116,387,113,388,85"/>
 <area shape="rect" id="Node000003" href="$model_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="152,225,372,286"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,185,299,226,296,222,340,188"/>
-<area shape="rect" id="Node000006" href="$motion_8cpp.xhtml" title=" " alt="" coords="396,233,639,278"/>
+<area shape="rect" id="Node000006" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="396,233,639,278"/>
 <area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="438,184,495,233,489,233,436,189"/>
 <area shape="rect" id="Node000004" href="$gstkalman_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,334,249,379"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="211,295,158,336,155,332,206,297"/>

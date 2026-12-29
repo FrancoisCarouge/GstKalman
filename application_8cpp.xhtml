@@ -119,13 +119,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('application_8c
 <div class="textblock"><code>#include &lt;glib-object.h&gt;</code><br />
 <code>#include &lt;gst/gst.h&gt;</code><br />
 <code>#include &lt;cassert&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
 </div><div class="textblock"><div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for application.cpp:</div>
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp__incl.svg" width="528" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp__incl.svg" width="631" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="application_8cpp_source.xhtml">Go to the source code of this file.</a></p>
@@ -151,12 +152,75 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6e4b87365fcbbbe3697ccdfa16dfa550"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bus watch callback to quit execution context on media stop.  <br /></td></tr>
 <tr class="memitem:a5558ba9a57aa74f9a6029684b70b7cbb" id="r_a5558ba9a57aa74f9a6029684b70b7cbb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a5558ba9a57aa74f9a6029684b70b7cbb">fcarouge::sample::anonymous_namespace{application.cpp}::gst_pipeline_destroy</a> (GstElement *pipeline)</td></tr>
 <tr class="memdesc:a5558ba9a57aa74f9a6029684b70b7cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pipeline cleanup scope deleter.  <br /></td></tr>
+<tr class="memitem:a808f40e2e9d6eb5463165c031dfa3eb1" id="r_a808f40e2e9d6eb5463165c031dfa3eb1"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a808f40e2e9d6eb5463165c031dfa3eb1">main</a> (int argc, char **argv) -&gt; int</td></tr>
+<tr class="memdesc:a808f40e2e9d6eb5463165c031dfa3eb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plays the media given as its argument, the path of a file or a URI.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a9f601425e3e0128f32d14de6781387c1" id="r_a9f601425e3e0128f32d14de6781387c1"><td class="memItemLeft">const auto&#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a9f601425e3e0128f32d14de6781387c1">fcarouge::sample::anonymous_namespace{application.cpp}::application</a></td></tr>
-<tr class="memdesc:a9f601425e3e0128f32d14de6781387c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application example demonstrating usage of the Kalman element.  <br /></td></tr>
+<tr class="memitem:a62afd2941ab0380d645661121cfee41a" id="r_a62afd2941ab0380d645661121cfee41a"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a62afd2941ab0380d645661121cfee41a">fcarouge::sample::anonymous_namespace{application.cpp}::application</a></td></tr>
+<tr class="memdesc:a62afd2941ab0380d645661121cfee41a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application example demonstrating usage of the Kalman element.  <br /></td></tr>
 </table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a808f40e2e9d6eb5463165c031dfa3eb1" name="a808f40e2e9d6eb5463165c031dfa3eb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a808f40e2e9d6eb5463165c031dfa3eb1">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto main </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char **</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>&#160;) -&gt; int</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Plays the media given as its argument, the path of a file or a URI. </p>
+
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00192">192</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  192</span>                                        {</div>
+<div class="line"><span class="lineno">  193</span>  <span class="comment">// Initialize the GStreamer library to enable framework usage, or terminate.</span></div>
+<div class="line"><span class="lineno">  194</span>  gst_init(&amp;argc, &amp;argv);</div>
+<div class="line"><span class="lineno">  195</span> </div>
+<div class="line"><span class="lineno">  196</span>  <span class="keywordflow">if</span> (argc != 2) {</div>
+<div class="line"><span class="lineno">  197</span>    std::cerr &lt;&lt; <span class="stringliteral">&quot;Usage: gstkalman_sample_application_driver &lt;file or URI&gt;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  198</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">  199</span>  }</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>  <span class="keyword">const</span> gchar *<span class="keyword">const</span> media{argv[1]};</div>
+<div class="line"><span class="lineno">  202</span>  <span class="keyword">const</span> std::unique_ptr&lt;gchar, fcarouge::sample::release&lt;g_free&gt;&gt; uri{</div>
+<div class="line"><span class="lineno">  203</span>      gst_uri_is_valid(media) == TRUE ? g_strdup(media)</div>
+<div class="line"><span class="lineno">  204</span>                                      : gst_filename_to_uri(media, nullptr)};</div>
+<div class="line"><span class="lineno">  205</span>  assert(uri.get() &amp;&amp; <span class="stringliteral">&quot;Failed to convert the path of the media to a URI.&quot;</span>);</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>  fcarouge::sample::application(uri.get());</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>  <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  210</span>}</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00192">main()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00192">main()</a>.</p>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp_a808f40e2e9d6eb5463165c031dfa3eb1_cgraph.svg" width="66" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary">
+</div>
+<div id="dynsection-2-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp_a808f40e2e9d6eb5463165c031dfa3eb1_icgraph.svg" width="66" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

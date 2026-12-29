@@ -1,9 +1,9 @@
 <map id="anonymous_namespace{gstkalman.cpp}::GstKalman" name="anonymous_namespace{gstkalman.cpp}::GstKalman">
-<area shape="rect" id="Node000001" title="The GStreamer Kalman filter video plugin element datastructure." alt="" coords="135,503,336,592"/>
+<area shape="rect" id="Node000001" title="The GStreamer Kalman filter video plugin element datastructure." alt="" coords="135,525,336,615"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,327,135,399"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,396,125,437,159,477,172,492,167,492,155,481,121,440,93,402"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,396,121,448,159,500,171,514,166,513,155,503,116,450,88,402"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="160,318,311,408"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,405,238,487,233,485,234,409"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="237,405,238,509,233,507,234,409"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="159,151,200,223"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="172,220,172,258,178,294,183,304,177,304,173,295,166,258,171,225"/>
 <area shape="rect" id="Node000005" title=" " alt="" coords="231,151,349,223"/>
@@ -11,5 +11,5 @@
 <area shape="rect" id="Node000006" title=" " alt="" coords="281,5,300,78"/>
 <area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="291,75,293,134,288,133,289,80"/>
 <area shape="rect" id="Node000007" title=" " alt="" coords="336,327,375,399"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="343,397,324,439,299,480,290,492,287,488,295,478,319,437,339,401"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="346,397,327,450,299,503,291,514,288,510,295,500,322,448,342,401"/>
 </map>

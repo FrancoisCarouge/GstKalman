@@ -32,6 +32,9 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{restart.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml#aca2cb2d4187354111023dbf7a6f9a540", null ]
     ] ],
+    [ "anonymous_namespace{rounding.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02rounding_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02rounding_8cpp_03.xhtml#ac5469156e940a58267c8736b9f690884", null ]
+    ] ],
     [ "anonymous_namespace{seek.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml#abbceab0b00669e28fdf0e730bd196066", null ]
     ] ],

@@ -134,8 +134,8 @@ Typedefs</h2></td></tr>
 <tr class="memdesc:a2e298be1cf54c3e41b0029d11890b5d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variance of the value of a pixel.  <br /></td></tr>
 <tr class="memitem:a0b4d59d6edb39033a203d60c8cdbddaf" id="r_a0b4d59d6edb39033a203d60c8cdbddaf"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a0b4d59d6edb39033a203d60c8cdbddaf">state</a> = <a class="el" href="namespacefcarouge.xhtml#af7bc66861f2dc43d65c488677380f162">typed_sparse_column_vector</a>&lt;float, sparse::dense&lt;1, 1&gt;, <a class="el" href="#a1f9690fc5c1b4c409c39307ec88467f6">value</a>&gt;</td></tr>
 <tr class="memdesc:a0b4d59d6edb39033a203d60c8cdbddaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state, and the output, of the filter: the value of the pixel.  <br /></td></tr>
-<tr class="memitem:a587df7a41aa0645f6520877b5b654d4a" id="r_a587df7a41aa0645f6520877b5b654d4a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a587df7a41aa0645f6520877b5b654d4a">filter</a></td></tr>
-<tr class="memdesc:a587df7a41aa0645f6520877b5b654d4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter of the value of a pixel.  <br /></td></tr>
+<tr class="memitem:aadebe501f4f944e972c90565b4e91bc8" id="r_aadebe501f4f944e972c90565b4e91bc8"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aadebe501f4f944e972c90565b4e91bc8">filter</a></td></tr>
+<tr class="memdesc:aadebe501f4f944e972c90565b4e91bc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter of the value of a pixel.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -144,27 +144,27 @@ Variables</h2></td></tr>
 <tr class="memitem:a25ecad841a82e786e0e4d92cb5a2cec6" id="r_a25ecad841a82e786e0e4d92cb5a2cec6"><td class="memItemLeft">fcarouge::pixel::level&#160;</td><td class="memItemRight"><a class="el" href="#a25ecad841a82e786e0e4d92cb5a2cec6">level</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="a587df7a41aa0645f6520877b5b654d4a" name="a587df7a41aa0645f6520877b5b654d4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a587df7a41aa0645f6520877b5b654d4a">&#9670;&#160;</a></span>filter</h2>
+<a id="aadebe501f4f944e972c90565b4e91bc8" name="aadebe501f4f944e972c90565b4e91bc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadebe501f4f944e972c90565b4e91bc8">&#9670;&#160;</a></span>filter</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="#a587df7a41aa0645f6520877b5b654d4a">fcarouge::pixel::filter</a></td>
+          <td class="memname">using <a class="el" href="#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line"><span class="keyword">decltype</span>(kalman{fcarouge::state{<a class="code hl_typedef" href="#a0b4d59d6edb39033a203d60c8cdbddaf">state</a>{}}, output&lt;state&gt;,</div>
-<div class="line">                              estimate_uncertainty{<a class="code hl_typedef" href="#a2e298be1cf54c3e41b0029d11890b5d6">variance</a>{}},</div>
-<div class="line">                              output_uncertainty{<a class="code hl_typedef" href="#a2e298be1cf54c3e41b0029d11890b5d6">variance</a>{}}})</div>
+<b>Initial value:</b><div class="fragment"><div class="line"><span class="keyword">decltype</span>(kalman{</div>
+<div class="line">   fcarouge::state{<a class="code hl_typedef" href="#a0b4d59d6edb39033a203d60c8cdbddaf">state</a>{}}, output&lt;state&gt;, estimate_uncertainty{<a class="code hl_typedef" href="#a2e298be1cf54c3e41b0029d11890b5d6">variance</a>{}},</div>
+<div class="line">   process_uncertainty{<a class="code hl_typedef" href="#a2e298be1cf54c3e41b0029d11890b5d6">variance</a>{}}, output_uncertainty{<a class="code hl_typedef" href="#a2e298be1cf54c3e41b0029d11890b5d6">variance</a>{}}})</div>
 <div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml_a0b4d59d6edb39033a203d60c8cdbddaf"><div class="ttname"><a href="#a0b4d59d6edb39033a203d60c8cdbddaf">fcarouge::pixel::state</a></div><div class="ttdeci">typed_sparse_column_vector&lt; float, sparse::dense&lt; 1, 1 &gt;, value &gt; state</div><div class="ttdoc">The state, and the output, of the filter: the value of the pixel.</div><div class="ttdef"><b>Definition</b> <a href="model_8hpp_source.xhtml#l00074">model.hpp:74</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml_a2e298be1cf54c3e41b0029d11890b5d6"><div class="ttname"><a href="#a2e298be1cf54c3e41b0029d11890b5d6">fcarouge::pixel::variance</a></div><div class="ttdeci">mp_units::quantity&lt; pow&lt; 2 &gt;(intensity[level]), float &gt; variance</div><div class="ttdoc">The variance of the value of a pixel.</div><div class="ttdef"><b>Definition</b> <a href="model_8hpp_source.xhtml#l00071">model.hpp:71</a></div></div>
 </div><!-- fragment -->
 <p>The filter of the value of a pixel. </p>
-<p>The value is constant: there is neither a prediction nor a process uncertainty. The estimate is then the average of the measurements and of the initial value, each weighted by the inverse of its variance. </p>
+<p>The value is constant, but for its process uncertainty: a prediction keeps the estimate, and adds to its uncertainty. Without process uncertainty, the estimate is the average of the measurements and of the initial value, each weighted by the inverse of its variance. </p>
 
-<p class="definition">Definition at line <a class="el" href="model_8hpp_source.xhtml#l00081">81</a> of file <a class="el" href="model_8hpp_source.xhtml">model.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="model_8hpp_source.xhtml#l00082">82</a> of file <a class="el" href="model_8hpp_source.xhtml">model.hpp</a>.</p>
 
 </div>
 </div>

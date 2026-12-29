@@ -133,8 +133,8 @@ Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a9f601425e3e0128f32d14de6781387c1" id="r_a9f601425e3e0128f32d14de6781387c1"><td class="memItemLeft">const auto&#160;</td><td class="memItemRight"><a class="el" href="#a9f601425e3e0128f32d14de6781387c1">application</a></td></tr>
-<tr class="memdesc:a9f601425e3e0128f32d14de6781387c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application example demonstrating usage of the Kalman element.  <br /></td></tr>
+<tr class="memitem:a62afd2941ab0380d645661121cfee41a" id="r_a62afd2941ab0380d645661121cfee41a"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a62afd2941ab0380d645661121cfee41a">application</a></td></tr>
+<tr class="memdesc:a62afd2941ab0380d645661121cfee41a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application example demonstrating usage of the Kalman element.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a5558ba9a57aa74f9a6029684b70b7cbb" name="a5558ba9a57aa74f9a6029684b70b7cbb"></a>
@@ -154,19 +154,19 @@ Variables</h2></td></tr>
 
 <p>Pipeline cleanup scope deleter. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00185">185</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  185</span>                                                {</div>
-<div class="line"><span class="lineno">  186</span>  <span class="comment">// Clean stop the pipeline before destrution.</span></div>
-<div class="line"><span class="lineno">  187</span>  <span class="keyword">const</span> GstStateChangeReturn state_changed{</div>
-<div class="line"><span class="lineno">  188</span>      gst_element_set_state(pipeline, GST_STATE_NULL)};</div>
-<div class="line"><span class="lineno">  189</span>  assert(state_changed != GST_STATE_CHANGE_FAILURE &amp;&amp;</div>
-<div class="line"><span class="lineno">  190</span>         <span class="stringliteral">&quot;Failed to clear the pipeline.&quot;</span>);</div>
-<div class="line"><span class="lineno">  191</span>  gst_object_unref(pipeline);</div>
-<div class="line"><span class="lineno">  192</span>};</div>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00179">179</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  179</span>                                                {</div>
+<div class="line"><span class="lineno">  180</span>  <span class="comment">// Clean stop the pipeline before destrution.</span></div>
+<div class="line"><span class="lineno">  181</span>  <span class="keyword">const</span> GstStateChangeReturn state_changed{</div>
+<div class="line"><span class="lineno">  182</span>      gst_element_set_state(pipeline, GST_STATE_NULL)};</div>
+<div class="line"><span class="lineno">  183</span>  assert(state_changed != GST_STATE_CHANGE_FAILURE &amp;&amp;</div>
+<div class="line"><span class="lineno">  184</span>         <span class="stringliteral">&quot;Failed to clear the pipeline.&quot;</span>);</div>
+<div class="line"><span class="lineno">  185</span>  gst_object_unref(pipeline);</div>
+<div class="line"><span class="lineno">  186</span>};</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00185">gst_pipeline_destroy()</a>.</p>
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00179">gst_pipeline_destroy()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00185">gst_pipeline_destroy()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00179">gst_pipeline_destroy()</a>.</p>
 <div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
@@ -208,43 +208,43 @@ Variables</h2></td></tr>
 
 <p>Signal callback to link raw video pad to sink. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00140">140</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  140</span>                                                                          {</div>
-<div class="line"><span class="lineno">  141</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(source);</div>
-<div class="line"><span class="lineno">  142</span> </div>
-<div class="line"><span class="lineno">  143</span>  <span class="comment">// Obtain the media capabilities of the pad.</span></div>
-<div class="line"><span class="lineno">  144</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, release&lt;gst_caps_unref&gt;&gt; pad_capabilities{</div>
-<div class="line"><span class="lineno">  145</span>      gst_pad_get_current_caps(pad)};</div>
-<div class="line"><span class="lineno">  146</span>  assert(pad_capabilities.get() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s capabilities.&quot;</span>);</div>
-<div class="line"><span class="lineno">  147</span> </div>
-<div class="line"><span class="lineno">  148</span>  <span class="comment">// Obtain the capabilities data.</span></div>
-<div class="line"><span class="lineno">  149</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *capabilities_data{</div>
-<div class="line"><span class="lineno">  150</span>      gst_caps_get_structure(pad_capabilities.get(), 0)};</div>
-<div class="line"><span class="lineno">  151</span>  assert(capabilities_data &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s capabilities data.&quot;</span>);</div>
-<div class="line"><span class="lineno">  152</span> </div>
-<div class="line"><span class="lineno">  153</span>  <span class="comment">// View the name of the capabilities.</span></div>
-<div class="line"><span class="lineno">  154</span>  <span class="keyword">const</span> std::string_view capabilities_name{</div>
-<div class="line"><span class="lineno">  155</span>      gst_structure_get_name(capabilities_data)};</div>
-<div class="line"><span class="lineno">  156</span>  assert(!capabilities_name.empty() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s type.&quot;</span>);</div>
-<div class="line"><span class="lineno">  157</span> </div>
-<div class="line"><span class="lineno">  158</span>  <span class="comment">// Ignore all pads but the one offering raw video support.</span></div>
-<div class="line"><span class="lineno">  159</span>  <span class="keywordflow">if</span> (!capabilities_name.starts_with(<span class="stringliteral">&quot;video/x-raw&quot;</span>)) {</div>
-<div class="line"><span class="lineno">  160</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  161</span>  }</div>
-<div class="line"><span class="lineno">  162</span> </div>
-<div class="line"><span class="lineno">  163</span>  <span class="comment">// Obtain the existing pad of the sink element.</span></div>
-<div class="line"><span class="lineno">  164</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstPad, release&lt;gst_object_unref&gt;&gt; sink_pad{</div>
-<div class="line"><span class="lineno">  165</span>      gst_element_get_static_pad(sink, <span class="stringliteral">&quot;sink&quot;</span>)};</div>
-<div class="line"><span class="lineno">  166</span>  assert(sink_pad.get() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the sink pad.&quot;</span>);</div>
-<div class="line"><span class="lineno">  167</span> </div>
-<div class="line"><span class="lineno">  168</span>  <span class="comment">// Link the source and sink pads together.</span></div>
-<div class="line"><span class="lineno">  169</span>  <span class="keyword">const</span> GstPadLinkReturn link_status{gst_pad_link(pad, sink_pad.get())};</div>
-<div class="line"><span class="lineno">  170</span>  assert(link_status == GST_PAD_LINK_OK &amp;&amp; <span class="stringliteral">&quot;Failed to link the sink pad.&quot;</span>);</div>
-<div class="line"><span class="lineno">  171</span>}</div>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00134">134</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  134</span>                                                                          {</div>
+<div class="line"><span class="lineno">  135</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(source);</div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>  <span class="comment">// Obtain the media capabilities of the pad.</span></div>
+<div class="line"><span class="lineno">  138</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, release&lt;gst_caps_unref&gt;&gt; pad_capabilities{</div>
+<div class="line"><span class="lineno">  139</span>      gst_pad_get_current_caps(pad)};</div>
+<div class="line"><span class="lineno">  140</span>  assert(pad_capabilities.get() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s capabilities.&quot;</span>);</div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>  <span class="comment">// Obtain the capabilities data.</span></div>
+<div class="line"><span class="lineno">  143</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *capabilities_data{</div>
+<div class="line"><span class="lineno">  144</span>      gst_caps_get_structure(pad_capabilities.get(), 0)};</div>
+<div class="line"><span class="lineno">  145</span>  assert(capabilities_data &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s capabilities data.&quot;</span>);</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>  <span class="comment">// View the name of the capabilities.</span></div>
+<div class="line"><span class="lineno">  148</span>  <span class="keyword">const</span> std::string_view capabilities_name{</div>
+<div class="line"><span class="lineno">  149</span>      gst_structure_get_name(capabilities_data)};</div>
+<div class="line"><span class="lineno">  150</span>  assert(!capabilities_name.empty() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the pad&#39;s type.&quot;</span>);</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>  <span class="comment">// Ignore all pads but the one offering raw video support.</span></div>
+<div class="line"><span class="lineno">  153</span>  <span class="keywordflow">if</span> (!capabilities_name.starts_with(<span class="stringliteral">&quot;video/x-raw&quot;</span>)) {</div>
+<div class="line"><span class="lineno">  154</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  155</span>  }</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>  <span class="comment">// Obtain the existing pad of the sink element.</span></div>
+<div class="line"><span class="lineno">  158</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstPad, release&lt;gst_object_unref&gt;&gt; sink_pad{</div>
+<div class="line"><span class="lineno">  159</span>      gst_element_get_static_pad(sink, <span class="stringliteral">&quot;sink&quot;</span>)};</div>
+<div class="line"><span class="lineno">  160</span>  assert(sink_pad.get() &amp;&amp; <span class="stringliteral">&quot;Failed to obtain the sink pad.&quot;</span>);</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>  <span class="comment">// Link the source and sink pads together.</span></div>
+<div class="line"><span class="lineno">  163</span>  <span class="keyword">const</span> GstPadLinkReturn link_status{gst_pad_link(pad, sink_pad.get())};</div>
+<div class="line"><span class="lineno">  164</span>  assert(link_status == GST_PAD_LINK_OK &amp;&amp; <span class="stringliteral">&quot;Failed to link the sink pad.&quot;</span>);</div>
+<div class="line"><span class="lineno">  165</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00140">link_pad_callback()</a>.</p>
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00134">link_pad_callback()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00140">link_pad_callback()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00134">link_pad_callback()</a>.</p>
 <div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary">
 </div>
@@ -286,22 +286,22 @@ Variables</h2></td></tr>
 
 <p>Bus watch callback to quit execution context on media stop. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00173">173</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  173</span>                                                                  {</div>
-<div class="line"><span class="lineno">  174</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(bus);</div>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00167">167</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  167</span>                                                                  {</div>
+<div class="line"><span class="lineno">  168</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(bus);</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>  <span class="comment">// Stop the execution context if the media ended or errored.</span></div>
+<div class="line"><span class="lineno">  171</span>  <span class="keywordflow">if</span> (<span class="keyword">const</span> GstMessageType message_type{GST_MESSAGE_TYPE(message)};</div>
+<div class="line"><span class="lineno">  172</span>      message_type == GST_MESSAGE_EOS || message_type == GST_MESSAGE_ERROR) {</div>
+<div class="line"><span class="lineno">  173</span>    g_main_loop_quit(<span class="keyword">static_cast&lt;</span>GMainLoop *<span class="keyword">&gt;</span>(loop));</div>
+<div class="line"><span class="lineno">  174</span>  }</div>
 <div class="line"><span class="lineno">  175</span> </div>
-<div class="line"><span class="lineno">  176</span>  <span class="comment">// Stop the execution context if the media ended or errored.</span></div>
-<div class="line"><span class="lineno">  177</span>  <span class="keywordflow">if</span> (<span class="keyword">const</span> GstMessageType message_type{GST_MESSAGE_TYPE(message)};</div>
-<div class="line"><span class="lineno">  178</span>      message_type == GST_MESSAGE_EOS || message_type == GST_MESSAGE_ERROR) {</div>
-<div class="line"><span class="lineno">  179</span>    g_main_loop_quit(<span class="keyword">static_cast&lt;</span>GMainLoop *<span class="keyword">&gt;</span>(loop));</div>
-<div class="line"><span class="lineno">  180</span>  }</div>
-<div class="line"><span class="lineno">  181</span> </div>
-<div class="line"><span class="lineno">  182</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  183</span>}</div>
+<div class="line"><span class="lineno">  176</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  177</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00173">quit_callback()</a>.</p>
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00167">quit_callback()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00173">quit_callback()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00167">quit_callback()</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary">
 </div>
@@ -318,22 +318,30 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="a9f601425e3e0128f32d14de6781387c1" name="a9f601425e3e0128f32d14de6781387c1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f601425e3e0128f32d14de6781387c1">&#9670;&#160;</a></span>application</h2>
+<a id="a62afd2941ab0380d645661121cfee41a" name="a62afd2941ab0380d645661121cfee41a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62afd2941ab0380d645661121cfee41a">&#9670;&#160;</a></span>application</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const auto fcarouge::sample::anonymous_namespace{application.cpp}::application</td>
+          <td class="memname">auto fcarouge::sample::anonymous_namespace{application.cpp}::application</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>Application example demonstrating usage of the Kalman element. </p>
 <p>Demonstrates a GStreamer application. Sets up a media pipeline. Plays a file from a URI. Converts the media to raw video. Filters the frames with a Kalman filter. Plays the video filtered video out. Also sets up a bus watch and pad linking callbacks in support of the pipeline. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00069">69</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00070">70</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
 
 </div>
 </div>

@@ -42,7 +42,7 @@
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="motion_8cpp.xhtml" target="_top" xlink:title=" ">
+<g id="a_Node000005"><a xlink:href="linalg_2motion_8cpp.xhtml" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="475.5,-109.38 293,-109.38 293,-75.88 475.5,-75.88 475.5,-109.38"/>
 <text xml:space="preserve" text-anchor="start" x="301" y="-95.88" font-family="Helvetica,sans-Serif" font-size="10.00">/home/runner/work/GstKalman</text>
 <text xml:space="preserve" text-anchor="middle" x="384.25" y="-83.12" font-family="Helvetica,sans-Serif" font-size="10.00">/GstKalman/test/linalg/motion.cpp</text>

@@ -2,6 +2,7 @@ var namespaceanonymous__namespace_02gstkalman_8cpp_03 =
 [
     [ "property", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml", [
       [ "p", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a0449090e5f69497cb69941af1630a085", null ],
+      [ "q", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#a38571e65b0d95a7a69a7a7780768957f", null ],
       [ "r", "namespaceanonymous__namespace_02gstkalman_8cpp_03_1_1property.xhtml#aa05155d70561e7f75c5c10386a67145b", null ]
     ] ],
     [ "GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman" ],
