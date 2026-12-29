@@ -6,6 +6,10 @@ All notable changes to GstKalman are documented here. The format follows [Keep a
 
 No version is released yet. These are the changes since the development of 2022 and 2023, which introduced the `kalman` element.
 
+### Added
+
+- The `q` property of `kalman`, the process uncertainty: the variance of the change of a pixel in one second, 0 by default. Each frame counts for the time elapsed since the last one.
+
 ### Changed
 
 - The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.

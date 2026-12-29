@@ -98,7 +98,7 @@ Element Properties:
                         flags: readable, writable
                         Object of type "GstObject"
 
-  q                   : Initialize process uncertainty: the variance of the change of a pixel between two frames.
+  q                   : Initialize process uncertainty: the variance of the change of a pixel in one second.
                         flags: readable, writable
                         Float. Range:               0 -    3.402823e+38 Default:               0
 

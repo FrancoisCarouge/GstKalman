@@ -70,15 +70,23 @@ using value = mp_units::quantity<intensity[level], float>;
 //! @brief The variance of the value of a pixel.
 using variance = mp_units::quantity<pow<2>(intensity[level]), float>;
 
+//! @brief The time elapsed between two frames.
+using duration = mp_units::quantity<mp_units::si::second, float>;
+
+//! @brief The variance that the value of a pixel gains by unit of time.
+using variance_rate =
+    mp_units::quantity<pow<2>(intensity[level]) / mp_units::si::second, float>;
+
 //! @brief The state, and the output, of the filter: the value of the pixel.
 using state = typed_sparse_column_vector<float, sparse::dense<1, 1>, value>;
 
 //! @brief The filter of the value of a pixel.
 //!
 //! @details The value is constant, but for its process uncertainty: a
-//! prediction keeps the estimate, and adds to its uncertainty. Without process
-//! uncertainty, the estimate is the average of the measurements and of the
-//! initial value, each weighted by the inverse of its variance.
+//! prediction keeps the estimate, and adds to its uncertainty, in proportion to
+//! the time elapsed: a random walk. Without process uncertainty, the estimate
+//! is the average of the measurements and of the initial value, each weighted
+//! by the inverse of its variance.
 using filter = decltype(kalman{
     fcarouge::state{state{}}, output<state>, estimate_uncertainty{variance{}},
     process_uncertainty{variance{}}, output_uncertainty{variance{}}});

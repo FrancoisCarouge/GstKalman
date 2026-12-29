@@ -46,8 +46,8 @@ For more information, please refer to <https://unlicense.org> */
 namespace fcarouge::test {
 namespace {
 //! @test Verifies the process uncertainty lets each pixel follow a change: with
-//! these uncertainties, each frame halves the distance to the measurement,
-//! however many frames came before.
+//! these uncertainties and frame rate, each frame halves the distance to the
+//! measurement, however many frames came before.
 [[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
@@ -60,7 +60,7 @@ namespace {
        {120, 8, 100, 255}}};
 
   const std::unique_ptr<GstHarness, decltype(&gst_harness_teardown)> harness{
-      gst_harness_new_parse("kalman p=50 q=50 r=100"), gst_harness_teardown};
+      gst_harness_new_parse("kalman p=50 q=1500 r=100"), gst_harness_teardown};
   gst_harness_set_src_caps_str(
       harness.get(),
       "video/x-raw,format=GRAY8,width=4,height=1,framerate=30/1");
