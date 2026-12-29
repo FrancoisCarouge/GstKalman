@@ -311,7 +311,8 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 
   auto *element{gst_kalman_cast(element_base)};
   auto &filters{element->filters};
-  const std::size_t resolution{static_cast<std::size_t>(width * height)};
+  const std::size_t resolution{static_cast<std::size_t>(width) *
+                               static_cast<std::size_t>(height)};
 
   GstMapInfo map;
   if (gst_buffer_map(output, &map, GST_MAP_READWRITE) == FALSE) {
