@@ -75,12 +75,13 @@ using state = typed_sparse_column_vector<float, sparse::dense<1, 1>, value>;
 
 //! @brief The filter of the value of a pixel.
 //!
-//! @details The value is constant: there is neither a prediction nor a process
-//! uncertainty. The estimate is then the average of the measurements and of the
+//! @details The value is constant, but for its process uncertainty: a
+//! prediction keeps the estimate, and adds to its uncertainty. Without process
+//! uncertainty, the estimate is the average of the measurements and of the
 //! initial value, each weighted by the inverse of its variance.
-using filter = decltype(kalman{fcarouge::state{state{}}, output<state>,
-                               estimate_uncertainty{variance{}},
-                               output_uncertainty{variance{}}});
+using filter = decltype(kalman{
+    fcarouge::state{state{}}, output<state>, estimate_uncertainty{variance{}},
+    process_uncertainty{variance{}}, output_uncertainty{variance{}}});
 } // namespace fcarouge::pixel
 
 #endif // KALMAN_MODEL_HPP

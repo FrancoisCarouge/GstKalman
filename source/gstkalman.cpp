@@ -81,6 +81,9 @@ struct GstKalman {
   //! @brief The filter's initialization estimate uncertainty characteristics.
   float p;
 
+  //! @brief The filter's initialization process uncertainty characteristics.
+  float q;
+
   //! @brief The filter's initialization output uncertainty characteristics.
   float r;
 };
@@ -90,7 +93,8 @@ struct GstKalman {
 //! @details The framework reserves zero.
 namespace property {
 constexpr guint p{1};
-constexpr guint r{2};
+constexpr guint q{2};
+constexpr guint r{3};
 } // namespace property
 
 constexpr const gchar *name{"kalman"};
@@ -170,6 +174,12 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
       g_param_spec_float("p", "P", "Initialize estimate uncertainty.", 0.,
                          max_float, 1., described_readwrite));
   g_object_class_install_property(
+      object_klass, property::q,
+      g_param_spec_float("q", "Q",
+                         "Initialize process uncertainty: the variance of the "
+                         "change of a pixel between two frames.",
+                         0., max_float, 0., described_readwrite));
+  g_object_class_install_property(
       object_klass, property::r,
       g_param_spec_float("r", "R", "Initialize output uncertainty.", 0.,
                          max_float, 1., described_readwrite));
@@ -214,6 +224,11 @@ void gst_kalman_set_property(GObject *object, guint prop_id,
     element->p = g_value_get_float(value);
     GST_OBJECT_UNLOCK(object);
     break;
+  case property::q:
+    GST_OBJECT_LOCK(object);
+    element->q = g_value_get_float(value);
+    GST_OBJECT_UNLOCK(object);
+    break;
   case property::r:
     GST_OBJECT_LOCK(object);
     element->r = g_value_get_float(value);
@@ -234,6 +249,11 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
   case property::p:
     GST_OBJECT_LOCK(object);
     g_value_set_float(value, element->p);
+    GST_OBJECT_UNLOCK(object);
+    break;
+  case property::q:
+    GST_OBJECT_LOCK(object);
+    g_value_set_float(value, element->q);
     GST_OBJECT_UNLOCK(object);
     break;
   case property::r:
@@ -337,6 +357,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   if (resolution != filters.size()) {
     GST_OBJECT_LOCK(element);
     const auto p{element->p * pow<2>(level)};
+    const auto q{element->q * pow<2>(level)};
     const auto r{element->r * pow<2>(level)};
     GST_OBJECT_UNLOCK(element);
 
@@ -345,7 +366,8 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
     const fcarouge::pixel::filter initial{
         fcarouge::state{fcarouge::pixel::state{0.F * level}},
         fcarouge::output<fcarouge::pixel::state>,
-        fcarouge::estimate_uncertainty{p}, fcarouge::output_uncertainty{r}};
+        fcarouge::estimate_uncertainty{p}, fcarouge::process_uncertainty{q},
+        fcarouge::output_uncertainty{r}};
     filters.assign(resolution, initial);
     std::transform(
         std::execution::par_unseq, std::begin(pixels), std::end(pixels),
@@ -360,6 +382,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
         std::execution::par_unseq, std::begin(pixels), std::end(pixels),
         std::begin(filters), std::begin(pixels),
         []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
+          filter.predict();
           filter.update(static_cast<float>(pixel) * level);
           using limit = std::numeric_limits<Pixel>;
           constexpr float minimum{limit::min()};

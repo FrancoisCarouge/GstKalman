@@ -57,16 +57,20 @@ static_assert(not measurement<float>);
 static_assert(not measurement<pixel::variance>);
 static_assert(not measurement<mp_units::quantity<mp_units::si::second, float>>);
 
-//! @test Verifies the estimate is the average of the initial value and of the
-//! measurements, each weighted by the inverse of its variance.
+//! @test Verifies the prediction keeps the estimate and adds the process
+//! uncertainty to its own, and the update then averages the estimate and the
+//! measurement, each weighted by the inverse of its variance.
 [[maybe_unused]] const auto test{[] -> int {
   // Read when the test runs: the compiler otherwise runs the filter itself, and
   // leaves nothing to the sanitizers nor to the coverage.
   const volatile float measured{128.F};
 
   pixel::filter filter{state{pixel::state{64.F * level}}, output<pixel::state>,
-                       estimate_uncertainty{1.F * pow<2>(level)},
+                       estimate_uncertainty{0.25F * pow<2>(level)},
+                       process_uncertainty{0.75F * pow<2>(level)},
                        output_uncertainty{3.F * pow<2>(level)}};
+
+  filter.predict();
 
   assert(filter.x().at<>() == 64.F * level);
   assert(filter.p() == 1.F * pow<2>(level));
