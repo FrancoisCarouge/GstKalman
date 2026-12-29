@@ -40,4 +40,4 @@ add_executable(gstkalman_sample_application_driver "application.cpp")
 add_dependencies(gstkalman_sample_application_driver gstkalman_library)
 target_link_libraries(
   gstkalman_sample_application_driver
-  PRIVATE gstkalman_options PkgConfig::gstreamer-1.0 gstkalman_main)
+  PRIVATE gstkalman_options PkgConfig::gstreamer-1.0)
