@@ -44,6 +44,7 @@ pass("event")
 pass("formats")
 pass("incomplete")
 pass("lock")
+pass("measurement")
 pass("model")
 pass("motion")
 pass("padding")
@@ -56,7 +57,11 @@ pass("seek")
 pass("stream")
 pass("unknown")
 pass("unmappable")
+pass("unsupported")
 
+target_link_libraries(
+  gstkalman_kalman_measurement_pass_driver
+  PRIVATE gstkalman_model)
 target_link_libraries(
   gstkalman_kalman_model_pass_driver
   PRIVATE gstkalman_model)
