@@ -361,9 +361,14 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
         []<typename Pixel>(const Pixel &pixel, auto &filter) -> Pixel {
           filter.update(static_cast<float>(pixel) * level);
           using limit = std::numeric_limits<Pixel>;
+          constexpr float minimum{limit::min()};
+          constexpr float maximum{limit::max()};
+          constexpr float half{0.5F};
           const float estimate{
               filter.x().template at<>().numerical_value_in(level)};
-          return std::clamp<Pixel>(estimate, limit::min(), limit::max());
+          // In this order, an estimate which is not a number is the minimum.
+          return static_cast<Pixel>(
+              std::min(std::max(minimum, estimate), maximum) + half);
         });
   }
 
