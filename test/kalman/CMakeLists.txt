@@ -38,7 +38,9 @@ For more information, please refer to <https://unlicense.org> ]]
 
 pass("average")
 pass("backward")
+pass("colors")
 pass("constant")
+pass("conversion")
 pass("defaults")
 pass("elapsed")
 pass("empty")

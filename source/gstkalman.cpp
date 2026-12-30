@@ -53,6 +53,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <memory>
 #include <numeric>
 #include <span>
+#include <string_view>
 #include <vector>
 
 namespace {
@@ -77,11 +78,15 @@ struct GstKalman {
   //! @brief The transform base class providing default support.
   GstBaseTransform element;
 
-  //! @brief A Kalman filter for each pixel of the frame.
+  //! @brief A Kalman filter for each value of the frame: the luma of a pixel,
+  //! or one of its colors.
   std::vector<fcarouge::pixel::filter> filters;
 
   //! @brief The width of the frame of the filters, in pixels.
   gint width;
+
+  //! @brief The format of the frame of the filters, an interned string.
+  const gchar *format;
 
   //! @brief The filter's initialization estimate uncertainty characteristics.
   float p;
@@ -118,9 +123,10 @@ constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
 constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
 
 //! @brief The formats of the element: those which start by the luma of the
-//! picture, on its own, of one byte per pixel.
+//! picture, on its own, of one byte per pixel, and those of three colors per
+//! pixel, of one byte each.
 constexpr const gchar *capabilities{
-    "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444}"};
+    "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444,RGB,BGR}"};
 
 auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
@@ -337,7 +343,7 @@ auto gst_kalman_elapsed(const GstStructure *data, GstClockTime previous,
 }
 
 //! @brief Filters the pixels of the frame in place, and initializes the filters
-//! again on a change of resolution.
+//! again on a change of resolution or format.
 auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
                                    GstBuffer *output) -> GstFlowReturn {
 
@@ -361,6 +367,10 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   g_return_val_if_fail(gst_structure_get_int(source_data, "height", &height),
                        GST_FLOW_ERROR);
 
+  const gchar *format{
+      g_intern_string(gst_structure_get_string(source_data, "format"))};
+  g_return_val_if_fail(format, GST_FLOW_ERROR);
+
   auto *element{gst_kalman_cast(element_base)};
   auto &filters{element->filters};
 
@@ -369,7 +379,10 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
     return GST_FLOW_ERROR;
   }
 
-  const auto columns{static_cast<std::size_t>(width)};
+  // The values of a pixel are neighbors: its luma alone, or its three colors.
+  const std::string_view encoding{format};
+  const std::size_t colors{encoding == "RGB" or encoding == "BGR" ? 3U : 1U};
+  const std::size_t columns{static_cast<std::size_t>(width) * colors};
   const auto rows{static_cast<std::size_t>(height)};
   const std::size_t resolution{columns * rows};
 
@@ -392,7 +405,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   }
 
   //! @todo Support additional formats, hardwares, contexts, and strategies.
-  const std::span luma{map.data, stride * rows};
+  const std::span values{map.data, stride * rows};
 
   // The processors share the rows, as each one is too short to be shared.
   std::vector<std::size_t> indices(rows);
@@ -400,7 +413,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   const auto transform_pixels{[&](auto function) -> void {
     std::for_each(std::execution::par, std::begin(indices), std::end(indices),
                   [&](std::size_t row) -> void {
-                    const auto pixels{luma.subspan(row * stride, columns)};
+                    const auto pixels{values.subspan(row * stride, columns)};
                     const auto estimators{
                         std::span{filters}.subspan(row * columns, columns)};
                     std::transform(std::execution::unseq, std::begin(pixels),
@@ -411,8 +424,10 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 
   //! @todo Should this check be performed as an event, signal, or capabilities
   //! change instead of part of the transform?
-  if (resolution != filters.size() or width != element->width) {
+  if (resolution != filters.size() or width != element->width or
+      format != element->format) {
     element->width = width;
+    element->format = format;
 
     GST_OBJECT_LOCK(element);
     const auto p{element->p * pow<2>(level)};
