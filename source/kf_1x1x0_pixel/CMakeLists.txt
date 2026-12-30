@@ -1,4 +1,4 @@
-/* GStreamer Kalman Filter Video Plugin
+#[[ GStreamer Kalman Filter Video Plugin
 Version 0.1.0
 https://github.com/FrancoisCarouge/GstKalman
 
@@ -27,23 +27,14 @@ OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
-For more information, please refer to <https://unlicense.org> */
+For more information, please refer to <https://unlicense.org> ]]
 
-#include <fcarouge/kalman.hpp>
-#include <kalman/pixel_filter.hpp>
-
-namespace fcarouge::test {
-namespace {
-//! @brief A value of the type is a measurement of the filter.
-template <typename Type>
-concept measurement =
-    requires(pixel::filter filter, Type value) { filter.update(value); };
-
-//! @test Verifies the filter measures the value of a pixel only: neither a
-//! number, its variance, nor a duration.
-static_assert(measurement<pixel::value>);
-static_assert(not measurement<float>);
-static_assert(not measurement<pixel::variance>);
-static_assert(not measurement<mp_units::quantity<mp_units::si::second, float>>);
-} // namespace
-} // namespace fcarouge::test
+add_library(gstkalman_kf_1x1x0_pixel INTERFACE)
+target_sources(
+  gstkalman_kf_1x1x0_pixel
+  INTERFACE
+  FILE_SET "kf_1x1x0_pixel_headers"
+    TYPE "HEADERS"
+    BASE_DIRS "${CMAKE_CURRENT_SOURCE_DIR}/.."
+    FILES "kf_1x1x0_pixel.hpp")
+target_link_libraries(gstkalman_kf_1x1x0_pixel INTERFACE gstkalman_linalg)

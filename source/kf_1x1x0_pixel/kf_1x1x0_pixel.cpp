@@ -32,7 +32,7 @@ For more information, please refer to <https://unlicense.org> */
 //! @file
 //! @brief The GStreamer Kalman filter video plugin element implementation.
 
-#include "kalman/pixel_filter.hpp"
+#include "kf_1x1x0_pixel.hpp"
 
 #include <fcarouge/kalman.hpp>
 #include <glib-object.h>
@@ -59,14 +59,40 @@ template <auto Function> struct release {
 using fcarouge::pixel::level;
 using mp_units::si::second;
 
-//! @brief The GStreamer Kalman filter video plugin element datastructure.
+//! @brief The element `kalman`: it removes the noise of a raw video.
 //!
-//! @details A GObject, GLib, GStreamer compatible element datastructure. The
-//! framework allocates it as zeroed memory, without calling its constructor nor
-//! its destructor: `gst_kalman_init` and `gst_kalman_finalize` do so for the
-//! filters, and the framework sets the properties to their default values. The
-//! application sets the properties while the stream runs: the object's lock
-//! guards them.
+//! @details Each value of a frame, a luma, a color, or a transparency, has a
+//! Kalman filter of its own, kept from one frame to the next:
+//!
+//! @image html kf_1x1x0_pixel_layout.svg
+//!
+//! A filter measures its value, Z, and estimates what it is without the noise,
+//! X. The properties of the element are variances, the squares of deviations in
+//! levels of the values, from 0 to 255:
+//!
+//! - `p`, the estimate uncertainty, is how far the first frame may be from the
+//!   picture without the noise.
+//! - `q`, the process uncertainty, is how much a value may change in one
+//!   second.
+//! - `r`, the output uncertainty, is the noise of the video.
+//!
+//! Without `q`, the default, a filter averages the frames: its estimate is
+//! smooth, but late when the picture changes. With it, the estimate follows the
+//! change, and keeps more of the noise:
+//!
+//! @image html kf_1x1x0_pixel.svg
+//!
+//! GStreamer draws the graph of any pipeline: its elements, their pads and
+//! properties, and the capabilities between them. Here is that of
+//! `videotestsrc ! kalman p=100 r=100 ! fakesink`:
+//!
+//! @image html kf_1x1x0_pixel_pipeline.svg
+//!
+//! @note The framework allocates the element as zeroed memory, without calling
+//! its constructor nor its destructor: `gst_kalman_init` and
+//! `gst_kalman_finalize` do so for the filters, and the framework sets the
+//! properties to their default values. The application sets the properties
+//! while the stream runs: the object's lock guards them.
 struct GstKalman {
   //! @brief The transform base class providing default support.
   GstBaseTransform element;
