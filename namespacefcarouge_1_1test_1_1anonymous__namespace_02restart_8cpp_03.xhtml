@@ -152,8 +152,8 @@ Variables</h2></td></tr>
 <div class="line">        gst_harness_push_and_pull(</div>
 <div class="line">            harness.get(), gst_buffer_new_memdup(frame.data(), frame.size())),</div>
 <div class="line">        gst_buffer_unref};</div>
-<div class="line">    assert(gst_buffer_get_size(<a class="code hl_variable" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">filtered</a>.get()) == frame.size());</div>
-<div class="line">    assert(gst_buffer_memcmp(<a class="code hl_variable" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">filtered</a>.get(), 0, frame.data(), frame.size()) ==</div>
+<div class="line">    assert(gst_buffer_get_size(filtered.get()) == frame.size());</div>
+<div class="line">    assert(gst_buffer_memcmp(filtered.get(), 0, frame.data(), frame.size()) ==</div>
 <div class="line">           0);</div>
 <div class="line"> </div>
 <div class="line">    assert(gst_element_set_state(harness-&gt;element, GST_STATE_READY) ==</div>
@@ -162,8 +162,7 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03_xhtml_a33c634e5f5d87b329571d2ed25c9c50b"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">fcarouge::test::anonymous_namespace{formats.cpp}::filtered</a></div><div class="ttdeci">const auto filtered</div><div class="ttdef"><b>Definition</b> <a href="formats_8cpp_source.xhtml#l00051">formats.cpp:51</a></div></div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000015">Test</a></b></dt><dd>Verifies an element stopped then played again starts new filters: the first frame of the second stream is unchanged by those of the first. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000018">Test</a></b></dt><dd>Verifies an element stopped then played again starts new filters: the first frame of the second stream is unchanged by those of the first. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="restart_8cpp_source.xhtml#l00050">50</a> of file <a class="el" href="restart_8cpp_source.xhtml">restart.cpp</a>.</p>
 

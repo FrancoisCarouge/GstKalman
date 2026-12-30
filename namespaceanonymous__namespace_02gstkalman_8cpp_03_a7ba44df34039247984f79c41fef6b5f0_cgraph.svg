@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript" xlink:href="svg.min.js"/>
-<svg id="graph" class="graph" data-view-width="676" data-view-height="561" data-section-id="dynsection-8">
+<svg id="graph" class="graph" data-view-width="676" data-view-height="561" data-section-id="dynsection-10">
 <g id="viewport">
 <title>anonymous_namespace{gstkalman::cpp}::gst_kalman_get_type</title>
 <!-- Node1 -->
@@ -62,9 +62,9 @@
 </g>
 </g>
 <!-- Node1&#45;&gt;Node1 -->
-<g id="edge23_Node000001_Node000001" class="edge">
+<g id="edge25_Node000001_Node000001" class="edge">
 <title>Node1&#45;&gt;Node1</title>
-<g id="a_edge23_Node000001_Node000001"><a xlink:title=" ">
+<g id="a_edge25_Node000001_Node000001"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M35.56,-86.72C33.38,-96.39 43.94,-104.59 67.25,-104.59 81.09,-104.59 90.44,-101.7 95.29,-97.33"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="98.5,-98.75 98.45,-88.15 91.88,-96.47 98.5,-98.75"/>
 </a>
@@ -90,10 +90,10 @@
 </a>
 </g>
 </g>
-<!-- Node10 -->
-<g id="Node000010" class="node">
-<title>Node10</title>
-<g id="a_Node000010"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8" target="_top" xlink:title="Instantiates the element.">
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8" target="_top" xlink:title="Instantiates the element.">
 <polygon fill="white" stroke="#666666" points="305,-86.59 170.5,-86.59 170.5,-40.34 305,-40.34 305,-86.59"/>
 <text xml:space="preserve" text-anchor="start" x="178.5" y="-73.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
 <text xml:space="preserve" text-anchor="start" x="178.5" y="-60.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
@@ -101,10 +101,10 @@
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node10 -->
-<g id="edge24_Node000001_Node000010" class="edge">
-<title>Node1&#45;&gt;Node10</title>
-<g id="a_edge24_Node000001_Node000010"><a xlink:title=" ">
+<!-- Node1&#45;&gt;Node11 -->
+<g id="edge26_Node000001_Node000011" class="edge">
+<title>Node1&#45;&gt;Node11</title>
+<g id="a_edge26_Node000001_Node000011"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M134.85,-63.47C142.72,-63.47 150.82,-63.47 158.83,-63.47"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="158.57,-66.97 168.57,-63.47 158.57,-59.97 158.57,-66.97"/>
 </a>
@@ -123,10 +123,10 @@
 <g id="Node000003" class="node">
 <title>Node3</title>
 <g id="a_Node000003"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252" target="_top" xlink:title="Destroys the element.">
-<polygon fill="white" stroke="#666666" points="486.38,-534.59 351.88,-534.59 351.88,-488.34 486.38,-488.34 486.38,-534.59"/>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-521.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-508.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-495.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_finalize</text>
+<polygon fill="white" stroke="#666666" points="486.38,-370.59 351.88,-370.59 351.88,-324.34 486.38,-324.34 486.38,-370.59"/>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-357.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-344.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-331.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_finalize</text>
 </a>
 </g>
 </g>
@@ -134,8 +134,8 @@
 <g id="edge3_Node000002_Node000003" class="edge">
 <title>Node2&#45;&gt;Node3</title>
 <g id="a_edge3_Node000002_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M244.06,-289.04C254.96,-332.37 283.8,-425.19 341,-479.47 341.61,-480.05 342.23,-480.62 342.87,-481.18"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="340.41,-483.7 350.47,-487.01 344.67,-478.15 340.41,-483.7"/>
+<path fill="none" stroke="#63b8ff" d="M285.29,-288.98C302.67,-297.55 322.63,-307.17 341,-315.47 343.91,-316.78 346.89,-318.11 349.91,-319.43"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="348.31,-322.55 358.87,-323.31 351.09,-316.13 348.31,-322.55"/>
 </a>
 </g>
 </g>
@@ -143,10 +143,10 @@
 <g id="Node000005" class="node">
 <title>Node5</title>
 <g id="a_Node000005"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a2005b7da4040905ab49fdf8e36e86226" target="_top" xlink:title="Provides the element instance data on property request.">
-<polygon fill="white" stroke="#666666" points="486.38,-452.59 351.88,-452.59 351.88,-406.34 486.38,-406.34 486.38,-452.59"/>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-439.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-426.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-413.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_get_property</text>
+<polygon fill="white" stroke="#666666" points="486.38,-288.59 351.88,-288.59 351.88,-242.34 486.38,-242.34 486.38,-288.59"/>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-275.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-262.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-249.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_get_property</text>
 </a>
 </g>
 </g>
@@ -154,8 +154,8 @@
 <g id="edge8_Node000002_Node000005" class="edge">
 <title>Node2&#45;&gt;Node5</title>
 <g id="a_edge8_Node000002_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M251.76,-289C268.84,-318.01 301.38,-367.19 341,-397.47 342.13,-398.33 343.29,-399.18 344.48,-400.01"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="342.34,-402.8 352.66,-405.18 346.08,-396.88 342.34,-402.8"/>
+<path fill="none" stroke="#63b8ff" d="M305.29,-265.47C316.58,-265.47 328.4,-265.47 339.95,-265.47"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="339.88,-268.97 349.88,-265.47 339.88,-261.97 339.88,-268.97"/>
 </a>
 </g>
 </g>
@@ -163,10 +163,10 @@
 <g id="Node000006" class="node">
 <title>Node6</title>
 <g id="a_Node000006"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6a53fd8fd93200ec66472eced6154291" target="_top" xlink:title="Update the element instance data on property change.">
-<polygon fill="white" stroke="#666666" points="486.38,-370.59 351.88,-370.59 351.88,-324.34 486.38,-324.34 486.38,-370.59"/>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-357.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-344.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-331.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_set_property</text>
+<polygon fill="white" stroke="#666666" points="486.38,-206.59 351.88,-206.59 351.88,-160.34 486.38,-160.34 486.38,-206.59"/>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-193.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-180.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-167.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_set_property</text>
 </a>
 </g>
 </g>
@@ -174,8 +174,8 @@
 <g id="edge11_Node000002_Node000006" class="edge">
 <title>Node2&#45;&gt;Node6</title>
 <g id="a_edge11_Node000002_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M285.29,-288.98C302.67,-297.55 322.63,-307.17 341,-315.47 343.91,-316.78 346.89,-318.11 349.91,-319.43"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="348.31,-322.55 358.87,-323.31 351.09,-316.13 348.31,-322.55"/>
+<path fill="none" stroke="#63b8ff" d="M290.15,-241.97C310.79,-232.53 334.76,-221.58 356.34,-211.71"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="357.7,-214.94 365.34,-207.6 354.79,-208.57 357.7,-214.94"/>
 </a>
 </g>
 </g>
@@ -183,10 +183,10 @@
 <g id="Node000007" class="node">
 <title>Node7</title>
 <g id="a_Node000007"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#aa472c982d77b36f049fbd379c2c1a1ea" target="_top" xlink:title="Clears the filters when the frames which follow do not continue those before: after a flush,...">
-<polygon fill="white" stroke="#666666" points="486.38,-288.59 351.88,-288.59 351.88,-242.34 486.38,-242.34 486.38,-288.59"/>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-275.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-262.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-249.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_sink_event</text>
+<polygon fill="white" stroke="#666666" points="486.38,-124.59 351.88,-124.59 351.88,-78.34 486.38,-78.34 486.38,-124.59"/>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-111.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-98.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-85.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_sink_event</text>
 </a>
 </g>
 </g>
@@ -194,8 +194,8 @@
 <g id="edge14_Node000002_Node000007" class="edge">
 <title>Node2&#45;&gt;Node7</title>
 <g id="a_edge14_Node000002_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M305.29,-265.47C316.58,-265.47 328.4,-265.47 339.95,-265.47"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="339.88,-268.97 349.88,-265.47 339.88,-261.97 339.88,-268.97"/>
+<path fill="none" stroke="#63b8ff" d="M256.74,-241.97C276.01,-217.67 308.27,-179.46 341,-151.47 349.28,-144.39 358.63,-137.53 367.89,-131.27"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="369.76,-134.23 376.2,-125.82 365.91,-128.38 369.76,-134.23"/>
 </a>
 </g>
 </g>
@@ -203,10 +203,10 @@
 <g id="Node000008" class="node">
 <title>Node8</title>
 <g id="a_Node000008"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a82e5d4c691575b77df55fd25e347652e" target="_top" xlink:title="Frees the filters when the stream stops, as the next one starts anew.">
-<polygon fill="white" stroke="#666666" points="486.38,-206.59 351.88,-206.59 351.88,-160.34 486.38,-160.34 486.38,-206.59"/>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-193.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="359.88" y="-180.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-167.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_stop</text>
+<polygon fill="white" stroke="#666666" points="486.38,-452.59 351.88,-452.59 351.88,-406.34 486.38,-406.34 486.38,-452.59"/>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-439.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="359.88" y="-426.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-413.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_stop</text>
 </a>
 </g>
 </g>
@@ -214,8 +214,8 @@
 <g id="edge17_Node000002_Node000008" class="edge">
 <title>Node2&#45;&gt;Node8</title>
 <g id="a_edge17_Node000002_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M290.15,-241.97C310.79,-232.53 334.76,-221.58 356.34,-211.71"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="357.7,-214.94 365.34,-207.6 354.79,-208.57 357.7,-214.94"/>
+<path fill="none" stroke="#63b8ff" d="M251.76,-289C268.84,-318.01 301.38,-367.19 341,-397.47 342.13,-398.33 343.29,-399.18 344.48,-400.01"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="342.34,-402.8 352.66,-405.18 346.08,-396.88 342.34,-402.8"/>
 </a>
 </g>
 </g>
@@ -223,10 +223,10 @@
 <g id="Node000009" class="node">
 <title>Node9</title>
 <g id="a_Node000009"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#acd1bc2994075c5e9f5a4d2bcfd16a228" target="_top" xlink:title="Filters the pixels of the frame in place, and initializes the filters again on a change of resolution...">
-<polygon fill="white" stroke="#666666" points="497.25,-124.59 341,-124.59 341,-78.34 497.25,-78.34 497.25,-124.59"/>
-<text xml:space="preserve" text-anchor="start" x="349" y="-111.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="349" y="-98.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
-<text xml:space="preserve" text-anchor="middle" x="419.12" y="-85.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_transform_in_place</text>
+<polygon fill="white" stroke="#666666" points="497.25,-534.59 341,-534.59 341,-488.34 497.25,-488.34 497.25,-534.59"/>
+<text xml:space="preserve" text-anchor="start" x="349" y="-521.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="349" y="-508.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="419.12" y="-495.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_transform_in_place</text>
 </a>
 </g>
 </g>
@@ -234,8 +234,8 @@
 <g id="edge20_Node000002_Node000009" class="edge">
 <title>Node2&#45;&gt;Node9</title>
 <g id="a_edge20_Node000002_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M256.74,-241.97C276.01,-217.67 308.27,-179.46 341,-151.47 349.28,-144.39 358.63,-137.53 367.89,-131.27"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="369.76,-134.23 376.2,-125.82 365.91,-128.38 369.76,-134.23"/>
+<path fill="none" stroke="#63b8ff" d="M244.06,-289.04C254.96,-332.37 283.8,-425.19 341,-479.47 341.61,-480.05 342.23,-480.62 342.87,-481.18"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="340.41,-483.7 350.47,-487.01 344.67,-478.15 340.41,-483.7"/>
 </a>
 </g>
 </g>
@@ -243,8 +243,8 @@
 <g id="edge7_Node000003_Node000003" class="edge">
 <title>Node3&#45;&gt;Node3</title>
 <g id="a_edge7_Node000003_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-534.72C383.09,-544.39 394.33,-552.59 419.12,-552.59 433.85,-552.59 443.79,-549.7 448.95,-545.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-546.73 452.31,-536.14 445.59,-544.33 452.17,-546.73"/>
+<path fill="none" stroke="#63b8ff" d="M385.42,-370.72C383.09,-380.39 394.33,-388.59 419.12,-388.59 433.85,-388.59 443.79,-385.7 448.95,-381.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-382.73 452.31,-372.14 445.59,-380.33 452.17,-382.73"/>
 </a>
 </g>
 </g>
@@ -263,8 +263,8 @@
 <g id="edge4_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge4_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M486.81,-488.17C490.57,-485.56 494.09,-482.66 497.25,-479.47 558.81,-417.17 584.66,-313.06 594.36,-259.16"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="597.81,-259.77 596.04,-249.32 590.91,-258.59 597.81,-259.77"/>
+<path fill="none" stroke="#63b8ff" d="M482.1,-323.94C487.34,-321.3 492.46,-318.47 497.25,-315.47 523.9,-298.75 550.34,-274.98 569.65,-255.93"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="572.09,-258.44 576.67,-248.89 567.13,-253.5 572.09,-258.44"/>
 </a>
 </g>
 </g>
@@ -290,8 +290,8 @@
 <g id="edge9_Node000005_Node000004" class="edge">
 <title>Node5&#45;&gt;Node4</title>
 <g id="a_edge9_Node000005_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M485.51,-406.07C489.68,-403.46 493.64,-400.6 497.25,-397.47 541.36,-359.15 571.52,-296.93 587.1,-258.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="590.33,-259.83 590.73,-249.24 583.82,-257.27 590.33,-259.83"/>
+<path fill="none" stroke="#63b8ff" d="M486.66,-250.26C498.07,-247.65 510.02,-244.92 521.69,-242.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="522.33,-245.7 531.3,-240.06 520.77,-238.87 522.33,-245.7"/>
 </a>
 </g>
 </g>
@@ -299,8 +299,8 @@
 <g id="edge10_Node000005_Node000005" class="edge">
 <title>Node5&#45;&gt;Node5</title>
 <g id="a_edge10_Node000005_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-452.72C383.09,-462.39 394.33,-470.59 419.12,-470.59 433.85,-470.59 443.79,-467.7 448.95,-463.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-464.73 452.31,-454.14 445.59,-462.33 452.17,-464.73"/>
+<path fill="none" stroke="#63b8ff" d="M385.42,-288.72C383.09,-298.39 394.33,-306.59 419.12,-306.59 433.85,-306.59 443.79,-303.7 448.95,-299.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-300.73 452.31,-290.14 445.59,-298.33 452.17,-300.73"/>
 </a>
 </g>
 </g>
@@ -308,8 +308,8 @@
 <g id="edge12_Node000006_Node000004" class="edge">
 <title>Node6&#45;&gt;Node4</title>
 <g id="a_edge12_Node000006_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M482.1,-323.94C487.34,-321.3 492.46,-318.47 497.25,-315.47 523.9,-298.75 550.34,-274.98 569.65,-255.93"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="572.09,-258.44 576.67,-248.89 567.13,-253.5 572.09,-258.44"/>
+<path fill="none" stroke="#63b8ff" d="M486.66,-198.68C498.07,-201.28 510.02,-204.01 521.69,-206.68"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="520.77,-210.06 531.3,-208.88 522.33,-203.24 520.77,-210.06"/>
 </a>
 </g>
 </g>
@@ -317,8 +317,8 @@
 <g id="edge13_Node000006_Node000006" class="edge">
 <title>Node6&#45;&gt;Node6</title>
 <g id="a_edge13_Node000006_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-370.72C383.09,-380.39 394.33,-388.59 419.12,-388.59 433.85,-388.59 443.79,-385.7 448.95,-381.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-382.73 452.31,-372.14 445.59,-380.33 452.17,-382.73"/>
+<path fill="none" stroke="#63b8ff" d="M385.42,-206.72C383.09,-216.39 394.33,-224.59 419.12,-224.59 433.85,-224.59 443.79,-221.7 448.95,-217.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-218.73 452.31,-208.14 445.59,-216.33 452.17,-218.73"/>
 </a>
 </g>
 </g>
@@ -326,8 +326,8 @@
 <g id="edge15_Node000007_Node000004" class="edge">
 <title>Node7&#45;&gt;Node4</title>
 <g id="a_edge15_Node000007_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M486.66,-250.26C498.07,-247.65 510.02,-244.92 521.69,-242.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="522.33,-245.7 531.3,-240.06 520.77,-238.87 522.33,-245.7"/>
+<path fill="none" stroke="#63b8ff" d="M457.22,-125.04C469.99,-133.28 484.32,-142.67 497.25,-151.47 517.52,-165.26 539.7,-181.02 558.21,-194.35"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="556.14,-197.17 566.3,-200.19 560.24,-191.5 556.14,-197.17"/>
 </a>
 </g>
 </g>
@@ -335,8 +335,8 @@
 <g id="edge16_Node000007_Node000007" class="edge">
 <title>Node7&#45;&gt;Node7</title>
 <g id="a_edge16_Node000007_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-288.72C383.09,-298.39 394.33,-306.59 419.12,-306.59 433.85,-306.59 443.79,-303.7 448.95,-299.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-300.73 452.31,-290.14 445.59,-298.33 452.17,-300.73"/>
+<path fill="none" stroke="#63b8ff" d="M385.42,-124.72C383.09,-134.39 394.33,-142.59 419.12,-142.59 433.85,-142.59 443.79,-139.7 448.95,-135.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-136.73 452.31,-126.14 445.59,-134.33 452.17,-136.73"/>
 </a>
 </g>
 </g>
@@ -344,8 +344,8 @@
 <g id="edge18_Node000008_Node000004" class="edge">
 <title>Node8&#45;&gt;Node4</title>
 <g id="a_edge18_Node000008_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M486.66,-198.68C498.07,-201.28 510.02,-204.01 521.69,-206.68"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="520.77,-210.06 531.3,-208.88 522.33,-203.24 520.77,-210.06"/>
+<path fill="none" stroke="#63b8ff" d="M485.51,-406.07C489.68,-403.46 493.64,-400.6 497.25,-397.47 541.36,-359.15 571.52,-296.93 587.1,-258.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="590.33,-259.83 590.73,-249.24 583.82,-257.27 590.33,-259.83"/>
 </a>
 </g>
 </g>
@@ -353,8 +353,8 @@
 <g id="edge19_Node000008_Node000008" class="edge">
 <title>Node8&#45;&gt;Node8</title>
 <g id="a_edge19_Node000008_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-206.72C383.09,-216.39 394.33,-224.59 419.12,-224.59 433.85,-224.59 443.79,-221.7 448.95,-217.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-218.73 452.31,-208.14 445.59,-216.33 452.17,-218.73"/>
+<path fill="none" stroke="#63b8ff" d="M385.42,-452.72C383.09,-462.39 394.33,-470.59 419.12,-470.59 433.85,-470.59 443.79,-467.7 448.95,-463.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-464.73 452.31,-454.14 445.59,-462.33 452.17,-464.73"/>
 </a>
 </g>
 </g>
@@ -362,33 +362,62 @@
 <g id="edge21_Node000009_Node000004" class="edge">
 <title>Node9&#45;&gt;Node4</title>
 <g id="a_edge21_Node000009_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M457.22,-125.04C469.99,-133.28 484.32,-142.67 497.25,-151.47 517.52,-165.26 539.7,-181.02 558.21,-194.35"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="556.14,-197.17 566.3,-200.19 560.24,-191.5 556.14,-197.17"/>
+<path fill="none" stroke="#63b8ff" d="M487.17,-487.92C490.79,-485.37 494.19,-482.56 497.25,-479.47 558.81,-417.17 584.66,-313.06 594.36,-259.16"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="597.81,-259.77 596.04,-249.32 590.91,-258.59 597.81,-259.77"/>
 </a>
 </g>
 </g>
 <!-- Node9&#45;&gt;Node9 -->
-<g id="edge22_Node000009_Node000009" class="edge">
+<g id="edge24_Node000009_Node000009" class="edge">
 <title>Node9&#45;&gt;Node9</title>
-<g id="a_edge22_Node000009_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M385.42,-124.72C383.09,-134.39 394.33,-142.59 419.12,-142.59 433.85,-142.59 443.79,-139.7 448.95,-135.33"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-136.73 452.31,-126.14 445.59,-134.33 452.17,-136.73"/>
+<g id="a_edge24_Node000009_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M385.42,-534.72C383.09,-544.39 394.33,-552.59 419.12,-552.59 433.85,-552.59 443.79,-549.7 448.95,-545.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="452.17,-546.73 452.31,-536.14 445.59,-544.33 452.17,-546.73"/>
 </a>
 </g>
 </g>
-<!-- Node10&#45;&gt;Node4 -->
-<g id="edge25_Node000010_Node000004" class="edge">
-<title>Node10&#45;&gt;Node4</title>
-<g id="a_edge25_Node000010_Node000004"><a xlink:title=" ">
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#abbcb44cefb460a5d9eafa6a5cab4972a" target="_top" xlink:title="Provides the time elapsed between two frames, whichever comes first, by their timestamps,...">
+<polygon fill="white" stroke="#666666" points="667.75,-534.59 533.25,-534.59 533.25,-488.34 667.75,-488.34 667.75,-534.59"/>
+<text xml:space="preserve" text-anchor="start" x="541.25" y="-521.09" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="541.25" y="-508.34" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman::cpp}::gst</text>
+<text xml:space="preserve" text-anchor="middle" x="600.5" y="-495.59" font-family="Helvetica,sans-Serif" font-size="10.00">_kalman_elapsed</text>
+</a>
+</g>
+</g>
+<!-- Node9&#45;&gt;Node10 -->
+<g id="edge22_Node000009_Node000010" class="edge">
+<title>Node9&#45;&gt;Node10</title>
+<g id="a_edge22_Node000009_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M497.5,-511.47C505.4,-511.47 513.43,-511.47 521.33,-511.47"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="521.29,-514.97 531.29,-511.47 521.29,-507.97 521.29,-514.97"/>
+</a>
+</g>
+</g>
+<!-- Node10&#45;&gt;Node10 -->
+<g id="edge23_Node000010_Node000010" class="edge">
+<title>Node10&#45;&gt;Node10</title>
+<g id="a_edge23_Node000010_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M566.79,-534.72C564.47,-544.39 575.7,-552.59 600.5,-552.59 615.22,-552.59 625.17,-549.7 630.33,-545.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="633.54,-546.73 633.69,-536.14 626.97,-544.33 633.54,-546.73"/>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node4 -->
+<g id="edge27_Node000011_Node000004" class="edge">
+<title>Node11&#45;&gt;Node4</title>
+<g id="a_edge27_Node000011_Node000004"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M305.25,-48.85C360.23,-40.38 438.53,-36.97 497.25,-69.47 544.36,-95.54 573.52,-153.56 588.1,-190.75"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="584.67,-191.56 591.46,-199.69 591.22,-189.1 584.67,-191.56"/>
 </a>
 </g>
 </g>
-<!-- Node10&#45;&gt;Node10 -->
-<g id="edge26_Node000010_Node000010" class="edge">
-<title>Node10&#45;&gt;Node10</title>
-<g id="a_edge26_Node000010_Node000010"><a xlink:title=" ">
+<!-- Node11&#45;&gt;Node11 -->
+<g id="edge28_Node000011_Node000011" class="edge">
+<title>Node11&#45;&gt;Node11</title>
+<g id="a_edge28_Node000011_Node000011"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M206.06,-86.72C203.88,-96.39 214.44,-104.59 237.75,-104.59 251.59,-104.59 260.94,-101.7 265.79,-97.33"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="269,-98.75 268.95,-88.15 262.38,-96.47 269,-98.75"/>
 </a>

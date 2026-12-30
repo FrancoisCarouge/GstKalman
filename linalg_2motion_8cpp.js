@@ -1,7 +1,5 @@
 var linalg_2motion_8cpp =
 [
-    [ "fcarouge::test::anonymous_namespace{motion.cpp}::elapsed", "conceptfcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03_1_1elapsed.xhtml", null ],
-    [ "fcarouge::test::anonymous_namespace{motion.cpp}::duration", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#aa107f65925aa4787fae21e5e2d70a4dd", null ],
     [ "fcarouge::test::anonymous_namespace{motion.cpp}::motion", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a49f0ae654607e549d84ffc84fc5bcc70", null ],
     [ "fcarouge::test::anonymous_namespace{motion.cpp}::motion_noise", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a91d08adc627b28f97224c06ce381f523", null ],
     [ "fcarouge::test::anonymous_namespace{motion.cpp}::motion_transition", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a392da80182c128461570551b0e34857f", null ],

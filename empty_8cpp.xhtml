@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>GstKalman: fcarouge::test::anonymous_namespace{model.cpp}::measurement Concept Reference</title>
+<title>GstKalman: /home/runner/work/GstKalman/GstKalman/test/kalman/empty.cpp File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="dynsections.js"></script>
 <script type="text/javascript" src="codefolding.js"></script>
@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('conceptfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1measurement.xhtml','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('empty_8cpp.xhtml','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -113,29 +113,50 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('conceptfcaroug
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">fcarouge::test::anonymous_namespace{model.cpp}::measurement Concept Reference</div></div>
+  <div class="headertitle"><div class="title">empty.cpp File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>A value of the type is a measurement of the filter.  
-<a href="#details">More...</a></p>
-<h2 id="header-conceptdef" class="groupheader">Concept definition</h2>
-<div class="fragment"><div class="line"><span class="keyword">template</span>&lt;<span class="keyword">typename</span> Type&gt;</div>
-<div class="line"><span class="keyword">concept </span><a class="code hl_concept" href="conceptfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1measurement.xhtml">measurement</a> =</div>
-<div class="line">    <span class="keyword">requires</span>(<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">pixel::filter</a> filter, Type value) { filter.update(value); }</div>
-<div class="ttc" id="aconceptfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1measurement_xhtml"><div class="ttname"><a href="conceptfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1measurement.xhtml">fcarouge::test::anonymous_namespace{model.cpp}::measurement</a></div><div class="ttdoc">A value of the type is a measurement of the filter.</div><div class="ttdef"><b>Definition</b> <a href="model_8cpp_source.xhtml#l00050">model.cpp:50</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml_aadebe501f4f944e972c90565b4e91bc8"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a></div><div class="ttdeci">decltype(kalman{ fcarouge::state{state{}}, output&lt; state &gt;, estimate_uncertainty{variance{}}, process_uncertainty{variance{}}, output_uncertainty{variance{}}}) filter</div><div class="ttdoc">The filter of the value of a pixel.</div><div class="ttdef"><b>Definition</b> <a href="model_8hpp_source.xhtml#l00082">model.hpp:82</a></div></div>
-</div><!-- fragment --><a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A value of the type is a measurement of the filter. </p>
-
-<p class="definition">Definition at line <a class="el" href="model_8cpp_source.xhtml#l00050">50</a> of file <a class="el" href="model_8cpp_source.xhtml">model.cpp</a>.</p>
-</div></div><!-- contents -->
+<div class="textblock"><code>#include &lt;gst/check/gstharness.h&gt;</code><br />
+<code>#include &lt;gst/gst.h&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;cassert&gt;</code><br />
+<code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+</div><div class="textblock"><div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for empty.cpp:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="empty_8cpp__incl.svg" width="638" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="empty_8cpp_source.xhtml">Go to the source code of this file.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:fcarouge" id="r_fcarouge"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge.xhtml">fcarouge</a></td></tr>
+<tr class="memdesc:namespacefcarouge"><td class="mdescLeft">&#160;</td><td class="mdescRight">Francois Carouge's projects namespace. <br /></td></tr>
+<tr class="memitem:fcarouge_3A_3Atest" id="r_fcarouge_3A_3Atest"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1test.xhtml">fcarouge::test</a></td></tr>
+<tr class="memdesc:namespacefcarouge_1_1test"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unit, integration, regression, and usage tests. <br /></td></tr>
+<tr class="memitem:fcarouge_3A_3Atest_3A_3Aanonymous_5Fnamespace_7Bempty_2Ecpp_7D" id="r_fcarouge_3A_3Atest_3A_3Aanonymous_5Fnamespace_7Bempty_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02empty_8cpp_03.xhtml">fcarouge::test::anonymous_namespace{empty.cpp}</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:acbd39f33d84c9e3a5bdccc8ec4ba836e" id="r_acbd39f33d84c9e3a5bdccc8ec4ba836e"><td class="memItemLeft">const auto&#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02empty_8cpp_03.xhtml#acbd39f33d84c9e3a5bdccc8ec4ba836e">fcarouge::test::anonymous_namespace{empty.cpp}::test</a></td></tr>
+</table>
+</div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="namespacefcarouge.xhtml">fcarouge</a></li><li class="navelem"><a href="namespacefcarouge_1_1test.xhtml">test</a></li><li class="navelem"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03.xhtml">anonymous_namespace{model.cpp}</a></li><li class="navelem"><a href="conceptfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1measurement.xhtml">measurement</a></li>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.xhtml">test</a></li><li class="navelem"><a href="dir_693f2098cf0aa90c5e07c68ff0566502.xhtml">kalman</a></li><li class="navelem"><a href="empty_8cpp.xhtml">empty.cpp</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

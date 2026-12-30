@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('formats_8cpp_s
 <div class="foldopen" id="foldopen00048" data-start="{" data-end="}">
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml">   48</a></span><span class="keyword">namespace </span>{</div>
 <div class="foldopen" id="foldopen00051" data-start="{" data-end="};">
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">   51</a></span>[[maybe_unused]] <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">filtered</a>{[] -&gt; <span class="keywordtype">int</span> {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a0dc0b65f0c491423dbb8e159efb5af13">   51</a></span>[[maybe_unused]] <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a0dc0b65f0c491423dbb8e159efb5af13">test</a>{[] -&gt; <span class="keywordtype">int</span> {</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  gst_init(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="comment">// The luma, then the colors, in as many bytes as the largest format.</span></div>
@@ -207,33 +207,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('formats_8cpp_s
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  <span class="keywordflow">return</span> 0;</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>}()};</div>
 </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
-<div class="foldopen" id="foldopen00094" data-start="{" data-end="};">
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a3a59085013bff1f9f2c753304415b510">   94</a></span>[[maybe_unused]] <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a3a59085013bff1f9f2c753304415b510">refused</a>{[] -&gt; <span class="keywordtype">int</span> {</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  gst_init(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstHarness, <span class="keyword">decltype</span>(&amp;gst_harness_teardown)&gt; harness{</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>      gst_harness_new_parse(<span class="stringliteral">&quot;kalman&quot;</span>), gst_harness_teardown};</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> std::string format : {<span class="stringliteral">&quot;RGB&quot;</span>, <span class="stringliteral">&quot;BGRx&quot;</span>, <span class="stringliteral">&quot;YUY2&quot;</span>, <span class="stringliteral">&quot;GRAY16_LE&quot;</span>,</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>                                   <span class="stringliteral">&quot;I420_10LE&quot;</span>, <span class="stringliteral">&quot;P010_10LE&quot;</span>, <span class="stringliteral">&quot;NV12_64Z32&quot;</span>}) {</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, <span class="keyword">decltype</span>(&amp;gst_caps_unref)&gt; capabilities{</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        gst_caps_from_string((<span class="stringliteral">&quot;video/x-raw,format=&quot;</span> + format +</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>                              <span class="stringliteral">&quot;,width=4,height=2,framerate=30/1&quot;</span>)</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>                                 .c_str()),</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        gst_caps_unref};</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    assert(gst_pad_peer_query_accept_caps(harness-&gt;srcpad,</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>                                          capabilities.get()) == FALSE);</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  }</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>}()};</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>} <span class="comment">// namespace</span></div>
 </div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>} <span class="comment">// namespace</span></div>
-</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>} <span class="comment">// namespace fcarouge::test</span></div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03_xhtml_a33c634e5f5d87b329571d2ed25c9c50b"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a33c634e5f5d87b329571d2ed25c9c50b">fcarouge::test::anonymous_namespace{formats.cpp}::filtered</a></div><div class="ttdeci">const auto filtered</div><div class="ttdef"><b>Definition</b> <a href="#l00051">formats.cpp:51</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03_xhtml_a3a59085013bff1f9f2c753304415b510"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a3a59085013bff1f9f2c753304415b510">fcarouge::test::anonymous_namespace{formats.cpp}::refused</a></div><div class="ttdeci">const auto refused</div><div class="ttdef"><b>Definition</b> <a href="#l00094">formats.cpp:94</a></div></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>} <span class="comment">// namespace fcarouge::test</span></div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03_xhtml_a0dc0b65f0c491423dbb8e159efb5af13"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02formats_8cpp_03.xhtml#a0dc0b65f0c491423dbb8e159efb5af13">fcarouge::test::anonymous_namespace{formats.cpp}::test</a></div><div class="ttdeci">const auto test</div><div class="ttdef"><b>Definition</b> <a href="#l00051">formats.cpp:51</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1test.xhtml">fcarouge::test</a></div><div class="ttdoc">Unit, integration, regression, and usage tests.</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

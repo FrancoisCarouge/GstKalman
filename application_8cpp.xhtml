@@ -119,6 +119,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('application_8c
 <div class="textblock"><code>#include &lt;glib-object.h&gt;</code><br />
 <code>#include &lt;gst/gst.h&gt;</code><br />
 <code>#include &lt;cassert&gt;</code><br />
+<code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
@@ -126,7 +127,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('application_8c
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
 <div id="dynsection-0-content" class="dyncontent hidden">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp__incl.svg" width="631" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="application_8cpp__incl.svg" width="100%" height="398"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="application_8cpp_source.xhtml">Go to the source code of this file.</a></p>
@@ -182,30 +183,30 @@ Variables</h2></td></tr>
 
 <p>Plays the media given as its argument, the path of a file or a URI. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00192">192</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  192</span>                                        {</div>
-<div class="line"><span class="lineno">  193</span>  <span class="comment">// Initialize the GStreamer library to enable framework usage, or terminate.</span></div>
-<div class="line"><span class="lineno">  194</span>  gst_init(&amp;argc, &amp;argv);</div>
-<div class="line"><span class="lineno">  195</span> </div>
-<div class="line"><span class="lineno">  196</span>  <span class="keywordflow">if</span> (argc != 2) {</div>
-<div class="line"><span class="lineno">  197</span>    std::cerr &lt;&lt; <span class="stringliteral">&quot;Usage: gstkalman_sample_application_driver &lt;file or URI&gt;\n&quot;</span>;</div>
-<div class="line"><span class="lineno">  198</span>    <span class="keywordflow">return</span> 1;</div>
-<div class="line"><span class="lineno">  199</span>  }</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>  <span class="keyword">const</span> gchar *<span class="keyword">const</span> media{argv[1]};</div>
-<div class="line"><span class="lineno">  202</span>  <span class="keyword">const</span> std::unique_ptr&lt;gchar, fcarouge::sample::release&lt;g_free&gt;&gt; uri{</div>
-<div class="line"><span class="lineno">  203</span>      gst_uri_is_valid(media) == TRUE ? g_strdup(media)</div>
-<div class="line"><span class="lineno">  204</span>                                      : gst_filename_to_uri(media, nullptr)};</div>
-<div class="line"><span class="lineno">  205</span>  assert(uri.get() &amp;&amp; <span class="stringliteral">&quot;Failed to convert the path of the media to a URI.&quot;</span>);</div>
-<div class="line"><span class="lineno">  206</span> </div>
-<div class="line"><span class="lineno">  207</span>  fcarouge::sample::application(uri.get());</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  210</span>}</div>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00193">193</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  193</span>                                        {</div>
+<div class="line"><span class="lineno">  194</span>  <span class="comment">// Initialize the GStreamer library to enable framework usage, or terminate.</span></div>
+<div class="line"><span class="lineno">  195</span>  gst_init(&amp;argc, &amp;argv);</div>
+<div class="line"><span class="lineno">  196</span> </div>
+<div class="line"><span class="lineno">  197</span>  <span class="keywordflow">if</span> (argc != 2) {</div>
+<div class="line"><span class="lineno">  198</span>    std::cerr &lt;&lt; <span class="stringliteral">&quot;Usage: gstkalman_sample_application_driver &lt;file or URI&gt;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  199</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
+<div class="line"><span class="lineno">  200</span>  }</div>
+<div class="line"><span class="lineno">  201</span> </div>
+<div class="line"><span class="lineno">  202</span>  <span class="keyword">const</span> gchar *<span class="keyword">const</span> media{argv[1]};</div>
+<div class="line"><span class="lineno">  203</span>  <span class="keyword">const</span> std::unique_ptr&lt;gchar, fcarouge::sample::release&lt;g_free&gt;&gt; uri{</div>
+<div class="line"><span class="lineno">  204</span>      gst_uri_is_valid(media) == TRUE ? g_strdup(media)</div>
+<div class="line"><span class="lineno">  205</span>                                      : gst_filename_to_uri(media, nullptr)};</div>
+<div class="line"><span class="lineno">  206</span>  assert(uri.get() &amp;&amp; <span class="stringliteral">&quot;Failed to convert the path of the media to a URI.&quot;</span>);</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>  fcarouge::sample::application(uri.get());</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>  <span class="keywordflow">return</span> EXIT_SUCCESS;</div>
+<div class="line"><span class="lineno">  211</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00192">main()</a>.</p>
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00193">main()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00192">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00193">main()</a>.</p>
 <div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary">
 </div>

@@ -5,6 +5,7 @@ var gstkalman_8cpp =
     [ "anonymous_namespace{gstkalman.cpp}::level", "structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_cast", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a27b2b0ba6191fcff11406b3222123ae7", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_class_init", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7c3013b1fd2a20d434a0f201002be809", null ],
+    [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_elapsed", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#abbcb44cefb460a5d9eafa6a5cab4972a", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_finalize", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_get_property", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a2005b7da4040905ab49fdf8e36e86226", null ],
     [ "anonymous_namespace{gstkalman.cpp}::gst_kalman_get_type", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a7ba44df34039247984f79c41fef6b5f0", null ],

@@ -28,6 +28,7 @@ var NAVTREE =
     [ "A GStreamer Kalman Filter Video Plugin", "index.xhtml", "index" ],
     [ "Changelog", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml", [
       [ "[Unreleased]", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#unreleased", [
+        [ "Added", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#added", null ],
         [ "Changed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#changed", null ],
         [ "Removed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#removed", null ],
         [ "Fixed", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#fixed", null ]
@@ -98,7 +99,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.xhtml",
-"structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml#afcf44e0db44e7dd924c803cde1864b5e"
+"namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

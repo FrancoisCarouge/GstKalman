@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('kalman_2motion
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>       {120, 8, 100, 255}}};</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  <span class="keyword">const</span> std::unique_ptr&lt;GstHarness, <span class="keyword">decltype</span>(&amp;gst_harness_teardown)&gt; harness{</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>      gst_harness_new_parse(<span class="stringliteral">&quot;kalman p=50 q=50 r=100&quot;</span>), gst_harness_teardown};</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>      gst_harness_new_parse(<span class="stringliteral">&quot;kalman p=50 q=1500 r=100&quot;</span>), gst_harness_teardown};</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  gst_harness_set_src_caps_str(</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      harness.get(),</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>      <span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=4,height=1,framerate=30/1&quot;</span>);</div>
