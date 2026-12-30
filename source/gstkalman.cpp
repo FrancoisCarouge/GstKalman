@@ -79,7 +79,7 @@ struct GstKalman {
   GstBaseTransform element;
 
   //! @brief A Kalman filter for each value of the frame: the luma of a pixel,
-  //! or one of its colors.
+  //! one of its colors, or its transparency.
   std::vector<fcarouge::pixel::filter> filters;
 
   //! @brief The width of the frame of the filters, in pixels.
@@ -124,9 +124,10 @@ constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
 
 //! @brief The formats of the element: those which start by the luma of the
 //! picture, on its own, of one byte per pixel, and those of three colors per
-//! pixel, of one byte each.
+//! pixel, with or without its transparency, of one byte each.
 constexpr const gchar *capabilities{
-    "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444,RGB,BGR}"};
+    "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444,"
+    "RGB,BGR,RGBA,BGRA,ARGB,ABGR}"};
 
 auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
@@ -379,10 +380,12 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
     return GST_FLOW_ERROR;
   }
 
-  // The values of a pixel are neighbors: its luma alone, or its three colors.
-  const std::string_view encoding{format};
-  const std::size_t colors{encoding == "RGB" or encoding == "BGR" ? 3U : 1U};
-  const std::size_t columns{static_cast<std::size_t>(width) * colors};
+  // The values of a pixel are neighbors: its luma alone, or each letter of its
+  // format, its three colors and its transparency.
+  const std::string_view letters{format};
+  const std::size_t depth{
+      letters.contains("RGB") or letters.contains("BGR") ? letters.size() : 1};
+  const std::size_t columns{static_cast<std::size_t>(width) * depth};
   const auto rows{static_cast<std::size_t>(height)};
   const std::size_t resolution{columns * rows};
 

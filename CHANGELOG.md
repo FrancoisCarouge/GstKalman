@@ -10,6 +10,7 @@ No version is released yet. These are the changes since the development of 2022 
 
 - The `q` property of `kalman`, the process uncertainty: the variance of the change of a pixel in one second, 0 by default. Each frame counts for the time elapsed since the last one.
 - `kalman` filters the `RGB` and `BGR` formats, each color on its own. `videoconvert` now gives it an RGB video as such, rather than converted to `Y444`: ask for `Y444` between the two to filter the luma only, several times faster.
+- `kalman` filters the `RGBA`, `BGRA`, `ARGB`, and `ABGR` formats, the transparency as each color. `videoconvert` now keeps the transparency of a video before `kalman`, rather than convert it to `RGB`.
 
 ### Changed
 
