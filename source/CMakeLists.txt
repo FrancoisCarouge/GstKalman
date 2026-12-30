@@ -57,7 +57,7 @@ target_sources(
   INTERFACE
   FILE_SET "model_headers"
     TYPE "HEADERS"
-    FILES "kalman/model.hpp")
+    FILES "kalman/model.hpp" "kalmanbox/model.hpp")
 target_link_libraries(gstkalman_model INTERFACE gstkalman_linalg)
 
 add_library(gstkalman_library SHARED "gstkalman.cpp")
