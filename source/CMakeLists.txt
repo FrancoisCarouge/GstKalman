@@ -44,6 +44,7 @@ target_link_libraries(
     fcarouge-kalman::kalman fcarouge-sparse-linear-algebra::slinalg
     fcarouge-typed-linear-algebra::tlinalg mp-units::mp-units)
 
+add_subdirectory("kf_1x1x0_packet_delay_variation")
 add_subdirectory("kf_1x1x0_pixel")
 
 add_library(gstkalman_library SHARED "kf_1x1x0_pixel/kf_1x1x0_pixel.cpp")
