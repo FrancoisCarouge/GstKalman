@@ -109,7 +109,8 @@ SHOW_FILES             = YES
 SHOW_NAMESPACES        = YES
 FILE_VERSION_FILTER    =
 LAYOUT_FILE            =
-CITE_BIB_FILES         = references.bib
+CITE_BIB_FILES         = references.bib \
+                         ../source/kf_1x1x0_packet_delay_variation/kf_1x1x0_packet_delay_variation.bib
 #---------------------------------------------------------------------------
 # Configuration options related to warning and progress messages
 #---------------------------------------------------------------------------
