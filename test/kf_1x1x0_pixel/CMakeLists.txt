@@ -38,13 +38,13 @@ pass("defaults")
 pass("elapsed")
 pass("empty")
 pass("event")
+pass("filter")
 pass("formats")
 pass("incomplete")
 pass("lock")
 pass("measurement")
 pass("motion")
 pass("padding")
-pass("pixel_filter")
 pass("properties")
 pass("race")
 pass("rate")
@@ -61,8 +61,8 @@ pass("unmappable")
 pass("unsupported")
 
 target_link_libraries(
-  gstkalman_kalman_measurement_pass_driver
-  PRIVATE gstkalman_model)
+  gstkalman_kf_1x1x0_pixel_filter_pass_driver
+  PRIVATE gstkalman_kf_1x1x0_pixel)
 target_link_libraries(
-  gstkalman_kalman_pixel_filter_pass_driver
-  PRIVATE gstkalman_model)
+  gstkalman_kf_1x1x0_pixel_measurement_pass_driver
+  PRIVATE gstkalman_kf_1x1x0_pixel)

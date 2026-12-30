@@ -30,7 +30,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org> ]]
 
 add_subdirectory("install")
-add_subdirectory("kalman")
+add_subdirectory("kf_1x1x0_pixel")
 add_subdirectory("linalg")
 add_subdirectory("plugin")
 
