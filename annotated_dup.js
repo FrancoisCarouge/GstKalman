@@ -17,8 +17,8 @@ var annotated_dup =
         ] ]
       ] ],
       [ "test", "namespacefcarouge_1_1test.xhtml", [
-        [ "anonymous_namespace{model.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03.xhtml", [
-          [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03_1_1level.xhtml", null ]
+        [ "anonymous_namespace{pixel_filter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03.xhtml", [
+          [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03_1_1level.xhtml", null ]
         ] ]
       ] ],
       [ "element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4" ],

@@ -1,9 +1,0 @@
-<map id="/home/runner/work/GstKalman/GstKalman/source/kalman/model.hpp" name="/home/runner/work/GstKalman/GstKalman/source/kalman/model.hpp">
-<area shape="rect" id="Node000001" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="313,5,533,67"/>
-<area shape="rect" id="Node000002" href="$gstkalman_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,115,249,160"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="321,72,193,117,191,112,316,73"/>
-<area shape="rect" id="Node000003" href="$measurement_8cpp.xhtml" title=" " alt="" coords="273,115,573,160"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="425,81,425,116,421,113,421,85"/>
-<area shape="rect" id="Node000004" href="$model_8cpp.xhtml" title=" " alt="" coords="598,115,848,160"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="529,70,660,114,654,114,528,75"/>
-</map>

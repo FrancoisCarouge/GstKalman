@@ -39,9 +39,9 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="model_8hpp.xhtml" target="_top" xlink:title="The model of the kalman element: the filter of the value of a pixel.">
-<polygon fill="white" stroke="#666666" points="467,-216.5 360.25,-216.5 360.25,-195.75 467,-195.75 467,-216.5"/>
-<text xml:space="preserve" text-anchor="middle" x="413.62" y="-203" font-family="Helvetica,sans-Serif" font-size="10.00">kalman/model.hpp</text>
+<g id="a_Node000003"><a xlink:href="pixel__filter_8hpp.xhtml" target="_top" xlink:title="The model of the kalman element: the filter of the value of a pixel.">
+<polygon fill="white" stroke="#666666" points="478.75,-216.5 352.5,-216.5 352.5,-195.75 478.75,-195.75 478.75,-216.5"/>
+<text xml:space="preserve" text-anchor="middle" x="415.62" y="-203" font-family="Helvetica,sans-Serif" font-size="10.00">kalman/pixel_filter.hpp</text>
 </a>
 </g>
 </g>
@@ -49,8 +49,8 @@
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M372.34,-252.19C379.86,-243.98 389.04,-233.96 396.84,-225.45"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="399.41,-227.82 403.59,-218.08 394.25,-223.09 399.41,-227.82"/>
+<path fill="none" stroke="#63b8ff" d="M372.86,-252.19C380.74,-243.89 390.37,-233.74 398.5,-225.18"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="400.9,-227.73 405.24,-218.06 395.82,-222.91 400.9,-227.73"/>
 </a>
 </g>
 </g>
@@ -58,8 +58,8 @@
 <g id="edge3_Node000003_Node000002" class="edge">
 <title>Node3&#45;&gt;Node2</title>
 <g id="a_edge3_Node000003_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M391.28,-195.34C371.81,-186.81 343.34,-174.34 321.32,-164.69"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="322.73,-161.49 312.17,-160.69 319.92,-167.9 322.73,-161.49"/>
+<path fill="none" stroke="#63b8ff" d="M392.92,-195.34C373.05,-186.77 343.95,-174.23 321.53,-164.56"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="323.09,-161.42 312.52,-160.68 320.32,-167.85 323.09,-161.42"/>
 </a>
 </g>
 </g>
@@ -76,8 +76,8 @@
 <g id="edge4_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge4_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M440.44,-195.34C464.36,-186.61 499.63,-173.73 526.3,-164"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="527.17,-167.41 535.37,-160.69 524.77,-160.83 527.17,-167.41"/>
+<path fill="none" stroke="#63b8ff" d="M442.08,-195.34C465.66,-186.62 500.39,-173.77 526.69,-164.04"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="527.81,-167.36 535.98,-160.6 525.38,-160.79 527.81,-167.36"/>
 </a>
 </g>
 </g>
@@ -94,8 +94,8 @@
 <g id="edge40_Node000003_Node000027" class="edge">
 <title>Node3&#45;&gt;Node27</title>
 <g id="a_edge40_Node000003_Node000027"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M416.31,-195.34C418.16,-188.56 420.7,-179.3 422.99,-170.94"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="426.3,-172.11 425.57,-161.54 419.55,-170.26 426.3,-172.11"/>
+<path fill="none" stroke="#63b8ff" d="M417.95,-195.34C419.54,-188.64 421.71,-179.51 423.67,-171.23"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="427.07,-172.09 425.97,-161.55 420.26,-170.47 427.07,-172.09"/>
 </a>
 </g>
 </g>

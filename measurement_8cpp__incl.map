@@ -2,13 +2,13 @@
 <area shape="rect" id="Node000001" title=" " alt="" coords="332,5,632,50"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="311,174,469,201"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="472,49,407,162,403,158,468,52"/>
-<area shape="rect" id="Node000003" href="$model_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="486,98,628,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="502,48,537,86,532,86,501,53"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="525,127,435,169,433,165,529,125"/>
+<area shape="rect" id="Node000003" href="$pixel__filter_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="475,98,644,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="503,48,539,87,534,86,502,53"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="527,127,435,170,433,165,532,125"/>
 <area shape="rect" id="Node000004" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="684,174,830,201"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="593,124,710,168,704,168,592,129"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="595,124,710,168,705,168,595,129"/>
 <area shape="rect" id="Node000027" title=" " alt="" coords="494,174,660,201"/>
-<area shape="poly" id="edge40_Node000003_Node000027" title=" " alt="" coords="562,124,572,160,567,158,559,129"/>
+<area shape="poly" id="edge40_Node000003_Node000027" title=" " alt="" coords="564,124,573,159,568,157,561,129"/>
 <area shape="rect" id="Node000005" href="$sparse_8hpp.xhtml" title="Typed matrices over the compile&#45;time sparsity pattern storage of the Sparse Linear Algebra library." alt="" coords="442,258,595,286"/>
 <area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="721,201,572,255,570,250,716,203"/>
 <area shape="rect" id="Node000009" title=" " alt="" coords="498,342,661,387"/>

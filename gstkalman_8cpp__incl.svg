@@ -63,9 +63,9 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="model_8hpp.xhtml" target="_top" xlink:title="The model of the kalman element: the filter of the value of a pixel.">
-<polygon fill="white" stroke="#666666" points="313,-216.5 206.25,-216.5 206.25,-195.75 313,-195.75 313,-216.5"/>
-<text xml:space="preserve" text-anchor="middle" x="259.62" y="-203" font-family="Helvetica,sans-Serif" font-size="10.00">kalman/model.hpp</text>
+<g id="a_Node000002"><a xlink:href="pixel__filter_8hpp.xhtml" target="_top" xlink:title="The model of the kalman element: the filter of the value of a pixel.">
+<polygon fill="white" stroke="#666666" points="317.75,-216.5 191.5,-216.5 191.5,-195.75 317.75,-195.75 317.75,-216.5"/>
+<text xml:space="preserve" text-anchor="middle" x="254.62" y="-203" font-family="Helvetica,sans-Serif" font-size="10.00">kalman/pixel_filter.hpp</text>
 </a>
 </g>
 </g>
@@ -73,8 +73,8 @@
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1395.12,-266.78C1199.56,-263.07 726.55,-251 331.62,-216.5 329.32,-216.3 326.97,-216.08 324.61,-215.84"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="325.26,-212.39 314.94,-214.8 324.51,-219.35 325.26,-212.39"/>
+<path fill="none" stroke="#63b8ff" d="M1395.14,-266.52C1199.62,-262.32 726.69,-249.35 331.62,-216.5 330.79,-216.43 329.96,-216.36 329.12,-216.29"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="329.83,-212.84 319.54,-215.38 329.17,-219.81 329.83,-212.84"/>
 </a>
 </g>
 </g>
@@ -91,8 +91,8 @@
 <g id="edge40_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge40_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M1395.33,-267.89C1119.81,-266.34 308.74,-258.25 197.62,-216.5 170.76,-206.41 146.01,-183.84 130.89,-167.88"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="133.87,-165.96 124.54,-160.94 128.7,-170.68 133.87,-165.96"/>
+<path fill="none" stroke="#63b8ff" d="M1395.05,-268.42C1116.71,-268.42 292.92,-264.34 182.62,-216.5 159.53,-206.48 139.97,-184.58 128.05,-168.72"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="131.21,-167.11 122.54,-161.02 125.52,-171.19 131.21,-167.11"/>
 </a>
 </g>
 </g>
@@ -316,8 +316,8 @@
 <g id="edge2_Node000002_Node000003" class="edge">
 <title>Node2&#45;&gt;Node3</title>
 <g id="a_edge2_Node000002_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M233.88,-195.34C211.05,-186.66 177.45,-173.88 151.9,-164.17"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="153.15,-160.9 142.56,-160.62 150.66,-167.44 153.15,-160.9"/>
+<path fill="none" stroke="#63b8ff" d="M229.77,-195.34C207.74,-186.66 175.31,-173.88 150.64,-164.17"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="152.26,-161.04 141.67,-160.63 149.69,-167.55 152.26,-161.04"/>
 </a>
 </g>
 </g>
@@ -334,8 +334,8 @@
 <g id="edge3_Node000002_Node000004" class="edge">
 <title>Node2&#45;&gt;Node4</title>
 <g id="a_edge3_Node000002_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M313.26,-195.34C364,-186.08 440.26,-172.16 494.48,-162.26"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="495,-165.73 504.21,-160.49 493.74,-158.84 495,-165.73"/>
+<path fill="none" stroke="#63b8ff" d="M309.51,-195.27C361.17,-186 438.63,-172.1 493.64,-162.22"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="493.96,-165.72 503.18,-160.51 492.72,-158.83 493.96,-165.72"/>
 </a>
 </g>
 </g>
@@ -352,8 +352,8 @@
 <g id="edge39_Node000002_Node000027" class="edge">
 <title>Node2&#45;&gt;Node27</title>
 <g id="a_edge39_Node000002_Node000027"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M258.91,-195.34C258.43,-188.72 257.77,-179.72 257.17,-171.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="260.66,-171.31 256.44,-161.59 253.68,-171.82 260.66,-171.31"/>
+<path fill="none" stroke="#63b8ff" d="M254.8,-195.34C254.92,-188.72 255.09,-179.72 255.24,-171.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="258.74,-171.65 255.42,-161.59 251.74,-171.53 258.74,-171.65"/>
 </a>
 </g>
 </g>

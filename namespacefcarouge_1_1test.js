@@ -38,7 +38,6 @@ var namespacefcarouge_1_1test =
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml#ab79f47edbefed9fcf0c29b53b3e01ed6", null ]
     ] ],
     [ "anonymous_namespace{measurement.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02measurement_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02measurement_8cpp_03" ],
-    [ "anonymous_namespace{model.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02model_8cpp_03" ],
     [ "anonymous_namespace{motion.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml", [
       [ "motion", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a49f0ae654607e549d84ffc84fc5bcc70", null ],
       [ "motion_noise", "namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a91d08adc627b28f97224c06ce381f523", null ],
@@ -55,6 +54,7 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{padding.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02padding_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02padding_8cpp_03.xhtml#a7dee0d682a909ca64f8489605d3ceeee", null ]
     ] ],
+    [ "anonymous_namespace{pixel_filter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03" ],
     [ "anonymous_namespace{properties.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml#a2f71415ab6ad5ed485fcc3a16404de03", null ]
     ] ],
