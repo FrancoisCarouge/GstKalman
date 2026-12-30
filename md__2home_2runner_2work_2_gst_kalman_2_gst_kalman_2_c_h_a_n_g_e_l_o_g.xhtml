@@ -126,6 +126,7 @@ Added</h2>
 <ul>
 <li>The <span class="tt">q</span> property of <span class="tt">kalman</span>, the process uncertainty: the variance of the change of a pixel in one second, 0 by default. Each frame counts for the time elapsed since the last one.</li>
 <li><span class="tt">kalman</span> filters the <span class="tt">RGB</span> and <span class="tt">BGR</span> formats, each color on its own. <span class="tt">videoconvert</span> now gives it an RGB video as such, rather than converted to <span class="tt">Y444</span>: ask for <span class="tt">Y444</span> between the two to filter the luma only, several times faster.</li>
+<li><span class="tt">kalman</span> filters the <span class="tt">RGBA</span>, <span class="tt">BGRA</span>, <span class="tt">ARGB</span>, and <span class="tt">ABGR</span> formats, the transparency as each color. <span class="tt">videoconvert</span> now keeps the transparency of a video before <span class="tt">kalman</span>, rather than convert it to <span class="tt">RGB</span>.</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="changed"></a>
 Changed</h2>

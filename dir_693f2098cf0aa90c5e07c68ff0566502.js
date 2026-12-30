@@ -26,6 +26,7 @@ var dir_693f2098cf0aa90c5e07c68ff0566502 =
     [ "seek.cpp", "seek_8cpp.xhtml", "seek_8cpp" ],
     [ "stream.cpp", "stream_8cpp.xhtml", "stream_8cpp" ],
     [ "timeless.cpp", "timeless_8cpp.xhtml", "timeless_8cpp" ],
+    [ "transparency.cpp", "transparency_8cpp.xhtml", "transparency_8cpp" ],
     [ "unknown.cpp", "unknown_8cpp.xhtml", "unknown_8cpp" ],
     [ "unmappable.cpp", "unmappable_8cpp.xhtml", "unmappable_8cpp" ],
     [ "unsupported.cpp", "unsupported_8cpp.xhtml", "unsupported_8cpp" ]

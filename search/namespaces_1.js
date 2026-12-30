@@ -35,7 +35,8 @@ var searchData=
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bseek_2ecpp_7d_32',['anonymous_namespace{seek.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml',1,'fcarouge::test']]],
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bstream_2ecpp_7d_33',['anonymous_namespace{stream.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02stream_8cpp_03.xhtml',1,'fcarouge::test']]],
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7btimeless_2ecpp_7d_34',['anonymous_namespace{timeless.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02timeless_8cpp_03.xhtml',1,'fcarouge::test']]],
-  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunknown_2ecpp_7d_35',['anonymous_namespace{unknown.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml',1,'fcarouge::test']]],
-  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunmappable_2ecpp_7d_36',['anonymous_namespace{unmappable.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml',1,'fcarouge::test']]],
-  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunsupported_2ecpp_7d_37',['anonymous_namespace{unsupported.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml',1,'fcarouge::test']]]
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7btransparency_2ecpp_7d_35',['anonymous_namespace{transparency.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02transparency_8cpp_03.xhtml',1,'fcarouge::test']]],
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunknown_2ecpp_7d_36',['anonymous_namespace{unknown.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml',1,'fcarouge::test']]],
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunmappable_2ecpp_7d_37',['anonymous_namespace{unmappable.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml',1,'fcarouge::test']]],
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunsupported_2ecpp_7d_38',['anonymous_namespace{unsupported.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml',1,'fcarouge::test']]]
 ];
