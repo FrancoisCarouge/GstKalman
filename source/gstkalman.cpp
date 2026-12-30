@@ -39,7 +39,7 @@ For more information, please refer to <https://unlicense.org> */
 //! @file
 //! @brief The GStreamer Kalman filter video plugin element implementation.
 
-#include "kalman/model.hpp"
+#include "kalman/pixel_filter.hpp"
 
 #include <fcarouge/kalman.hpp>
 #include <glib-object.h>

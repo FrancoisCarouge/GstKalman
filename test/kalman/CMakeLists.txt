@@ -49,9 +49,9 @@ pass("formats")
 pass("incomplete")
 pass("lock")
 pass("measurement")
-pass("model")
 pass("motion")
 pass("padding")
+pass("pixel_filter")
 pass("properties")
 pass("race")
 pass("rate")
@@ -71,5 +71,5 @@ target_link_libraries(
   gstkalman_kalman_measurement_pass_driver
   PRIVATE gstkalman_model)
 target_link_libraries(
-  gstkalman_kalman_model_pass_driver
+  gstkalman_kalman_pixel_filter_pass_driver
   PRIVATE gstkalman_model)
