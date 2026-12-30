@@ -47,21 +47,21 @@
   </g>
 </defs>
 <script type="application/ecmascript" xlink:href="svg.min.js"/>
-<svg id="graph" class="graph" data-view-width="582" data-view-height="478" data-section-id="dynsection-0">
+<svg id="graph" class="graph" data-view-width="664" data-view-height="478" data-section-id="dynsection-0">
 <g id="viewport">
 <title>anonymous_namespace{gstkalman.cpp}::GstKalman</title>
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title="The GStreamer Kalman filter video plugin element datastructure.">
-<polygon fill="#999999" stroke="none" points="363.25,-67 212,-67 212,0 363.25,0 363.25,-67"/>
-<text xml:space="preserve" text-anchor="start" x="216" y="-53.5" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
-<text xml:space="preserve" text-anchor="start" x="216" y="-40.75" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman.cpp}::GstKalman</text>
-<text xml:space="preserve" text-anchor="start" x="286.12" y="-24" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<text xml:space="preserve" text-anchor="start" x="286.12" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<polygon fill="#666666" stroke="#666666" points="212,-35.5 212,-35.5 363.25,-35.5 363.25,-35.5 212,-35.5"/>
-<polygon fill="#666666" stroke="#666666" points="212,-18.75 212,-18.75 363.25,-18.75 363.25,-18.75 212,-18.75"/>
-<polygon fill="none" stroke="#666666" points="212,0 212,-67 363.25,-67 363.25,0 212,0"/>
+<polygon fill="#999999" stroke="none" points="403.25,-67 252,-67 252,0 403.25,0 403.25,-67"/>
+<text xml:space="preserve" text-anchor="start" x="256" y="-53.5" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
+<text xml:space="preserve" text-anchor="start" x="256" y="-40.75" font-family="Helvetica,sans-Serif" font-size="10.00">{gstkalman.cpp}::GstKalman</text>
+<text xml:space="preserve" text-anchor="start" x="326.12" y="-24" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<text xml:space="preserve" text-anchor="start" x="326.12" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<polygon fill="#666666" stroke="#666666" points="252,-35.5 252,-35.5 403.25,-35.5 403.25,-35.5 252,-35.5"/>
+<polygon fill="#666666" stroke="#666666" points="252,-18.75 252,-18.75 403.25,-18.75 403.25,-18.75 252,-18.75"/>
+<polygon fill="none" stroke="#666666" points="252,0 252,-67 403.25,-67 403.25,0 252,0"/>
 </a>
 </g>
 </g>
@@ -83,11 +83,11 @@
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node2&#45;&gt;Node1</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M60.14,-168.32C72.49,-143.5 94.38,-106.65 123.88,-85 146.13,-68.66 173.77,-57.54 199.97,-49.99"/>
-<polygon fill="none" stroke="#63b8ff" points="199.82,-50.03 204.57,-44.6 211.41,-46.9 206.66,-52.32 199.82,-50.03"/>
+<path fill="none" stroke="#63b8ff" d="M61.34,-168C74.89,-142.94 98.68,-105.91 129.88,-85 162.26,-63.3 203.34,-50.92 239.65,-43.86"/>
+<polygon fill="none" stroke="#63b8ff" points="239.58,-43.88 244.77,-38.87 251.39,-41.74 246.2,-46.75 239.58,-43.88"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="126.88" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+element</text>
+<text xml:space="preserve" text-anchor="start" x="132.88" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+element</text>
 </g>
 <!-- Node3 -->
 <g id="Node000003" class="node">
@@ -108,11 +108,11 @@
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node3&#45;&gt;Node1</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M176.23,-161.73C180.2,-138.41 188.48,-107.27 205.62,-85 208.31,-81.52 211.3,-78.22 214.52,-75.1"/>
-<polygon fill="none" stroke="#63b8ff" points="214.35,-75.24 216.27,-68.29 223.42,-67.38 221.51,-74.33 214.35,-75.24"/>
+<path fill="none" stroke="#63b8ff" d="M180.21,-162C187.24,-138.21 199.83,-106.35 220.62,-85 226.76,-78.7 233.84,-73.09 241.37,-68.12"/>
+<polygon fill="none" stroke="#63b8ff" points="241.24,-68.21 244.3,-61.68 251.5,-61.99 248.44,-68.52 241.24,-68.21"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="208.62" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+filters</text>
+<text xml:space="preserve" text-anchor="start" x="223.62" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+filters</text>
 </g>
 <!-- Node4 -->
 <g id="Node000004" class="node">
@@ -205,23 +205,23 @@
 <g id="edge6_Node000001_Node000007" class="edge">
 <title>Node7&#45;&gt;Node1</title>
 <g id="a_edge6_Node000001_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M255.11,-168.01C251.43,-145.56 248.54,-112.54 256.38,-85 256.98,-82.89 257.69,-80.77 258.5,-78.68"/>
-<polygon fill="none" stroke="#63b8ff" points="258.52,-78.64 257.45,-71.51 263.62,-67.77 264.69,-74.9 258.52,-78.64"/>
+<path fill="none" stroke="#63b8ff" d="M261.93,-168.18C263.97,-145.25 269.16,-111.44 282.38,-85 283.66,-82.43 285.11,-79.9 286.68,-77.41"/>
+<polygon fill="none" stroke="#63b8ff" points="286.71,-77.36 286.95,-70.15 293.7,-67.6 293.46,-74.81 286.71,-77.36"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="259.38" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+width</text>
+<text xml:space="preserve" text-anchor="start" x="285.38" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+width</text>
 </g>
 <!-- Node8 -->
 <g id="Node000008" class="node">
 <title>Node8</title>
 <g id="a_Node000008"><a xlink:title=" ">
-<polygon fill="white" stroke="none" points="330.5,-222.25 300.75,-222.25 300.75,-168 330.5,-168 330.5,-222.25"/>
-<text xml:space="preserve" text-anchor="start" x="304.75" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">float</text>
-<text xml:space="preserve" text-anchor="start" x="314.12" y="-192" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<text xml:space="preserve" text-anchor="start" x="314.12" y="-175.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<polygon fill="#666666" stroke="#666666" points="300.75,-203.5 300.75,-203.5 330.5,-203.5 330.5,-203.5 300.75,-203.5"/>
-<polygon fill="#666666" stroke="#666666" points="300.75,-186.75 300.75,-186.75 330.5,-186.75 330.5,-186.75 300.75,-186.75"/>
-<polygon fill="none" stroke="#666666" points="300.75,-168 300.75,-222.25 330.5,-222.25 330.5,-168 300.75,-168"/>
+<polygon fill="white" stroke="none" points="364.88,-222.25 292.38,-222.25 292.38,-168 364.88,-168 364.88,-222.25"/>
+<text xml:space="preserve" text-anchor="start" x="296.38" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">const gchar *</text>
+<text xml:space="preserve" text-anchor="start" x="327.12" y="-192" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<text xml:space="preserve" text-anchor="start" x="327.12" y="-175.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<polygon fill="#666666" stroke="#666666" points="292.38,-203.5 292.38,-203.5 364.88,-203.5 364.88,-203.5 292.38,-203.5"/>
+<polygon fill="#666666" stroke="#666666" points="292.38,-186.75 292.38,-186.75 364.88,-186.75 364.88,-186.75 292.38,-186.75"/>
+<polygon fill="none" stroke="#666666" points="292.38,-168 292.38,-222.25 364.88,-222.25 364.88,-168 292.38,-168"/>
 </a>
 </g>
 </g>
@@ -229,27 +229,23 @@
 <g id="edge7_Node000001_Node000008" class="edge">
 <title>Node8&#45;&gt;Node1</title>
 <g id="a_edge7_Node000001_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M311.57,-168.07C308.06,-145.93 302.77,-113.34 297.62,-85 297.29,-83.16 296.94,-81.28 296.59,-79.38"/>
-<polygon fill="none" stroke="#63b8ff" points="296.61,-79.47 291.55,-74.33 294.35,-67.68 299.41,-72.82 296.61,-79.47"/>
+<path fill="none" stroke="#63b8ff" d="M328.46,-168.12C328.31,-144.25 328.09,-108.36 327.91,-79.78"/>
+<polygon fill="none" stroke="#63b8ff" points="327.91,-79.74 323.87,-73.76 327.83,-67.74 331.87,-73.71 327.91,-79.74"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="309.35" y="-124.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+p</text>
-<text xml:space="preserve" text-anchor="start" x="309.35" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+q</text>
-<text xml:space="preserve" text-anchor="start" x="309.35" y="-91.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+r</text>
+<text xml:space="preserve" text-anchor="start" x="331.24" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+format</text>
 </g>
 <!-- Node9 -->
 <g id="Node000009" class="node">
 <title>Node9</title>
 <g id="a_Node000009"><a xlink:title=" ">
-<polygon fill="white" stroke="none" points="479.12,-235 348.12,-235 348.12,-155.25 479.12,-155.25 479.12,-235"/>
-<text xml:space="preserve" text-anchor="start" x="352.12" y="-221.5" font-family="Helvetica,sans-Serif" font-size="10.00">quantity&lt; pow&lt; 2 &gt;</text>
-<text xml:space="preserve" text-anchor="start" x="352.12" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">(intensity[level])/mp</text>
-<text xml:space="preserve" text-anchor="start" x="352.12" y="-196" font-family="Helvetica,sans-Serif" font-size="10.00">_units::si::second, float &gt;</text>
-<text xml:space="preserve" text-anchor="start" x="412.12" y="-179.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<text xml:space="preserve" text-anchor="start" x="412.12" y="-162.5" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<polygon fill="#666666" stroke="#666666" points="348.12,-190.75 348.12,-190.75 479.12,-190.75 479.12,-190.75 348.12,-190.75"/>
-<polygon fill="#666666" stroke="#666666" points="348.12,-174 348.12,-174 479.12,-174 479.12,-174 348.12,-174"/>
-<polygon fill="none" stroke="#666666" points="348.12,-155.25 348.12,-235 479.12,-235 479.12,-155.25 348.12,-155.25"/>
+<polygon fill="white" stroke="none" points="412.5,-222.25 382.75,-222.25 382.75,-168 412.5,-168 412.5,-222.25"/>
+<text xml:space="preserve" text-anchor="start" x="386.75" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">float</text>
+<text xml:space="preserve" text-anchor="start" x="396.12" y="-192" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<text xml:space="preserve" text-anchor="start" x="396.12" y="-175.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<polygon fill="#666666" stroke="#666666" points="382.75,-203.5 382.75,-203.5 412.5,-203.5 412.5,-203.5 382.75,-203.5"/>
+<polygon fill="#666666" stroke="#666666" points="382.75,-186.75 382.75,-186.75 412.5,-186.75 412.5,-186.75 382.75,-186.75"/>
+<polygon fill="none" stroke="#666666" points="382.75,-168 382.75,-222.25 412.5,-222.25 412.5,-168 382.75,-168"/>
 </a>
 </g>
 </g>
@@ -257,23 +253,27 @@
 <g id="edge8_Node000001_Node000009" class="edge">
 <title>Node9&#45;&gt;Node1</title>
 <g id="a_edge8_Node000001_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M384.94,-155.34C369.19,-134.31 349.13,-107.99 330.62,-85 328.47,-82.32 326.22,-79.57 323.95,-76.82"/>
-<polygon fill="none" stroke="#63b8ff" points="323.92,-76.78 317,-74.74 316.23,-67.57 323.14,-69.61 323.92,-76.78"/>
+<path fill="none" stroke="#63b8ff" d="M396.43,-168.09C394.46,-145.09 389.27,-111.24 375.62,-85 374.24,-82.33 372.66,-79.7 370.96,-77.13"/>
+<polygon fill="none" stroke="#63b8ff" points="371.05,-77.26 364.25,-74.86 363.84,-67.66 370.65,-70.06 371.05,-77.26"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="372.86" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+rate</text>
+<text xml:space="preserve" text-anchor="start" x="395.22" y="-124.75" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+p</text>
+<text xml:space="preserve" text-anchor="start" x="395.22" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+q</text>
+<text xml:space="preserve" text-anchor="start" x="395.22" y="-91.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+r</text>
 </g>
 <!-- Node10 -->
 <g id="Node000010" class="node">
 <title>Node10</title>
 <g id="a_Node000010"><a xlink:title=" ">
-<polygon fill="white" stroke="none" points="573.75,-222.25 497.5,-222.25 497.5,-168 573.75,-168 573.75,-222.25"/>
-<text xml:space="preserve" text-anchor="start" x="501.5" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">GstClockTime</text>
-<text xml:space="preserve" text-anchor="start" x="534.12" y="-192" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<text xml:space="preserve" text-anchor="start" x="534.12" y="-175.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
-<polygon fill="#666666" stroke="#666666" points="497.5,-203.5 497.5,-203.5 573.75,-203.5 573.75,-203.5 497.5,-203.5"/>
-<polygon fill="#666666" stroke="#666666" points="497.5,-186.75 497.5,-186.75 573.75,-186.75 573.75,-186.75 497.5,-186.75"/>
-<polygon fill="none" stroke="#666666" points="497.5,-168 497.5,-222.25 573.75,-222.25 573.75,-168 497.5,-168"/>
+<polygon fill="white" stroke="none" points="561.12,-235 430.12,-235 430.12,-155.25 561.12,-155.25 561.12,-235"/>
+<text xml:space="preserve" text-anchor="start" x="434.12" y="-221.5" font-family="Helvetica,sans-Serif" font-size="10.00">quantity&lt; pow&lt; 2 &gt;</text>
+<text xml:space="preserve" text-anchor="start" x="434.12" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">(intensity[level])/mp</text>
+<text xml:space="preserve" text-anchor="start" x="434.12" y="-196" font-family="Helvetica,sans-Serif" font-size="10.00">_units::si::second, float &gt;</text>
+<text xml:space="preserve" text-anchor="start" x="494.12" y="-179.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<text xml:space="preserve" text-anchor="start" x="494.12" y="-162.5" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<polygon fill="#666666" stroke="#666666" points="430.12,-190.75 430.12,-190.75 561.12,-190.75 561.12,-190.75 430.12,-190.75"/>
+<polygon fill="#666666" stroke="#666666" points="430.12,-174 430.12,-174 561.12,-174 561.12,-174 430.12,-174"/>
+<polygon fill="none" stroke="#666666" points="430.12,-155.25 430.12,-235 561.12,-235 561.12,-155.25 430.12,-155.25"/>
 </a>
 </g>
 </g>
@@ -281,11 +281,35 @@
 <g id="edge9_Node000001_Node000010" class="edge">
 <title>Node10&#45;&gt;Node1</title>
 <g id="a_edge9_Node000001_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M510.04,-168.12C485.46,-144.19 446.41,-108.89 407.62,-85 397.34,-78.66 386.12,-72.77 374.81,-67.42"/>
-<polygon fill="none" stroke="#63b8ff" points="374.75,-67.39 367.63,-68.54 363.83,-62.41 370.95,-61.26 374.75,-67.39"/>
+<path fill="none" stroke="#63b8ff" d="M473.35,-155.32C459.14,-132.89 439.19,-105.2 416.62,-85 412.42,-81.23 407.88,-77.62 403.16,-74.19"/>
+<polygon fill="none" stroke="#63b8ff" points="403.25,-74.24 396.04,-74.16 393.35,-67.47 400.56,-67.55 403.25,-74.24"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="476.6" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+timestamp</text>
+<text xml:space="preserve" text-anchor="start" x="462.7" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+rate</text>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:title=" ">
+<polygon fill="white" stroke="none" points="655.75,-222.25 579.5,-222.25 579.5,-168 655.75,-168 655.75,-222.25"/>
+<text xml:space="preserve" text-anchor="start" x="583.5" y="-208.75" font-family="Helvetica,sans-Serif" font-size="10.00">GstClockTime</text>
+<text xml:space="preserve" text-anchor="start" x="616.12" y="-192" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<text xml:space="preserve" text-anchor="start" x="616.12" y="-175.25" font-family="Helvetica,sans-Serif" font-size="10.00"> </text>
+<polygon fill="#666666" stroke="#666666" points="579.5,-203.5 579.5,-203.5 655.75,-203.5 655.75,-203.5 579.5,-203.5"/>
+<polygon fill="#666666" stroke="#666666" points="579.5,-186.75 579.5,-186.75 655.75,-186.75 655.75,-186.75 579.5,-186.75"/>
+<polygon fill="none" stroke="#666666" points="579.5,-168 579.5,-222.25 655.75,-222.25 655.75,-168 579.5,-168"/>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node1 -->
+<g id="edge10_Node000001_Node000011" class="edge">
+<title>Node11&#45;&gt;Node1</title>
+<g id="a_edge10_Node000001_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M595.79,-168.47C573.47,-143.76 536.63,-106.99 497.62,-85 472.39,-70.77 442.74,-60.18 415.33,-52.48"/>
+<polygon fill="none" stroke="#63b8ff" points="415.38,-52.49 408.54,-54.79 403.79,-49.37 410.62,-47.07 415.38,-52.49"/>
+</a>
+</g>
+<text xml:space="preserve" text-anchor="start" x="566.96" y="-108" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">+timestamp</text>
 </g>
 </g>
 </svg>

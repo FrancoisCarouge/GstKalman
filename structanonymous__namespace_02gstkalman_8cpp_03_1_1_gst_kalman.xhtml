@@ -131,9 +131,11 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a5a7ee906469ba669b73c1a8f878e4b7e" id="r_a5a7ee906469ba669b73c1a8f878e4b7e"><td class="memItemLeft">GstBaseTransform&#160;</td><td class="memItemRight"><a class="el" href="#a5a7ee906469ba669b73c1a8f878e4b7e">element</a></td></tr>
 <tr class="memdesc:a5a7ee906469ba669b73c1a8f878e4b7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transform base class providing default support.  <br /></td></tr>
 <tr class="memitem:a23ebd4216d06719fe5dbffdfc7327104" id="r_a23ebd4216d06719fe5dbffdfc7327104"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a23ebd4216d06719fe5dbffdfc7327104">filters</a></td></tr>
-<tr class="memdesc:a23ebd4216d06719fe5dbffdfc7327104"><td class="mdescLeft">&#160;</td><td class="mdescRight">A Kalman filter for each pixel of the frame.  <br /></td></tr>
+<tr class="memdesc:a23ebd4216d06719fe5dbffdfc7327104"><td class="mdescLeft">&#160;</td><td class="mdescRight">A Kalman filter for each value of the frame: the luma of a pixel, or one of its colors.  <br /></td></tr>
 <tr class="memitem:a0876e0d4d4034eed8bb3cc1455077061" id="r_a0876e0d4d4034eed8bb3cc1455077061"><td class="memItemLeft">gint&#160;</td><td class="memItemRight"><a class="el" href="#a0876e0d4d4034eed8bb3cc1455077061">width</a></td></tr>
 <tr class="memdesc:a0876e0d4d4034eed8bb3cc1455077061"><td class="mdescLeft">&#160;</td><td class="mdescRight">The width of the frame of the filters, in pixels.  <br /></td></tr>
+<tr class="memitem:aa82947d997fb0feae7f3ba6fa8c489ab" id="r_aa82947d997fb0feae7f3ba6fa8c489ab"><td class="memItemLeft">const gchar *&#160;</td><td class="memItemRight"><a class="el" href="#aa82947d997fb0feae7f3ba6fa8c489ab">format</a></td></tr>
+<tr class="memdesc:aa82947d997fb0feae7f3ba6fa8c489ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">The format of the frame of the filters, an interned string.  <br /></td></tr>
 <tr class="memitem:afcf44e0db44e7dd924c803cde1864b5e" id="r_afcf44e0db44e7dd924c803cde1864b5e"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#afcf44e0db44e7dd924c803cde1864b5e">p</a></td></tr>
 <tr class="memdesc:afcf44e0db44e7dd924c803cde1864b5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter's initialization estimate uncertainty characteristics.  <br /></td></tr>
 <tr class="memitem:aa7f9da13e824e374e1d45b020643d464" id="r_aa7f9da13e824e374e1d45b020643d464"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aa7f9da13e824e374e1d45b020643d464">q</a></td></tr>
@@ -149,7 +151,7 @@ Public Attributes</h2></td></tr>
 <div class="textblock"><p>The GStreamer Kalman filter video plugin element datastructure. </p>
 <p>A GObject, GLib, GStreamer compatible element datastructure. The framework allocates it as zeroed memory, without calling its constructor nor its destructor: <span class="tt"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a6f9f38a832485d45d37ed3c0e0870af8" title="Instantiates the element.">gst_kalman_init</a></span> and <span class="tt"><a class="el" href="namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml#a972c4295101cdf27a11b8735c24d8252" title="Destroys the element.">gst_kalman_finalize</a></span> do so for the filters, and the framework sets the properties to their default values. The application sets the properties while the stream runs: the object's lock guards them. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00076">76</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00077">77</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a5a7ee906469ba669b73c1a8f878e4b7e" name="a5a7ee906469ba669b73c1a8f878e4b7e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5a7ee906469ba669b73c1a8f878e4b7e">&#9670;&#160;</a></span>element</h2>
@@ -165,7 +167,7 @@ Public Attributes</h2></td></tr>
 
 <p>The transform base class providing default support. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00078">78</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00079">79</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -181,9 +183,27 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>A Kalman filter for each pixel of the frame. </p>
+<p>A Kalman filter for each value of the frame: the luma of a pixel, or one of its colors. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00081">81</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00083">83</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+
+</div>
+</div>
+<a id="aa82947d997fb0feae7f3ba6fa8c489ab" name="aa82947d997fb0feae7f3ba6fa8c489ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa82947d997fb0feae7f3ba6fa8c489ab">&#9670;&#160;</a></span>format</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const gchar* anonymous_namespace{gstkalman.cpp}::GstKalman::format</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The format of the frame of the filters, an interned string. </p>
+
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00089">89</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -201,7 +221,7 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization estimate uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00087">87</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00092">92</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -219,7 +239,7 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization process uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00090">90</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00095">95</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -237,7 +257,7 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization output uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00093">93</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00098">98</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -255,7 +275,7 @@ Public Attributes</h2></td></tr>
 
 <p>The process uncertainty of the filters, by unit of time. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00096">96</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00101">101</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -273,7 +293,7 @@ Public Attributes</h2></td></tr>
 
 <p>The timestamp of the last frame filtered, if it had one. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00099">99</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00104">104</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>
@@ -291,7 +311,7 @@ Public Attributes</h2></td></tr>
 
 <p>The width of the frame of the filters, in pixels. </p>
 
-<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00084">84</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="gstkalman_8cpp_source.xhtml#l00086">86</a> of file <a class="el" href="gstkalman_8cpp_source.xhtml">gstkalman.cpp</a>.</p>
 
 </div>
 </div>

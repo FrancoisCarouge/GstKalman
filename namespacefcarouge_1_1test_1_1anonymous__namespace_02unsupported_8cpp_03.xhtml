@@ -139,8 +139,8 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keyword">const</span> std::unique_ptr&lt;GstHarness, <span class="keyword">decltype</span>(&amp;gst_harness_teardown)&gt; harness{</div>
 <div class="line">      gst_harness_new_parse(<span class="stringliteral">&quot;kalman&quot;</span>), gst_harness_teardown};</div>
 <div class="line"> </div>
-<div class="line">  <span class="keywordflow">for</span> (<span class="keyword">const</span> std::string format : {<span class="stringliteral">&quot;RGB&quot;</span>, <span class="stringliteral">&quot;BGRx&quot;</span>, <span class="stringliteral">&quot;YUY2&quot;</span>, <span class="stringliteral">&quot;GRAY16_LE&quot;</span>,</div>
-<div class="line">                                   <span class="stringliteral">&quot;I420_10LE&quot;</span>, <span class="stringliteral">&quot;P010_10LE&quot;</span>, <span class="stringliteral">&quot;NV12_64Z32&quot;</span>}) {</div>
+<div class="line">  <span class="keywordflow">for</span> (<span class="keyword">const</span> std::string format :</div>
+<div class="line">       {<span class="stringliteral">&quot;BGRx&quot;</span>, <span class="stringliteral">&quot;YUY2&quot;</span>, <span class="stringliteral">&quot;GRAY16_LE&quot;</span>, <span class="stringliteral">&quot;I420_10LE&quot;</span>, <span class="stringliteral">&quot;P010_10LE&quot;</span>, <span class="stringliteral">&quot;NV12_64Z32&quot;</span>}) {</div>
 <div class="line">    <span class="keyword">const</span> std::unique_ptr&lt;GstCaps, <span class="keyword">decltype</span>(&amp;gst_caps_unref)&gt; capabilities{</div>
 <div class="line">        gst_caps_from_string((<span class="stringliteral">&quot;video/x-raw,format=&quot;</span> + format +</div>
 <div class="line">                              <span class="stringliteral">&quot;,width=4,height=2,framerate=30/1&quot;</span>)</div>
@@ -152,7 +152,7 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000026">Test</a></b></dt><dd>Verifies the element refuses the formats it would damage: packed colors, more than one byte per value, and tiles. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000028">Test</a></b></dt><dd>Verifies the element refuses the formats it would damage: values interleaved with others, of more than one byte, and tiles. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="unsupported_8cpp_source.xhtml#l00050">50</a> of file <a class="el" href="unsupported_8cpp_source.xhtml">unsupported.cpp</a>.</p>
 

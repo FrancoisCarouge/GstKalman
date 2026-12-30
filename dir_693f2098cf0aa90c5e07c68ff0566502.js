@@ -2,7 +2,9 @@ var dir_693f2098cf0aa90c5e07c68ff0566502 =
 [
     [ "average.cpp", "average_8cpp.xhtml", "average_8cpp" ],
     [ "backward.cpp", "backward_8cpp.xhtml", "backward_8cpp" ],
+    [ "colors.cpp", "colors_8cpp.xhtml", "colors_8cpp" ],
     [ "constant.cpp", "constant_8cpp.xhtml", "constant_8cpp" ],
+    [ "conversion.cpp", "conversion_8cpp.xhtml", "conversion_8cpp" ],
     [ "defaults.cpp", "defaults_8cpp.xhtml", "defaults_8cpp" ],
     [ "elapsed.cpp", "elapsed_8cpp.xhtml", "elapsed_8cpp" ],
     [ "empty.cpp", "empty_8cpp.xhtml", "empty_8cpp" ],
