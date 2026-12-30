@@ -45,16 +45,16 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
-//! @test Verifies the element refuses the formats it would damage: packed
-//! colors, more than one byte per value, and tiles.
+//! @test Verifies the element refuses the formats it would damage: values
+//! interleaved with others, of more than one byte, and tiles.
 [[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
   const std::unique_ptr<GstHarness, decltype(&gst_harness_teardown)> harness{
       gst_harness_new_parse("kalman"), gst_harness_teardown};
 
-  for (const std::string format : {"RGB", "BGRx", "YUY2", "GRAY16_LE",
-                                   "I420_10LE", "P010_10LE", "NV12_64Z32"}) {
+  for (const std::string format :
+       {"BGRx", "YUY2", "GRAY16_LE", "I420_10LE", "P010_10LE", "NV12_64Z32"}) {
     const std::unique_ptr<GstCaps, decltype(&gst_caps_unref)> capabilities{
         gst_caps_from_string(("video/x-raw,format=" + format +
                               ",width=4,height=2,framerate=30/1")

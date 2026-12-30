@@ -67,13 +67,13 @@ Pad Templates:
     Availability: Always
     Capabilities:
       video/x-raw
-                 format: { (string)GRAY8, (string)I420, (string)YV12, (string)NV12, (string)NV21, (string)Y42B, (string)Y444 }
+                 format: { (string)GRAY8, (string)I420, (string)YV12, (string)NV12, (string)NV21, (string)Y42B, (string)Y444, (string)RGB, (string)BGR }
 
   SRC template: 'src'
     Availability: Always
     Capabilities:
       video/x-raw
-                 format: { (string)GRAY8, (string)I420, (string)YV12, (string)NV12, (string)NV21, (string)Y42B, (string)Y444 }
+                 format: { (string)GRAY8, (string)I420, (string)YV12, (string)NV12, (string)NV21, (string)Y42B, (string)Y444, (string)RGB, (string)BGR }
 
 Element has no clocking capabilities.
 Element has no URI handling capabilities.
