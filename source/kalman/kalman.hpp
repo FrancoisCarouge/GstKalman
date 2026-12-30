@@ -29,8 +29,8 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> */
 
-#ifndef KALMAN_PIXEL_FILTER_HPP
-#define KALMAN_PIXEL_FILTER_HPP
+#ifndef KALMAN_KALMAN_HPP
+#define KALMAN_KALMAN_HPP
 
 //! @file
 //!
@@ -85,4 +85,4 @@ using filter = decltype(kalman{
     process_uncertainty{variance{}}, output_uncertainty{variance{}}});
 } // namespace fcarouge::pixel
 
-#endif // KALMAN_PIXEL_FILTER_HPP
+#endif // KALMAN_KALMAN_HPP

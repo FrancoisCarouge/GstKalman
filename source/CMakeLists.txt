@@ -44,20 +44,13 @@ target_link_libraries(
     fcarouge-kalman::kalman fcarouge-sparse-linear-algebra::slinalg
     fcarouge-typed-linear-algebra::tlinalg mp-units::mp-units)
 
-add_library(gstkalman_model INTERFACE)
-target_sources(
-  gstkalman_model
-  INTERFACE
-  FILE_SET "model_headers"
-    TYPE "HEADERS"
-    FILES "kalman/pixel_filter.hpp")
-target_link_libraries(gstkalman_model INTERFACE gstkalman_linalg)
+add_subdirectory("kalman")
 
-add_library(gstkalman_library SHARED "gstkalman.cpp")
+add_library(gstkalman_library SHARED "kalman/kalman.cpp")
 set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
 target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
   gstkalman_library
   PRIVATE
-    gstkalman_model gstkalman_options PkgConfig::gstreamer-base-1.0 TBB::tbb)
+    gstkalman_kalman gstkalman_options PkgConfig::gstreamer-base-1.0 TBB::tbb)
 install(TARGETS gstkalman_library DESTINATION "${GSTREAMER_PLUGINS}")

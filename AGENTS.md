@@ -75,7 +75,22 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 ### Plugin and element
 
-`source/gstkalman.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`, whose filter is in `source/kalman/pixel_filter.hpp`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, or per color and transparency of each pixel, initialized by the first frame, then predicted and updated by each following one, until the resolution or the format changes, or the stream stops, is flushed by a seek, or is followed by another. Its properties `p`, `q`, and `r` are the initial estimate uncertainty, the process uncertainty of one second, and the output uncertainty. Each prediction scales the process uncertainty by the time elapsed since the last frame, from their timestamps, or else from the frame rate.
+`source/kalman/kalman.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`, whose filter is in `source/kalman/kalman.hpp`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, or per color and transparency of each pixel, initialized by the first frame, then predicted and updated by each following one, until the resolution or the format changes, or the stream stops, is flushed by a seek, or is followed by another. Its properties `p`, `q`, and `r` are the initial estimate uncertainty, the process uncertainty of one second, and the output uncertainty. Each prediction scales the process uncertainty by the time elapsed since the last frame, from their timestamps, or else from the frame rate.
+
+Each element has its folder, `source/<element>/`, whose files carry its name, as a sample of Kalman does. Beside its code are the images which help a user understand it. The documentation of its structure, in its source file, shows them; the README does not:
+
+- `<element>_layout.svg` is its situational diagram: where it stands in a pipeline, drawn as GStreamer does, what its filter measures, Z, and estimates, X. Write it by hand, 720 pixels wide, in the style of the others.
+- `<element>.svg` plots what its filter measures and estimates over time, and what its properties change. It is apart from the diagram. The values it shows are those that the element computes.
+- `<element>_pipeline.svg` is the graph that GStreamer draws of a short pipeline. Generate it again when the pads or the properties of the element change, here from the build tree:
+
+  ```shell
+  rm --force build/*.dot
+  GST_DEBUG_DUMP_DOT_DIR=build GST_PLUGIN_PATH=build/source GST_REGISTRY=build/registry.bin \
+    gst-launch-1.0 videotestsrc num-buffers=1000 ! kalman p=100 r=100 ! fakesink enable-last-sample=false
+  dot -Tsvg build/*PAUSED_PLAYING.dot | sed 's/"Bitstream Vera Sans"\|"sans"/"sans-serif"/' > source/kalman/kalman_pipeline.svg
+  ```
+
+The code follows these rules:
 
 - `gst_kalman_get_type` registers the type of the element by `g_type_register_static_simple`, rather than by the macros `G_DECLARE_FINAL_TYPE` and `G_DEFINE_TYPE`, which impose the names of the functions and a structure name reserved by C++, `_GstKalman`. The registration names the functions which initialize the class and the instance. The type's name, `GstKalman`, is the one GStreamer shows.
 - GStreamer deduces the name of the plugin's entry point from the file name: `libgstkalman.so` must define the plugin `kalman`. Renaming the library's `OUTPUT_NAME`, or the plugin in `GST_PLUGIN_DEFINE`, alone makes the plugin fail to load. An element's name is independent of both.
@@ -94,7 +109,7 @@ GObject allocates an instance as zeroed memory and calls neither its constructor
 
 The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), declared by its named arguments. They are strongly typed: the elements of the states, outputs, and matrices are quantities of [mp-units](https://github.com/mpusz/mp-units), indexed by [TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra), and stored in the sparsity patterns of [SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra). A position, a size, a velocity, a duration, and a pixel value are different types: mixing them must not compile.
 
-- Keep a filter's model apart from its element, in a header without GStreamer, `source/<element>/<subject>_filter.hpp`, in the `fcarouge::<subject>` namespace, so that it is tested on its own, in `test/<element>/`. The subject is what the filter estimates, such as `pixel`: a name which every element would share, such as `model.hpp`, tells none of them apart. The headers are those of the `gstkalman_model` target. Convert at the boundary: from the buffer or metadata to a quantity on the way in, and back on the way out.
+- Keep a filter's model apart from its element, in a header without GStreamer, `source/<element>/<element>.hpp`, in the `fcarouge::<subject>` namespace, so that it is tested on its own, in `test/<element>/`. The subject is what the filter estimates, such as `pixel`. The functions which are not templates are implemented in the source file, not in the header. The `gstkalman_<element>` target provides the model to the tests. Convert at the boundary: from the buffer or metadata to a quantity on the way in, and back on the way out.
 - Implement a model from its paper or specification, cited by `@see`, never from the source of another project whose license is not the Unlicense.
 - Kalman does not install the linear algebra facades of its `support/` directory: those of its `mp_units_sparse` backend are copied in `source/fcarouge/`, as every filter of the plugin needs them. Keep them synchronized, and unchanged but for the SPDX header. Link `gstkalman_linalg` and include `fcarouge/linalg.hpp`.
 
@@ -126,8 +141,9 @@ The project depends on the three, never the reverse, and shares their convention
 3. **Element.** Write it in its own source file, under the name `kalman<use case>`: verbatim Unlicense SPDX block, the instance's C++ members constructed and destroyed, each property both set and read, and pad templates limited to the formats it supports.
 4. **Registration.** Register it in the plugin's `initialize`, with `GST_RANK_NONE`, so that no pipeline selects it automatically.
 5. **Tests.** Cover the negotiation of each format, a missing timestamp, a gap in the stream, a change of format, and a restart, as well as the computed values.
-6. **README.** Add the element, its properties, and an example pipeline.
-7. **Verify.** Run the loop above with GCC and Clang, `gst-inspect-1.0` on the element, and the tests of the element under the sanitizers and Valgrind.
+6. **Documentation.** Describe it on its structure, with its situational diagram, its plot, and the graph of its pipeline (see Plugin and element). Open the page in a browser: Doxygen does not verify the images.
+7. **README.** Add the element, its properties, and an example pipeline.
+8. **Verify.** Run the loop above with GCC and Clang, `gst-inspect-1.0` on the element, and the tests of the element under the sanitizers and Valgrind.
 
 ## Completion checklist
 

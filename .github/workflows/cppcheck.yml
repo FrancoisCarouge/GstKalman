@@ -48,10 +48,10 @@ jobs:
           --enable=all \
           --error-exitcode=1 \
           --library=gtk \
-          --suppress=cstyleCast:source/gstkalman.cpp \
+          --suppress=cstyleCast:source/kalman/kalman.cpp \
           --suppress=missingIncludeSystem \
-          --suppress=uninitMemberVarNoCtor:source/gstkalman.cpp \
-          --suppress=unusedFunction:source/gstkalman.cpp \
+          --suppress=uninitMemberVarNoCtor:source/kalman/kalman.cpp \
+          --suppress=unusedFunction:source/kalman/kalman.cpp \
           --verbose \
           -D 'GST_PLUGIN_DEFINE(...)=' \
           -i build \

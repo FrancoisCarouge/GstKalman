@@ -62,7 +62,7 @@ pass("unsupported")
 
 target_link_libraries(
   gstkalman_kalman_measurement_pass_driver
-  PRIVATE gstkalman_model)
+  PRIVATE gstkalman_kalman)
 target_link_libraries(
   gstkalman_kalman_pixel_filter_pass_driver
-  PRIVATE gstkalman_model)
+  PRIVATE gstkalman_kalman)
