@@ -95,9 +95,12 @@ namespace {
   assert(filtered.wait_until(deadline) == std::future_status::timeout);
 
   GST_OBJECT_UNLOCK(object);
+
+  // The thread sanitizer does not see the lock of GLib: wait for the thread
+  // which queued a notification before releasing it.
+  written.get();
   g_object_thaw_notify(object);
 
-  written.get();
   assert(read.get() == 1.F);
   assert(filtered.get() == GST_FLOW_OK);
 
