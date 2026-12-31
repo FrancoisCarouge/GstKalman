@@ -212,18 +212,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('lock_8cpp_sour
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  assert(filtered.wait_until(deadline) == std::future_status::timeout);</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  g_object_thaw_notify(<span class="keywordtype">object</span>);</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  written.get();</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  assert(read.get() == 1.F);</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  assert(filtered.get() == GST_FLOW_OK);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  <span class="comment">// The thread sanitizer does not see the lock of GLib: wait for the thread</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  <span class="comment">// which queued a notification before releasing it.</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  written.get();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  g_object_thaw_notify(<span class="keywordtype">object</span>);</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}()};</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  assert(read.get() == 1.F);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  assert(filtered.get() == GST_FLOW_OK);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>}()};</div>
 </div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>} <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>} <span class="comment">// namespace</span></div>
 </div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>} <span class="comment">// namespace fcarouge::test</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>} <span class="comment">// namespace fcarouge::test</span></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03_xhtml_ab79f47edbefed9fcf0c29b53b3e01ed6"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml#ab79f47edbefed9fcf0c29b53b3e01ed6">fcarouge::test::anonymous_namespace{lock.cpp}::test</a></div><div class="ttdeci">const auto test</div><div class="ttdef"><b>Definition</b> <a href="#l00055">lock.cpp:55</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1test.xhtml">fcarouge::test</a></div><div class="ttdoc">Unit, integration, regression, and usage tests.</div></div>
 </div><!-- fragment --></div><!-- contents -->
