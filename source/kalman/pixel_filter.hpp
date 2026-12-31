@@ -80,6 +80,8 @@ using state = typed_sparse_column_vector<float, sparse::dense<1, 1>, value>;
 //! the time elapsed: a random walk. Without process uncertainty, the estimate
 //! is the average of the measurements and of the initial value, each weighted
 //! by the inverse of its variance.
+//!
+//! @see @cite kalman1960, https://doi.org/10.1115/1.3662552
 using filter = decltype(kalman{
     fcarouge::state{state{}}, output<state>, estimate_uncertainty{variance{}},
     process_uncertainty{variance{}}, output_uncertainty{variance{}}});
