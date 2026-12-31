@@ -183,30 +183,30 @@ Variables</h2></td></tr>
 
 <p>Plays the media given as its argument, the path of a file or a URI. </p>
 
-<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00193">193</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  193</span>                                        {</div>
-<div class="line"><span class="lineno">  194</span>  <span class="comment">// Initialize the GStreamer library to enable framework usage, or terminate.</span></div>
-<div class="line"><span class="lineno">  195</span>  gst_init(&amp;argc, &amp;argv);</div>
-<div class="line"><span class="lineno">  196</span> </div>
-<div class="line"><span class="lineno">  197</span>  <span class="keywordflow">if</span> (argc != 2) {</div>
-<div class="line"><span class="lineno">  198</span>    std::cerr &lt;&lt; <span class="stringliteral">&quot;Usage: gstkalman_sample_application_driver &lt;file or URI&gt;\n&quot;</span>;</div>
-<div class="line"><span class="lineno">  199</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
-<div class="line"><span class="lineno">  200</span>  }</div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>  <span class="keyword">const</span> gchar *<span class="keyword">const</span> media{argv[1]};</div>
-<div class="line"><span class="lineno">  203</span>  <span class="keyword">const</span> std::unique_ptr&lt;gchar, fcarouge::sample::release&lt;g_free&gt;&gt; uri{</div>
-<div class="line"><span class="lineno">  204</span>      gst_uri_is_valid(media) == TRUE ? g_strdup(media)</div>
-<div class="line"><span class="lineno">  205</span>                                      : gst_filename_to_uri(media, nullptr)};</div>
-<div class="line"><span class="lineno">  206</span>  assert(uri.get() &amp;&amp; <span class="stringliteral">&quot;Failed to convert the path of the media to a URI.&quot;</span>);</div>
-<div class="line"><span class="lineno">  207</span> </div>
-<div class="line"><span class="lineno">  208</span>  fcarouge::sample::application(uri.get());</div>
-<div class="line"><span class="lineno">  209</span> </div>
-<div class="line"><span class="lineno">  210</span>  <span class="keywordflow">return</span> EXIT_SUCCESS;</div>
-<div class="line"><span class="lineno">  211</span>}</div>
+<p class="definition">Definition at line <a class="el" href="application_8cpp_source.xhtml#l00186">186</a> of file <a class="el" href="application_8cpp_source.xhtml">application.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  186</span>                                        {</div>
+<div class="line"><span class="lineno">  187</span>  <span class="comment">// Initialize the GStreamer library to enable framework usage, or terminate.</span></div>
+<div class="line"><span class="lineno">  188</span>  gst_init(&amp;argc, &amp;argv);</div>
+<div class="line"><span class="lineno">  189</span> </div>
+<div class="line"><span class="lineno">  190</span>  <span class="keywordflow">if</span> (argc != 2) {</div>
+<div class="line"><span class="lineno">  191</span>    std::cerr &lt;&lt; <span class="stringliteral">&quot;Usage: gstkalman_sample_application_driver &lt;file or URI&gt;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  192</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
+<div class="line"><span class="lineno">  193</span>  }</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>  <span class="keyword">const</span> gchar *<span class="keyword">const</span> media{argv[1]};</div>
+<div class="line"><span class="lineno">  196</span>  <span class="keyword">const</span> std::unique_ptr&lt;gchar, fcarouge::sample::release&lt;g_free&gt;&gt; uri{</div>
+<div class="line"><span class="lineno">  197</span>      gst_uri_is_valid(media) == TRUE ? g_strdup(media)</div>
+<div class="line"><span class="lineno">  198</span>                                      : gst_filename_to_uri(media, nullptr)};</div>
+<div class="line"><span class="lineno">  199</span>  assert(uri.get() &amp;&amp; <span class="stringliteral">&quot;Failed to convert the path of the media to a URI.&quot;</span>);</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>  fcarouge::sample::application(uri.get());</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>  <span class="keywordflow">return</span> EXIT_SUCCESS;</div>
+<div class="line"><span class="lineno">  204</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00193">main()</a>.</p>
+<p class="reference">References <a class="el" href="application_8cpp_source.xhtml#l00186">main()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00193">main()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="application_8cpp_source.xhtml#l00186">main()</a>.</p>
 <div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-1-summary" class="dynsummary">
 </div>

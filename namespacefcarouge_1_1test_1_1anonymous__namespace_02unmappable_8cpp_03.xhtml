@@ -163,18 +163,18 @@ Variables</h2></td></tr>
 
 <p>Provides a memory without any data. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00049">49</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>                   {</div>
-<div class="line"><span class="lineno">   51</span>  <span class="keyword">auto</span> memory{std::make_unique&lt;GstMemory&gt;()};</div>
-<div class="line"><span class="lineno">   52</span>  gst_memory_init(memory.get(), params-&gt;flags, allocator, <span class="keyword">nullptr</span>, size,</div>
-<div class="line"><span class="lineno">   53</span>                  params-&gt;align, 0, size);</div>
-<div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>  <span class="keywordflow">return</span> memory.release();</div>
-<div class="line"><span class="lineno">   56</span>}</div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00042">42</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   43</span>                   {</div>
+<div class="line"><span class="lineno">   44</span>  <span class="keyword">auto</span> memory{std::make_unique&lt;GstMemory&gt;()};</div>
+<div class="line"><span class="lineno">   45</span>  gst_memory_init(memory.get(), params-&gt;flags, allocator, <span class="keyword">nullptr</span>, size,</div>
+<div class="line"><span class="lineno">   46</span>                  params-&gt;align, 0, size);</div>
+<div class="line"><span class="lineno">   47</span> </div>
+<div class="line"><span class="lineno">   48</span>  <span class="keywordflow">return</span> memory.release();</div>
+<div class="line"><span class="lineno">   49</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00049">allocate()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00042">allocate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00049">allocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00084">initialize_class()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00042">allocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00077">initialize_class()</a>.</p>
 <div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
@@ -216,18 +216,18 @@ Variables</h2></td></tr>
 
 <p>Fails to copy a memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00075">75</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   75</span>                                                                        {</div>
-<div class="line"><span class="lineno">   76</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(memory);</div>
-<div class="line"><span class="lineno">   77</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(offset);</div>
-<div class="line"><span class="lineno">   78</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(size);</div>
-<div class="line"><span class="lineno">   79</span> </div>
-<div class="line"><span class="lineno">   80</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   81</span>}</div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00068">68</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>                                                                        {</div>
+<div class="line"><span class="lineno">   69</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(memory);</div>
+<div class="line"><span class="lineno">   70</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(offset);</div>
+<div class="line"><span class="lineno">   71</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(size);</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   74</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00075">copy()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00068">copy()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00075">copy()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00093">initialize_instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00068">copy()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00086">initialize_instance()</a>.</p>
 <div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary">
 </div>
@@ -264,16 +264,16 @@ Variables</h2></td></tr>
 
 <p>Frees a memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00059">59</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   59</span>                                                            {</div>
-<div class="line"><span class="lineno">   60</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(allocator);</div>
-<div class="line"><span class="lineno">   61</span> </div>
-<div class="line"><span class="lineno">   62</span>  std::default_delete&lt;GstMemory&gt;{}(memory);</div>
-<div class="line"><span class="lineno">   63</span>}</div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00052">52</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>                                                            {</div>
+<div class="line"><span class="lineno">   53</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(allocator);</div>
+<div class="line"><span class="lineno">   54</span> </div>
+<div class="line"><span class="lineno">   55</span>  std::default_delete&lt;GstMemory&gt;{}(memory);</div>
+<div class="line"><span class="lineno">   56</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00059">deallocate()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00052">deallocate()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00059">deallocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00084">initialize_class()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00052">deallocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00077">initialize_class()</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary">
 </div>
@@ -310,20 +310,20 @@ Variables</h2></td></tr>
 
 <p>Defines the allocation of the unmappable memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00084">84</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   84</span>                                                     {</div>
-<div class="line"><span class="lineno">   85</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
-<div class="line"><span class="lineno">   86</span> </div>
-<div class="line"><span class="lineno">   87</span>  <span class="keyword">auto</span> *allocator_klass{GST_ALLOCATOR_CLASS(klass)};</div>
-<div class="line"><span class="lineno">   88</span>  allocator_klass-&gt;alloc = <a class="code hl_function" href="#a2c60ec9bac50afd9404a277bd067ddcc">allocate</a>;</div>
-<div class="line"><span class="lineno">   89</span>  allocator_klass-&gt;free = <a class="code hl_function" href="#a971eb3c42557a85ecfc9b1ccd939a59b">deallocate</a>;</div>
-<div class="line"><span class="lineno">   90</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a2c60ec9bac50afd9404a277bd067ddcc"><div class="ttname"><a href="#a2c60ec9bac50afd9404a277bd067ddcc">fcarouge::test::anonymous_namespace{unmappable.cpp}::allocate</a></div><div class="ttdeci">auto allocate(GstAllocator *allocator, gsize size, GstAllocationParams *params) -&gt; GstMemory *</div><div class="ttdoc">Provides a memory without any data.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00049">unmappable.cpp:49</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a971eb3c42557a85ecfc9b1ccd939a59b"><div class="ttname"><a href="#a971eb3c42557a85ecfc9b1ccd939a59b">fcarouge::test::anonymous_namespace{unmappable.cpp}::deallocate</a></div><div class="ttdeci">void deallocate(GstAllocator *allocator, GstMemory *memory)</div><div class="ttdoc">Frees a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00059">unmappable.cpp:59</a></div></div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00077">77</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>                                                     {</div>
+<div class="line"><span class="lineno">   78</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>  <span class="keyword">auto</span> *allocator_klass{GST_ALLOCATOR_CLASS(klass)};</div>
+<div class="line"><span class="lineno">   81</span>  allocator_klass-&gt;alloc = <a class="code hl_function" href="#a2c60ec9bac50afd9404a277bd067ddcc">allocate</a>;</div>
+<div class="line"><span class="lineno">   82</span>  allocator_klass-&gt;free = <a class="code hl_function" href="#a971eb3c42557a85ecfc9b1ccd939a59b">deallocate</a>;</div>
+<div class="line"><span class="lineno">   83</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a2c60ec9bac50afd9404a277bd067ddcc"><div class="ttname"><a href="#a2c60ec9bac50afd9404a277bd067ddcc">fcarouge::test::anonymous_namespace{unmappable.cpp}::allocate</a></div><div class="ttdeci">auto allocate(GstAllocator *allocator, gsize size, GstAllocationParams *params) -&gt; GstMemory *</div><div class="ttdoc">Provides a memory without any data.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00042">unmappable.cpp:42</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a971eb3c42557a85ecfc9b1ccd939a59b"><div class="ttname"><a href="#a971eb3c42557a85ecfc9b1ccd939a59b">fcarouge::test::anonymous_namespace{unmappable.cpp}::deallocate</a></div><div class="ttdeci">void deallocate(GstAllocator *allocator, GstMemory *memory)</div><div class="ttdoc">Frees a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00052">unmappable.cpp:52</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00049">allocate()</a>, <a class="el" href="unmappable_8cpp_source.xhtml#l00059">deallocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00084">initialize_class()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00042">allocate()</a>, <a class="el" href="unmappable_8cpp_source.xhtml#l00052">deallocate()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00077">initialize_class()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00084">initialize_class()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00077">initialize_class()</a>.</p>
 <div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary">
 </div>
@@ -360,21 +360,21 @@ Variables</h2></td></tr>
 
 <p>Defines the access to the unmappable memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00093">93</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   93</span>                                                                  {</div>
-<div class="line"><span class="lineno">   94</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(klass);</div>
-<div class="line"><span class="lineno">   95</span> </div>
-<div class="line"><span class="lineno">   96</span>  <span class="keyword">auto</span> *allocator{GST_ALLOCATOR(instance)};</div>
-<div class="line"><span class="lineno">   97</span>  allocator-&gt;mem_type = <span class="stringliteral">&quot;unmappable&quot;</span>;</div>
-<div class="line"><span class="lineno">   98</span>  allocator-&gt;mem_map = <a class="code hl_function" href="#aeb6613250702e8087e85a5f28f0268b9">map</a>;</div>
-<div class="line"><span class="lineno">   99</span>  allocator-&gt;mem_copy = <a class="code hl_function" href="#ab9530d54581ca9c895fff26fa7ba612b">copy</a>;</div>
-<div class="line"><span class="lineno">  100</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_ab9530d54581ca9c895fff26fa7ba612b"><div class="ttname"><a href="#ab9530d54581ca9c895fff26fa7ba612b">fcarouge::test::anonymous_namespace{unmappable.cpp}::copy</a></div><div class="ttdeci">auto copy(GstMemory *memory, gssize offset, gssize size) -&gt; GstMemory *</div><div class="ttdoc">Fails to copy a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00075">unmappable.cpp:75</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_aeb6613250702e8087e85a5f28f0268b9"><div class="ttname"><a href="#aeb6613250702e8087e85a5f28f0268b9">fcarouge::test::anonymous_namespace{unmappable.cpp}::map</a></div><div class="ttdeci">auto map(GstMemory *memory, gsize size, GstMapFlags flags) -&gt; gpointer</div><div class="ttdoc">Fails to map a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00066">unmappable.cpp:66</a></div></div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00086">86</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>                                                                  {</div>
+<div class="line"><span class="lineno">   87</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(klass);</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>  <span class="keyword">auto</span> *allocator{GST_ALLOCATOR(instance)};</div>
+<div class="line"><span class="lineno">   90</span>  allocator-&gt;mem_type = <span class="stringliteral">&quot;unmappable&quot;</span>;</div>
+<div class="line"><span class="lineno">   91</span>  allocator-&gt;mem_map = <a class="code hl_function" href="#aeb6613250702e8087e85a5f28f0268b9">map</a>;</div>
+<div class="line"><span class="lineno">   92</span>  allocator-&gt;mem_copy = <a class="code hl_function" href="#ab9530d54581ca9c895fff26fa7ba612b">copy</a>;</div>
+<div class="line"><span class="lineno">   93</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_ab9530d54581ca9c895fff26fa7ba612b"><div class="ttname"><a href="#ab9530d54581ca9c895fff26fa7ba612b">fcarouge::test::anonymous_namespace{unmappable.cpp}::copy</a></div><div class="ttdeci">auto copy(GstMemory *memory, gssize offset, gssize size) -&gt; GstMemory *</div><div class="ttdoc">Fails to copy a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00068">unmappable.cpp:68</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_aeb6613250702e8087e85a5f28f0268b9"><div class="ttname"><a href="#aeb6613250702e8087e85a5f28f0268b9">fcarouge::test::anonymous_namespace{unmappable.cpp}::map</a></div><div class="ttdeci">auto map(GstMemory *memory, gsize size, GstMapFlags flags) -&gt; gpointer</div><div class="ttdoc">Fails to map a memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00059">unmappable.cpp:59</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00075">copy()</a>, <a class="el" href="unmappable_8cpp_source.xhtml#l00093">initialize_instance()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00066">map()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00068">copy()</a>, <a class="el" href="unmappable_8cpp_source.xhtml#l00086">initialize_instance()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00059">map()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00093">initialize_instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00086">initialize_instance()</a>.</p>
 <div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary">
 </div>
@@ -416,18 +416,18 @@ Variables</h2></td></tr>
 
 <p>Fails to map a memory. </p>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00066">66</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>                                                                       {</div>
-<div class="line"><span class="lineno">   67</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(memory);</div>
-<div class="line"><span class="lineno">   68</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(size);</div>
-<div class="line"><span class="lineno">   69</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(flags);</div>
-<div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   72</span>}</div>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00059">59</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>                                                                       {</div>
+<div class="line"><span class="lineno">   60</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(memory);</div>
+<div class="line"><span class="lineno">   61</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(size);</div>
+<div class="line"><span class="lineno">   62</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(flags);</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>  <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   65</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00066">map()</a>.</p>
+<p class="reference">References <a class="el" href="unmappable_8cpp_source.xhtml#l00059">map()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00093">initialize_instance()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00066">map()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="unmappable_8cpp_source.xhtml#l00086">initialize_instance()</a>, and <a class="el" href="unmappable_8cpp_source.xhtml#l00059">map()</a>.</p>
 <div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary">
 </div>
@@ -478,11 +478,11 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a31cba33e4f47071962e38d65f765632f"><div class="ttname"><a href="#a31cba33e4f47071962e38d65f765632f">fcarouge::test::anonymous_namespace{unmappable.cpp}::initialize_class</a></div><div class="ttdeci">void initialize_class(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the allocation of the unmappable memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00084">unmappable.cpp:84</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a8de52ea11de82a73855c114af730a75e"><div class="ttname"><a href="#a8de52ea11de82a73855c114af730a75e">fcarouge::test::anonymous_namespace{unmappable.cpp}::initialize_instance</a></div><div class="ttdeci">void initialize_instance(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Defines the access to the unmappable memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00093">unmappable.cpp:93</a></div></div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000030">Test</a></b></dt><dd>Verifies a buffer whose memory cannot be mapped is an error, as that of a device may be. </dd></dl>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a31cba33e4f47071962e38d65f765632f"><div class="ttname"><a href="#a31cba33e4f47071962e38d65f765632f">fcarouge::test::anonymous_namespace{unmappable.cpp}::initialize_class</a></div><div class="ttdeci">void initialize_class(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the allocation of the unmappable memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00077">unmappable.cpp:77</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03_xhtml_a8de52ea11de82a73855c114af730a75e"><div class="ttname"><a href="#a8de52ea11de82a73855c114af730a75e">fcarouge::test::anonymous_namespace{unmappable.cpp}::initialize_instance</a></div><div class="ttdeci">void initialize_instance(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Defines the access to the unmappable memory.</div><div class="ttdef"><b>Definition</b> <a href="unmappable_8cpp_source.xhtml#l00086">unmappable.cpp:86</a></div></div>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000029">Test</a></b></dt><dd>Verifies a buffer whose memory cannot be mapped is an error, as that of a device may be. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00104">104</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="unmappable_8cpp_source.xhtml#l00097">97</a> of file <a class="el" href="unmappable_8cpp_source.xhtml">unmappable.cpp</a>.</p>
 
 </div>
 </div>
