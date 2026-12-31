@@ -1,11 +1,4 @@
-#[[ __          _      __  __          _   _
-| |/ /    /\   | |    |  \/  |   /\   | \ | |
-| ' /    /  \  | |    | \  / |  /  \  |  \| |
-|  <    / /\ \ | |    | |\/| | / /\ \ | . ` |
-| . \  / ____ \| |____| |  | |/ ____ \| |\  |
-|_|\_\/_/    \_\______|_|  |_/_/    \_\_| \_|
-
-GStreamer Kalman Filter Video Plugin
+#[[ GStreamer Kalman Filter Video Plugin
 Version 0.1.0
 https://github.com/FrancoisCarouge/GstKalman
 
