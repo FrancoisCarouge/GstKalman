@@ -65,6 +65,7 @@ var NAVTREE =
     ] ],
     [ "Test List", "test.xhtml", null ],
     [ "Todo List", "todo.xhtml", null ],
+    [ "Bibliography", "citelist.xhtml", null ],
     [ "Namespaces", "namespaces.xhtml", [
       [ "Namespace List", "namespaces.xhtml", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.xhtml", [
@@ -99,7 +100,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.xhtml",
-"namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#a31cba33e4f47071962e38d65f765632f"
+"namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#a2c60ec9bac50afd9404a277bd067ddcc"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
