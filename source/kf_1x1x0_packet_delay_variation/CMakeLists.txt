@@ -42,4 +42,4 @@ target_sources(
 target_link_libraries(
   gstkalman_kf_1x1x0_packet_delay_variation
   PUBLIC gstkalman_linalg
-  PRIVATE gstkalman_options)
+  PRIVATE gstkalman_options PkgConfig::gstreamer-1.0)

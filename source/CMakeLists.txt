@@ -55,6 +55,6 @@ target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
   gstkalman_library
   PRIVATE
-    gstkalman_kf_1x1x0_pixel gstkalman_options PkgConfig::gstreamer-base-1.0
-    TBB::tbb)
+    gstkalman_kf_1x1x0_packet_delay_variation gstkalman_kf_1x1x0_pixel
+    gstkalman_options PkgConfig::gstreamer-base-1.0 TBB::tbb)
 install(TARGETS gstkalman_library DESTINATION "${GSTREAMER_PLUGINS}")

@@ -36,6 +36,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <gst/gst.h>
 
 GST_ELEMENT_REGISTER_DECLARE(kalman);
+GST_ELEMENT_REGISTER_DECLARE(rtpdelaytrend);
 
 namespace {
 constexpr const gchar *name{"kalman"};
@@ -46,7 +47,9 @@ constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
 
 //! @brief Registers the elements of the plugin.
 auto initialize(GstPlugin *plugin) -> gboolean {
-  return GST_ELEMENT_REGISTER(kalman, plugin);
+  return static_cast<gboolean>(GST_ELEMENT_REGISTER(kalman, plugin) != FALSE and
+                               GST_ELEMENT_REGISTER(rtpdelaytrend, plugin) !=
+                                   FALSE);
 }
 
 // Defines and exports the entry point and metadata of the plugin.

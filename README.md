@@ -2,7 +2,7 @@
 
 GStreamer is a pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows. The Kalman filter is a Bayesian filter that uses multivariate Gaussians.
 
-This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms.
+This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms. It also estimates whether the delay of a network grows, an early sign of its congestion, from the feedback of the receiver of an RTP stream.
 
 See the [documentation](https://francoiscarouge.github.io/GstKalman/index.xhtml) of the latest version.
 
@@ -31,12 +31,13 @@ Plugin Details:
   Origin URL               https://github.com/FrancoisCarouge/GstKalman
 
   kalman: Kalman Filter
+  rtpdelaytrend: RTP Delay Trend Estimator
 
-  1 features:
-  +-- 1 elements
+  2 features:
+  +-- 2 elements
 ```
 
-The GStreamer inspected sole element information:
+The GStreamer inspected information of the `kalman` element:
 ```
 Factory Details:
   Rank                     none (0)
@@ -111,6 +112,82 @@ Element Properties:
                         Float. Range:               0 -    3.402823e+38 Default:               1
 ```
 
+The GStreamer inspected information of the `rtpdelaytrend` element:
+```
+Factory Details:
+  Rank                     none (0)
+  Long-name                RTP Delay Trend Estimator
+  Klass                    Filter/Network/RTP
+  Description              Estimates whether the delay of a network grows, an early sign of its congestion, from the feedback of the receiver of an RTP stream.
+  Author                   Francois Carouge <francois.carouge@gmail.com>
+
+Plugin Details:
+  Name                     kalman
+  Description              A video Kalman filter plugin.
+  Filename                 build/source/libgstkalman.so
+  Version                  0.1.0
+  License                  Unlicense
+  Source module            kalman
+  Binary package           kalman
+  Origin URL               https://github.com/FrancoisCarouge/GstKalman
+
+GObject
+ +----GInitiallyUnowned
+       +----GstObject
+             +----GstElement
+                   +----GstRtpDelayTrend
+
+Pad Templates:
+  SINK template: 'sink'
+    Availability: Always
+    Capabilities:
+      application/x-rtp
+
+  SRC template: 'src'
+    Availability: Always
+    Capabilities:
+      application/x-rtp
+
+Element has no clocking capabilities.
+Element has no URI handling capabilities.
+
+Pads:
+  SINK: 'sink'
+    Pad Template: 'sink'
+  SRC: 'src'
+    Pad Template: 'src'
+
+Element Properties:
+
+  jitter              : Deviation of the jitter of the network, in ms.
+                        flags: readable
+                        Double. Range:               0 -   1.797693e+308 Default:               1
+
+  name                : The name of the object
+                        flags: readable, writable
+                        String. Default: "rtpdelaytrend0"
+
+  p                   : Initialize estimate uncertainty: the variance of the variation at first, in ms^2.
+                        flags: readable, writable
+                        Double. Range:               0 -   1.797693e+308 Default:             0.1
+
+  parent              : The parent of the object
+                        flags: readable, writable
+                        Object of type "GstObject"
+
+  q                   : Initialize process uncertainty: the variance of the change of the variation from one group of packets to the next, in ms^2.
+                        flags: readable, writable
+                        Double. Range:               0 -   1.797693e+308 Default:           0.001
+
+  r                   : Initialize output uncertainty: the variance of the jitter until the filter learns it, in ms^2.
+                        flags: readable, writable
+                        Double. Range:               0 -   1.797693e+308 Default:               1
+
+  variation           : Estimate of the variation of the delay between two groups of packets, in ms: positive when a queue grows on the path, negative when it empties.
+                        flags: readable
+                        Double. Range:  -1.797693e+308 -   1.797693e+308 Default:               0
+```
+
 # Examples
 
 Once the plugin is [installed](#installation), filter the sample video, from the directory of the installation commands. On Ubuntu, reading this video takes the `gstreamer1.0-plugins-good` and `gstreamer1.0-libav` packages.
@@ -119,6 +196,23 @@ Once the plugin is [installed](#installation), filter the sample video, from the
 gst-launch-1.0 uridecodebin uri="file://$PWD/gstkalman/sample/data/roundhay_garden.mp4" \
   ! videoconvert ! kalman p=100 r=100 ! autovideosink
 ```
+
+Estimate the trend of the delay between a sender and a receiver, both on this computer. The receiver returns the arrival times of the packets, as their transport-wide congestion control extension asks. The command prints the estimate, `variation`, and the deviation of the noise, `jitter`, in milliseconds, each time they are updated, until it is interrupted. On Ubuntu, it takes the `gstreamer1.0-plugins-good` package.
+
+```shell
+CAPS="application/x-rtp,media=video,clock-rate=90000,encoding-name=RAW,payload=96,rtcp-fb-transport-cc=(boolean)true,extmap-1=http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01"
+gst-launch-1.0 --verbose rtpbin name=sender rtp-profile=avpf rtpbin name=receiver rtp-profile=avpf \
+  videotestsrc is-live=true ! video/x-raw,width=160,height=120 ! rtpvrawpay ! "$CAPS" \
+  ! rtpdelaytrend ! sender.send_rtp_sink_0 \
+  sender.send_rtp_src_0 ! udpsink host=127.0.0.1 port=5000 async=false \
+  udpsrc port=5000 caps="$CAPS" ! receiver.recv_rtp_sink_0 \
+  receiver. ! application/x-rtp ! fakesink async=false \
+  receiver.send_rtcp_src_0 ! udpsink host=127.0.0.1 port=5001 sync=false async=false \
+  udpsrc port=5001 caps=application/x-rtcp ! sender.recv_rtcp_sink_0 \
+  | grep --line-buffered --extended-regexp "variation = |jitter = "
+```
+
+An application reads these properties, or connects to their `notify` signals, to lower its bitrate when the variation stays positive, before the network loses packets.
 
 # Installation
 
