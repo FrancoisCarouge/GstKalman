@@ -1,5 +1,5 @@
 #!/usr/bin/gnuplot
-# GStreamer Kalman Filter Video Plugin
+# GStreamer Kalman Filters Plugin
 # Version 0.1.0
 # https://github.com/FrancoisCarouge/GstKalman
 

@@ -1,4 +1,4 @@
-#[[ GStreamer Kalman Filter Video Plugin
+#[[ GStreamer Kalman Filters Plugin
 Version 0.1.0
 https://github.com/FrancoisCarouge/GstKalman
 
@@ -33,7 +33,7 @@ cmake_minimum_required(VERSION "4.5")
 
 project(
   gstkalman
-  DESCRIPTION "GStreamer Kalman Filter Video Plugin"
+  DESCRIPTION "GStreamer Kalman Filters Plugin"
   HOMEPAGE_URL "https://github.com/FrancoisCarouge/GstKalman"
   LANGUAGES "CXX"
   VERSION "0.1.0")

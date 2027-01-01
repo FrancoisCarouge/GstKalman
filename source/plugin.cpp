@@ -1,4 +1,4 @@
-/* GStreamer Kalman Filter Video Plugin
+/* GStreamer Kalman Filters Plugin
 Version 0.1.0
 https://github.com/FrancoisCarouge/GstKalman
 
@@ -30,7 +30,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org> */
 
 //! @file
-//! @brief The entry point and the metadata of the GStreamer Kalman filter video
+//! @brief The entry point and the metadata of the GStreamer Kalman filters
 //! plugin.
 
 #include <gst/gst.h>
@@ -40,7 +40,7 @@ GST_ELEMENT_REGISTER_DECLARE(rtpdelaytrend);
 
 namespace {
 constexpr const gchar *name{"kalman"};
-constexpr const gchar *description{"A video Kalman filter plugin."};
+constexpr const gchar *description{"Kalman filters plugin"};
 constexpr const gchar *version{"0.1.0"};
 constexpr const gchar *license{"Unlicense"};
 constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
