@@ -100,7 +100,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.xhtml",
-"namespacefcarouge_1_1test_1_1anonymous__namespace_02quantities_8cpp_03.xhtml"
+"namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

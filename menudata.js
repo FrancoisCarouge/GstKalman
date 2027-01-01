@@ -53,7 +53,6 @@ var menudata={children:[
 {text:"a",url:"namespacemembers_vars.xhtml#index_a"},
 {text:"c",url:"namespacemembers_vars.xhtml#index_c"},
 {text:"d",url:"namespacemembers_vars.xhtml#index_d"},
-{text:"g",url:"namespacemembers_vars.xhtml#index_g"},
 {text:"i",url:"namespacemembers_vars.xhtml#index_i"},
 {text:"l",url:"namespacemembers_vars.xhtml#index_l"},
 {text:"n",url:"namespacemembers_vars.xhtml#index_n"},

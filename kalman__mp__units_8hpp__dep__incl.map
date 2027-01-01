@@ -10,7 +10,7 @@
 <area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="719,194,649,260,646,256,714,197"/>
 <area shape="rect" id="Node000008" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="776,259,1020,303"/>
 <area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="806,193,877,259,872,258,804,198"/>
-<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,368,226,430"/>
+<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The implementation of the element kalman." alt="" coords="5,368,226,430"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="285,318,180,370,178,365,280,320"/>
 <area shape="rect" id="Node000005" href="$kf__1x1x0__pixel_2filter_8cpp.xhtml" title=" " alt="" coords="249,368,470,430"/>
 <area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,325,362,369,357,366,358,329"/>

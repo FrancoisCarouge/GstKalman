@@ -19,16 +19,10 @@ var namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03 =
     [ "gst_kalman_sink_event", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a1153998ebc76311b4f6f370421124af1", null ],
     [ "gst_kalman_stop", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a030fec1f1fede55bfa2ad95951b35ebb", null ],
     [ "gst_kalman_transform_in_place", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a6d50e0f5ebd3ebce44a0690d132e4838", null ],
-    [ "GST_PLUGIN_DEFINE", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a98931633d981ee6eab294e85341145e9", null ],
-    [ "initialize", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aa9ec376db8cec98c8c92f2686ced3e74", null ],
     [ "author", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a49ea6501937a97abbf92f38217aea15f", null ],
     [ "capabilities", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#abdf2490058eff785a34e5c0372fff0ed", null ],
     [ "classification", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a59b9b3a83277317f6683bc7c4a01bf47", null ],
     [ "description", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a8303f95a13d950166ecfa03f9c2660d6", null ],
-    [ "GST_RANK_NONE", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#ab1c1b0f21e550a683e7bb1bd52a118a1", null ],
-    [ "license", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#ae2ed5094ce1c3644cdc4109fbe954d96", null ],
     [ "long_name", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aab1bb76d1f8cb1c8b58c8c807bc613cf", null ],
-    [ "name", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aff5b68ea5903ca2171ef44336118d75d", null ],
-    [ "origin", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a561cb106f72040ab69567135ad0f617c", null ],
-    [ "version", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#ad4dbdb97931b33c4c084e99d536e4151", null ]
+    [ "name", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a252e45051e796e98354c865848e8c78e", null ]
 ];
