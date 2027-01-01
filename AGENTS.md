@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for coding agents working in this repository (the GStreamer Kalman filter plugin, `git@github.com:FrancoisCarouge/GstKalman.git`). This file is the repository root; all paths below are relative to it.
+Guidance for coding agents working in this repository (the GStreamer Kalman filters plugin, `git@github.com:FrancoisCarouge/GstKalman.git`). This file is the repository root; all paths below are relative to it.
 
 Human contributors: see [CONTRIBUTING.md](CONTRIBUTING.md). AI coding agents: this file.
 

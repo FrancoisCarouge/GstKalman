@@ -1,4 +1,4 @@
-# A GStreamer Kalman Filter Video Plugin
+# GStreamer Kalman Filters Plugin
 
 GStreamer is a pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows. The Kalman filter is a Bayesian filter that uses multivariate Gaussians.
 
@@ -22,7 +22,7 @@ The GStreamer inspected plugin information:
 ```
 Plugin Details:
   Name                     kalman
-  Description              A video Kalman filter plugin.
+  Description              Kalman filters plugin
   Filename                 build/source/libgstkalman.so
   Version                  0.1.0
   License                  Unlicense
@@ -48,7 +48,7 @@ Factory Details:
 
 Plugin Details:
   Name                     kalman
-  Description              A video Kalman filter plugin.
+  Description              Kalman filters plugin
   Filename                 build/source/libgstkalman.so
   Version                  0.1.0
   License                  Unlicense
@@ -123,7 +123,7 @@ Factory Details:
 
 Plugin Details:
   Name                     kalman
-  Description              A video Kalman filter plugin.
+  Description              Kalman filters plugin
   Filename                 build/source/libgstkalman.so
   Version                  0.1.0
   License                  Unlicense
@@ -285,7 +285,7 @@ Thanks everyone!
 
 <img align="right" width="100" src="https://opensource.org/wp-content/uploads/2006/09/OSIApproved.png" alt="Open Source Initiative Approved License">
 
-GStreamer Kalman Filter Video Plugin is public domain:
+GStreamer Kalman Filters Plugin is public domain:
 
 This is free and unencumbered software released into the public domain.
 
