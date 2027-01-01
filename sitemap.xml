@@ -98,10 +98,10 @@
     <loc>https://francoiscarouge.github.io/GstKalman/restart_8cpp_source.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/rotation_8cpp_source.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/rounding_8cpp_source.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/rounding_8cpp_source.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/rotation_8cpp_source.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/seek_8cpp_source.xhtml</loc>
@@ -134,10 +134,13 @@
     <loc>https://francoiscarouge.github.io/GstKalman/_c_o_n_t_r_i_b_u_t_i_n_g_8md.xhtml</loc>
   </url>
   <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/_c_o_d_e___o_f___c_o_n_d_u_c_t_8md.xhtml</loc>
+  </url>
+  <url>
     <loc>https://francoiscarouge.github.io/GstKalman/_c_o_n_t_r_i_b_u_t_o_r_s_8md.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/_c_o_d_e___o_f___c_o_n_d_u_c_t_8md.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/_c_h_a_n_g_e_l_o_g_8md.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/documentation_8dox.xhtml</loc>
@@ -146,25 +149,25 @@
     <loc>https://francoiscarouge.github.io/GstKalman/_i_n_s_t_a_l_l_8md.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/application_8cpp.xhtml</loc>
-  </url>
-  <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/_c_h_a_n_g_e_l_o_g_8md.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/_r_e_a_d_m_e_8md.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/_s_e_c_u_r_i_t_y_8md.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/_r_e_a_d_m_e_8md.xhtml</loc>
-  </url>
-  <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/kalman__mp__units_8hpp.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/application_8cpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/kalman__sparse_8hpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/kalman__typed__linear__algebra_8hpp.xhtml</loc>
+  </url>
+  <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/kalman__mp__units_8hpp.xhtml</loc>
+  </url>
+  <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/linalg_8hpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/mp__units_8hpp.xhtml</loc>
@@ -174,9 +177,6 @@
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/gstkalman_8cpp.xhtml</loc>
-  </url>
-  <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/linalg_8hpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/pixel__filter_8hpp.xhtml</loc>
@@ -254,6 +254,12 @@
     <loc>https://francoiscarouge.github.io/GstKalman/rounding_8cpp.xhtml</loc>
   </url>
   <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/seek_8cpp.xhtml</loc>
+  </url>
+  <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/stream_8cpp.xhtml</loc>
+  </url>
+  <url>
     <loc>https://francoiscarouge.github.io/GstKalman/timeless_8cpp.xhtml</loc>
   </url>
   <url>
@@ -263,22 +269,16 @@
     <loc>https://francoiscarouge.github.io/GstKalman/unknown_8cpp.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/unmappable_8cpp.xhtml</loc>
-  </url>
-  <url>
     <loc>https://francoiscarouge.github.io/GstKalman/unsupported_8cpp.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/stream_8cpp.xhtml</loc>
-  </url>
-  <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/seek_8cpp.xhtml</loc>
-  </url>
-  <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/registration_8cpp.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/unmappable_8cpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/elements_8cpp.xhtml</loc>
+  </url>
+  <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/registration_8cpp.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml</loc>
@@ -317,10 +317,10 @@
     <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/structanonymous__namespace_02gstkalman_8cpp_03_1_1release-members.xhtml</loc>
@@ -338,10 +338,10 @@
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1multiplies_3_01_type_00_01_magnitude_01_4.xhtml</loc>
@@ -350,10 +350,10 @@
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1multiplies_3_01_type_00_01_magnitude_01_4-members.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4-members.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4-members.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4-members.xhtml</loc>
+    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4-members.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4-members.xhtml</loc>
@@ -371,13 +371,13 @@
     <loc>https://francoiscarouge.github.io/GstKalman/namespacefcarouge_1_1pixel.xhtml</loc>
   </url>
   <url>
-    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1pixel_1_1intensity.xhtml</loc>
-  </url>
-  <url>
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1pixel_1_1dimension.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1pixel_1_1level.xhtml</loc>
+  </url>
+  <url>
+    <loc>https://francoiscarouge.github.io/GstKalman/structfcarouge_1_1pixel_1_1intensity.xhtml</loc>
   </url>
   <url>
     <loc>https://francoiscarouge.github.io/GstKalman/namespacefcarouge_1_1sample.xhtml</loc>
