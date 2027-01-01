@@ -30,7 +30,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <https://unlicense.org> */
 
 //! @file
-//! @brief The GStreamer Kalman filter video plugin element implementation.
+//! @brief The implementation of the element `kalman`.
 
 #include "kf_1x1x0_pixel.hpp"
 
@@ -136,10 +136,7 @@ constexpr const gchar *name{"kalman"};
 constexpr const gchar *classification{"Filter/Effect/Video"};
 constexpr const gchar *long_name{"Kalman Filter"};
 constexpr const gchar *description{"A video Kalman filter plugin."};
-constexpr const gchar *version{"0.1.0"};
-constexpr const gchar *license{"Unlicense"};
 constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
-constexpr const gchar *origin{"https://github.com/FrancoisCarouge/GstKalman"};
 
 //! @brief The formats of the element: those which start by the luma of the
 //! picture, on its own, of one byte per pixel, and those of three colors per
@@ -148,7 +145,6 @@ constexpr const gchar *capabilities{
     "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444,"
     "RGB,BGR,RGBA,BGRA,ARGB,ABGR}"};
 
-auto initialize(GstPlugin *plugin) -> gboolean;
 auto gst_kalman_get_type() -> GType;
 void gst_kalman_class_init(gpointer klass, gpointer data);
 void gst_kalman_init(GTypeInstance *instance, gpointer klass);
@@ -161,16 +157,6 @@ auto gst_kalman_stop(GstBaseTransform *base) -> gboolean;
 auto gst_kalman_sink_event(GstBaseTransform *base, GstEvent *event) -> gboolean;
 auto gst_kalman_transform_in_place(GstBaseTransform *base, GstBuffer *output)
     -> GstFlowReturn;
-
-// Defines and exports the entry point and metadata of the plugin.
-GST_PLUGIN_DEFINE(GST_VERSION_MAJOR, GST_VERSION_MINOR, kalman, description,
-                  initialize, version, license, name, origin)
-GST_ELEMENT_REGISTER_DEFINE(kalman, name, GST_RANK_NONE, gst_kalman_get_type());
-
-//! @brief Registers the plugin element.
-auto initialize(GstPlugin *plugin) -> gboolean {
-  return GST_ELEMENT_REGISTER(kalman, plugin);
-}
 
 //! @brief Provides the type of the element.
 //!
@@ -498,3 +484,6 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 }
 
 } // namespace
+
+// Defines the function which registers the element in the plugin.
+GST_ELEMENT_REGISTER_DEFINE(kalman, name, GST_RANK_NONE, gst_kalman_get_type());
