@@ -37,13 +37,13 @@ namespace {
 //! @brief A value of the type is a measurement of the filter.
 template <typename Type>
 concept measurement =
-    requires(pixel::filter filter, Type value) { filter.update(value); };
+    requires(pixel_filter filter, Type value) { filter.update(value); };
 
-//! @test Verifies the filter measures the value of a pixel only: neither a
+//! @test Verifies the filter measures the intensity of a pixel only: neither a
 //! number, its variance, nor a duration.
-static_assert(measurement<pixel::value>);
+static_assert(measurement<intensity>);
 static_assert(not measurement<float>);
-static_assert(not measurement<pixel::variance>);
+static_assert(not measurement<intensity_variance>);
 static_assert(not measurement<mp_units::quantity<mp_units::si::second, float>>);
 } // namespace
 } // namespace fcarouge::test

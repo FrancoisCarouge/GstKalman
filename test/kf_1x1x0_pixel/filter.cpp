@@ -36,8 +36,6 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
-using pixel::level;
-
 //! @test Verifies the prediction keeps the estimate and adds the process
 //! uncertainty to its own, and the update then averages the estimate and the
 //! measurement, each weighted by the inverse of its variance.
@@ -46,19 +44,19 @@ using pixel::level;
   // leaves nothing to the sanitizers nor to the coverage.
   const volatile float measured{128.F};
 
-  pixel::filter filter{state{pixel::state{64.F * level}}, output<pixel::state>,
-                       estimate_uncertainty{0.25F * pow<2>(level)},
-                       process_uncertainty{0.75F * pow<2>(level)},
-                       output_uncertainty{3.F * pow<2>(level)}};
+  pixel_filter filter{state{intensity{64.F * level}}, output<intensity>,
+                      estimate_uncertainty{0.25F * pow<2>(level)},
+                      process_uncertainty{0.75F * pow<2>(level)},
+                      output_uncertainty{3.F * pow<2>(level)}};
 
   filter.predict();
 
-  assert(filter.x().at<>() == 64.F * level);
+  assert(filter.x() == 64.F * level);
   assert(filter.p() == 1.F * pow<2>(level));
 
   filter.update(measured * level);
 
-  assert(filter.x().at<>() == 80.F * level);
+  assert(filter.x() == 80.F * level);
   assert(filter.p() == 0.75F * pow<2>(level));
 
   return 0;

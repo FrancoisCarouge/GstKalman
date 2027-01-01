@@ -56,8 +56,16 @@ template <auto Function> struct release {
   static void operator()(auto *resource) { Function(resource); }
 };
 
-using fcarouge::pixel::level;
+using fcarouge::level;
 using mp_units::si::second;
+
+//! @brief The time elapsed between two frames.
+using duration = mp_units::quantity<second, float>;
+
+//! @brief The variance that the intensity of a pixel gains by unit of time.
+using variance_rate =
+    mp_units::quantity<pow<2>(fcarouge::pixel_intensity[level]) / second,
+                       float>;
 
 //! @brief The element `kalman`: it removes the noise of a raw video.
 //!
@@ -99,7 +107,7 @@ struct GstKalman {
 
   //! @brief A Kalman filter for each value of the frame: the luma of a pixel,
   //! one of its colors, or its transparency.
-  std::vector<fcarouge::pixel::filter> filters;
+  std::vector<fcarouge::pixel_filter> filters;
 
   //! @brief The width of the frame of the filters, in pixels.
   gint width;
@@ -117,7 +125,7 @@ struct GstKalman {
   float r;
 
   //! @brief The process uncertainty of the filters, by unit of time.
-  fcarouge::pixel::variance_rate rate;
+  variance_rate rate;
 
   //! @brief The timestamp of the last frame filtered, if it had one.
   GstClockTime timestamp;
@@ -312,7 +320,7 @@ void gst_kalman_finalize(GObject *object) {
 
 //! @brief Frees the filters when the stream stops, as the next one starts anew.
 auto gst_kalman_stop(GstBaseTransform *base) -> gboolean {
-  gst_kalman_cast(base)->filters = std::vector<fcarouge::pixel::filter>{};
+  gst_kalman_cast(base)->filters = std::vector<fcarouge::pixel_filter>{};
 
   return TRUE;
 }
@@ -334,7 +342,7 @@ auto gst_kalman_sink_event(GstBaseTransform *base, GstEvent *event)
 //! @brief Provides the time elapsed between two frames, whichever comes first,
 //! by their timestamps, or by the frame rate, if any, when either has none.
 auto gst_kalman_elapsed(const GstStructure *data, GstClockTime previous,
-                        GstClockTime current) -> fcarouge::pixel::duration {
+                        GstClockTime current) -> duration {
   gint frames{0};
   gint seconds{1};
   gst_structure_get_fraction(data, "framerate", &frames, &seconds);
@@ -445,11 +453,11 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
 
     //! @todo Support in-place non-default construction to avoid the secondary
     //! initialization loop?
-    const fcarouge::pixel::filter initial{
-        fcarouge::state{fcarouge::pixel::state{0.F * level}},
-        fcarouge::output<fcarouge::pixel::state>,
+    const fcarouge::pixel_filter initial{
+        fcarouge::state{fcarouge::intensity{}},
+        fcarouge::output<fcarouge::intensity>,
         fcarouge::estimate_uncertainty{p},
-        fcarouge::process_uncertainty{fcarouge::pixel::variance{}},
+        fcarouge::process_uncertainty{fcarouge::intensity_variance{}},
         fcarouge::output_uncertainty{r}};
     filters.assign(resolution, initial);
     transform_pixels(
@@ -460,7 +468,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   } else {
     const auto elapsed{
         gst_kalman_elapsed(source_data, element->timestamp, timestamp)};
-    const fcarouge::pixel::variance q{element->rate * elapsed};
+    const fcarouge::intensity_variance q{element->rate * elapsed};
     transform_pixels([q]<typename Pixel>(const Pixel &pixel,
                                          auto &filter) -> Pixel {
       filter.q(q);
@@ -470,8 +478,7 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
       constexpr float minimum{limit::min()};
       constexpr float maximum{limit::max()};
       constexpr float half{0.5F};
-      const float estimate{
-          filter.x().template at<>().numerical_value_in(level)};
+      const float estimate{filter.x() / level};
       // In this order, an estimate which is not a number is the minimum.
       return static_cast<Pixel>(std::min(std::max(minimum, estimate), maximum) +
                                 half);
