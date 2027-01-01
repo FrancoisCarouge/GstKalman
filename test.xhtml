@@ -31,7 +31,7 @@
   <td id="projectalign">
    <div id="projectname">GstKalman<span id="projectnumber">&#160;0.1.0</span>
    </div>
-   <div id="projectbrief">GStreamer Kalman Filter Video Plugin</div>
+   <div id="projectbrief">GStreamer Kalman Filters Plugin</div>
   </td>
  </tr>
  </tbody>
@@ -174,48 +174,48 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('test.xhtml',''
 <dt>{<a class="el" href="notification_8cpp.xhtml">notification.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02notification_8cpp_03.xhtml#a5cd4d8b0a1b2424857f0796de4b732b5">fcarouge::test::anonymous_namespace{notification.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000013"></a>Verifies the element notifies the application of its results at each feedback which updates them, once, and not at the others: the application can read them from the notification.  </dd>
 <dt>{<a class="el" href="outage_8cpp.xhtml">outage.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02outage_8cpp_03.xhtml#adb96c07cb3d60e1cc3ced68c08a82a2a">fcarouge::test::anonymous_namespace{outage.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000015"></a>Verifies the packets queued during an outage, which arrive together when it ends, make one group: as if its last packet was alone.  </dd>
+<dd><a class="anchor" id="_test000014"></a>Verifies the packets queued during an outage, which arrive together when it ends, make one group: as if its last packet was alone.  </dd>
 <dt>{<a class="el" href="paced_8cpp.xhtml">paced.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02paced_8cpp_03.xhtml#ad11a818aeeb0b3d550daee34ae6b96c1">fcarouge::test::anonymous_namespace{paced.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000016"></a>Verifies a group lasts 5 ms at most, from its first packet to its last one, when the sender spreads its packets evenly: as if the last packet of each group was alone.  </dd>
 <dt>{<a class="el" href="padding_8cpp.xhtml">padding.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02padding_8cpp_03.xhtml#a7dee0d682a909ca64f8489605d3ceeee">fcarouge::test::anonymous_namespace{padding.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000039"></a>Verifies each pixel is filtered, and the padding of the rows is left as it is, when the width of the frame is not a multiple of four.  </dd>
 <dt>{properties.cpp} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml#a2f71415ab6ad5ed485fcc3a16404de03">fcarouge::test::anonymous_namespace{properties.cpp}::test</a>  </dt>
-<dd><p class="startdd"><a class="anchor" id="_test000014"></a>Verifies the properties read back their default values, then the values they are set to, and the application cannot set the results: before any feedback, no variation, and the jitter of the property <span class="tt">r</span>. </p>
+<dd><p class="startdd"><a class="anchor" id="_test000015"></a>Verifies the properties read back their default values, then the values they are set to, and the application cannot set the results: before any feedback, no variation, and the jitter of the property <span class="tt">r</span>. </p>
 <p class="enddd"><a class="anchor" id="_test000038"></a>Verifies the properties read back their default values, then the values they are set to.  </p>
 </dd>
 <dt>{race.cpp} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02race_8cpp_03.xhtml#afbf680f3b1cabf88e88b3f484dcbbcee">fcarouge::test::anonymous_namespace{race.cpp}::test</a>  </dt>
 <dd><p class="startdd"><a class="anchor" id="_test000019"></a>Verifies an application can set and read the properties while the element takes them, at the first feedback of each stream: the thread sanitizer reports an access without the lock.</p>
-<p class="enddd"><a class="anchor" id="_test000040"></a>Verifies an application can set and read the properties while the element filters: the thread sanitizer reports an access without the lock.  </p>
+<p class="enddd"><a class="anchor" id="_test000041"></a>Verifies an application can set and read the properties while the element filters: the thread sanitizer reports an access without the lock.  </p>
 </dd>
 <dt>{<a class="el" href="rate_8cpp.xhtml">rate.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02rate_8cpp_03.xhtml#a0a278a7e2ced6570e6e083b3d0795ea8">fcarouge::test::anonymous_namespace{rate.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000041"></a>Verifies the time elapsed between two frames is that of the frame rate when either has no timestamp.  </dd>
+<dd><a class="anchor" id="_test000040"></a>Verifies the time elapsed between two frames is that of the frame rate when either has no timestamp.  </dd>
 <dt>{<a class="el" href="reading_8cpp.xhtml">reading.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02reading_8cpp_03.xhtml#ad80b69f164ab8b2b72ef9228939d1f90">fcarouge::test::anonymous_namespace{reading.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000018"></a>Verifies an application can read the results while the element updates them: the thread sanitizer reports an access without the lock.  </dd>
 <dt>{<a class="el" href="registration_8cpp.xhtml">registration.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02registration_8cpp_03.xhtml#aef4755a1387471168c49ccfc187991fc">fcarouge::test::anonymous_namespace{registration.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000054"></a>Verifies an application linked to the plugin registers its elements, without any plugin found by the framework.  </dd>
 <dt>{<a class="el" href="reordered_8cpp.xhtml">reordered.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02reordered_8cpp_03.xhtml#a723a79fd0b1112c5b1514fdd5d5de37d">fcarouge::test::anonymous_namespace{reordered.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000021"></a>Verifies the packets count in the order of their arrival, and one overtaken by the next ones is ignored: as if it had not been sent.  </dd>
+<dd><a class="anchor" id="_test000020"></a>Verifies the packets count in the order of their arrival, and one overtaken by the next ones is ignored: as if it had not been sent.  </dd>
 <dt>{<a class="el" href="resolution_8cpp.xhtml">resolution.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02resolution_8cpp_03.xhtml#af69472f7c2662ad0a4a6a9860c82f68d">fcarouge::test::anonymous_namespace{resolution.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000042"></a>Verifies the filters restart from the first frame of a new resolution.  </dd>
 <dt>{restart.cpp} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02restart_8cpp_03.xhtml#aca2cb2d4187354111023dbf7a6f9a540">fcarouge::test::anonymous_namespace{restart.cpp}::test</a>  </dt>
-<dd><p class="startdd"><a class="anchor" id="_test000020"></a>Verifies the element takes its properties at the first feedback, whatever they become, and forgets the network when the stream stops: the next one starts anew, from the properties. </p>
+<dd><p class="startdd"><a class="anchor" id="_test000021"></a>Verifies the element takes its properties at the first feedback, whatever they become, and forgets the network when the stream stops: the next one starts anew, from the properties. </p>
 <p class="enddd"><a class="anchor" id="_test000043"></a>Verifies an element stopped then played again starts new filters: the first frame of the second stream is unchanged by those of the first.  </p>
 </dd>
 <dt>{<a class="el" href="rotation_8cpp.xhtml">rotation.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02rotation_8cpp_03.xhtml#a3d4fafe3979faaf2eeec1fa6ef60eb96">fcarouge::test::anonymous_namespace{rotation.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000044"></a>Verifies the filters restart from the first frame of a new resolution of as many pixels, as that of a video which is rotated.  </dd>
 <dt>{<a class="el" href="rounding_8cpp.xhtml">rounding.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02rounding_8cpp_03.xhtml#ac5469156e940a58267c8736b9f690884">fcarouge::test::anonymous_namespace{rounding.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000046"></a>Verifies each pixel is its estimate rounded to the nearest level, up from the middle of two levels: here the average of its measurements.  </dd>
+<dd><a class="anchor" id="_test000045"></a>Verifies each pixel is its estimate rounded to the nearest level, up from the middle of two levels: here the average of its measurements.  </dd>
 <dt>{<a class="el" href="seek_8cpp.xhtml">seek.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02seek_8cpp_03.xhtml#abbceab0b00669e28fdf0e730bd196066">fcarouge::test::anonymous_namespace{seek.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000045"></a>Verifies a flushing seek starts new filters: the first frame which follows is unchanged by those before.  </dd>
+<dd><a class="anchor" id="_test000046"></a>Verifies a flushing seek starts new filters: the first frame which follows is unchanged by those before.  </dd>
 <dt>{<a class="el" href="stream_8cpp.xhtml">stream.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02stream_8cpp_03.xhtml#a8d88ef1b80c6ad7fa7d7e1f1a151067d">fcarouge::test::anonymous_namespace{stream.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000047"></a>Verifies a stream which follows another without a stop starts new filters: its first frame is unchanged by those of the other.  </dd>
 <dt>{<a class="el" href="timeless_8cpp.xhtml">timeless.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02timeless_8cpp_03.xhtml#ab843944b469580be512b6249df0c5b7a">fcarouge::test::anonymous_namespace{timeless.cpp}::test</a>  </dt>
-<dd><a class="anchor" id="_test000049"></a>Verifies no time elapses between two frames without timestamps of a variable frame rate: each pixel is the average of its measurements, weighted by the inverse of their variances.  </dd>
+<dd><a class="anchor" id="_test000048"></a>Verifies no time elapses between two frames without timestamps of a variable frame rate: each pixel is the average of its measurements, weighted by the inverse of their variances.  </dd>
 <dt>{<a class="el" href="transparency_8cpp.xhtml">transparency.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02transparency_8cpp_03.xhtml#a9c2f0481fbd5a0231f8bee98a8941468">fcarouge::test::anonymous_namespace{transparency.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000050"></a>Verifies the element filters the transparency of each pixel as it does its colors, in each order of the four.  </dd>
 <dt>{unknown.cpp} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml#a53ae5cc36612fd23798b20e07bef72a2">fcarouge::test::anonymous_namespace{unknown.cpp}::test</a>  </dt>
 <dd><p class="startdd"><a class="anchor" id="_test000022"></a>Verifies the element warns of a property identifier it does not know, and changes neither its properties nor the value. </p>
-<p class="enddd"><a class="anchor" id="_test000048"></a>Verifies the element warns of a property identifier it does not know, and changes neither its properties nor the value.  </p>
+<p class="enddd"><a class="anchor" id="_test000049"></a>Verifies the element warns of a property identifier it does not know, and changes neither its properties nor the value.  </p>
 </dd>
 <dt>{<a class="el" href="unmappable_8cpp.xhtml">unmappable.cpp</a>} Member <a class="el" href="namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#a7ed5ece1496d7765be7badcf8f7e332b">fcarouge::test::anonymous_namespace{unmappable.cpp}::test</a>  </dt>
 <dd><a class="anchor" id="_test000051"></a>Verifies a buffer whose memory cannot be mapped is an error, as that of a device may be.  </dd>

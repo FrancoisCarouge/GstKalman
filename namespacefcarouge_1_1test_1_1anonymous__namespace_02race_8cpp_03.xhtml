@@ -31,7 +31,7 @@
   <td id="projectalign">
    <div id="projectname">GstKalman<span id="projectnumber">&#160;0.1.0</span>
    </div>
-   <div id="projectbrief">GStreamer Kalman Filter Video Plugin</div>
+   <div id="projectbrief">GStreamer Kalman Filters Plugin</div>
   </td>
  </tr>
  </tbody>
@@ -167,7 +167,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="anamespacefcarouge_1_1test_xhtml_a4ed7af6652477586a9eaa2d79b40da5b"><div class="ttname"><a href="namespacefcarouge_1_1test.xhtml#a4ed7af6652477586a9eaa2d79b40da5b">fcarouge::test::read</a></div><div class="ttdeci">auto read(const GstHarness *harness, const gchar *property) -&gt; double</div><div class="ttdoc">Reads a property of the element.</div><div class="ttdef"><b>Definition</b> <a href="feedback_8hpp_source.xhtml#l00093">feedback.hpp:93</a></div></div>
 </div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000019">Test</a></b></dt><dd>Verifies an application can set and read the properties while the element takes them, at the first feedback of each stream: the thread sanitizer reports an access without the lock.</dd></dl>
 <p>The feedback has one packet, and so no result to notify the application of: the sanitizer does not know the lock with which GLib guards the notifications of two threads.</p>
-<dl class="test"><dt><b><a class="el" href="test.xhtml#_test000040">Test</a></b></dt><dd>Verifies an application can set and read the properties while the element filters: the thread sanitizer reports an access without the lock. </dd></dl>
+<dl class="test"><dt><b><a class="el" href="test.xhtml#_test000041">Test</a></b></dt><dd>Verifies an application can set and read the properties while the element filters: the thread sanitizer reports an access without the lock. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_2race_8cpp_source.xhtml#l00052">52</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_2race_8cpp_source.xhtml">race.cpp</a>.</p>
 

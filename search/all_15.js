@@ -7,6 +7,5 @@ var searchData=
   ['velocity_4',['velocity',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a4ea782455b5f6809c3e75082006cb3b0',1,'fcarouge::test::anonymous_namespace{elements.cpp}::velocity'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#ad760ff673fe6d9503a8545afdd9fec2e',1,'fcarouge::test::anonymous_namespace{motion.cpp}::velocity']]],
   ['version_5',['version',['../namespaceanonymous__namespace_02plugin_8cpp_03.xhtml#aa25602cff8651e35a59018b2a5780467',1,'anonymous_namespace{plugin.cpp}']]],
   ['versions_6',['Supported Versions',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#supported-versions',1,'']]],
-  ['video_20plugin_7',['A GStreamer Kalman Filter Video Plugin',['../index.xhtml',1,'']]],
-  ['vulnerability_8',['Reporting a Vulnerability',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#reporting-a-vulnerability',1,'']]]
+  ['vulnerability_7',['Reporting a Vulnerability',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#reporting-a-vulnerability',1,'']]]
 ];

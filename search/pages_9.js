@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['kalman_20filter_20video_20plugin_0',['A GStreamer Kalman Filter Video Plugin',['../index.xhtml',1,'']]]
+  ['kalman_20filters_20plugin_0',['GStreamer Kalman Filters Plugin',['../index.xhtml',1,'']]]
 ];

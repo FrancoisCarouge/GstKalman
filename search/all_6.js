@@ -28,6 +28,6 @@ var searchData=
   ['gst_5frtp_5fdelay_5ftrend_5fset_5fproperty_25',['gst_rtp_delay_trend_set_property',['../namespacefcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a92014325e17b6f582b65bee3eaa559c3',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}']]],
   ['gst_5frtp_5fdelay_5ftrend_5fsource_5fevent_26',['gst_rtp_delay_trend_source_event',['../namespacefcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#ad51a07d885adefb346ba199fb1f44e74',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}']]],
   ['gstkalman_27',['GstKalman',['../structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman.xhtml',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}']]],
-  ['gstreamer_20kalman_20filter_20video_20plugin_28',['A GStreamer Kalman Filter Video Plugin',['../index.xhtml',1,'']]],
+  ['gstreamer_20kalman_20filters_20plugin_28',['GStreamer Kalman Filters Plugin',['../index.xhtml',1,'']]],
   ['gstrtpdelaytrend_29',['GstRtpDelayTrend',['../structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__v3ca37fd8d4329b1783fee58e83f6736a.xhtml',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}']]]
 ];

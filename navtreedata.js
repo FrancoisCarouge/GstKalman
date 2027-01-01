@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "GstKalman", "index.xhtml", [
-    [ "A GStreamer Kalman Filter Video Plugin", "index.xhtml", "index" ],
+    [ "GStreamer Kalman Filters Plugin", "index.xhtml", "index" ],
     [ "Changelog", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml", [
       [ "[Unreleased]", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#unreleased", [
         [ "Added", "md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#added", null ],
