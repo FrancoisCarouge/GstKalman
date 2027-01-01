@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Situational layout of the kf_1x1x0_packet_delay_variation filter, not to
+     scale. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="576" viewBox="0 0 720 576" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>Packet Delay Variation Layout</title>
+  <rect x="0" y="0" width="720" height="576" fill="#ffffff"/>
+  <text x="360" y="32" text-anchor="middle" font-weight="bold" font-size="16">Filter 1x1x0 Packet Delay Variation</text>
+  <text x="360" y="52" text-anchor="middle">Situational Layout</text>
+
+  <!-- The pipeline of the sender, drawn as GStreamer does. -->
+  <g stroke="#333333" stroke-width="1.5">
+    <rect x="30" y="76" width="118" height="78" rx="10" fill="#ffaaaa"/>
+    <rect x="214" y="76" width="222" height="78" rx="10" fill="#aaffaa"/>
+    <rect x="530" y="76" width="160" height="78" rx="10" fill="#aaaaff"/>
+    <rect x="102" y="124" width="40" height="20" fill="#ffaaaa"/>
+    <rect x="220" y="124" width="40" height="20" fill="#aaaaff"/>
+    <rect x="390" y="124" width="40" height="20" fill="#ffaaaa"/>
+    <rect x="536" y="124" width="40" height="20" fill="#aaaaff"/>
+    <line x1="142" y1="134" x2="210" y2="134"/>
+    <line x1="430" y1="134" x2="526" y2="134"/>
+  </g>
+  <g fill="#333333">
+    <polygon points="220,134 209,129 209,139"/>
+    <polygon points="536,134 525,129 525,139"/>
+  </g>
+  <line x1="530" y1="100" x2="447" y2="100" stroke="#d9661f" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="437,100 448,95 448,105" fill="#d9661f"/>
+  <g text-anchor="middle">
+    <text x="89" y="96" font-weight="bold">Payloader</text>
+    <text x="89" y="113" font-size="12">images to packets</text>
+    <text x="325" y="96" font-weight="bold" font-size="12">kf_1x1x0_packet_delay_variation</text>
+    <text x="325" y="113" font-size="12">properties p, q, r</text>
+    <text x="610" y="96" font-weight="bold">Session</text>
+    <text x="610" y="113" font-size="12">rtpsession</text>
+    <g font-size="12">
+      <text x="122" y="138">src</text>
+      <text x="240" y="138">sink</text>
+      <text x="410" y="138">src</text>
+      <text x="556" y="138">sink</text>
+      <text x="181" y="126">packets</text>
+      <text x="483" y="126">packets</text>
+      <text x="484" y="92" fill="#a8460c">times, an event</text>
+    </g>
+  </g>
+
+  <!-- The network: the packets go to the receiver, whose feedback returns. -->
+  <g fill="#f5f5f5" stroke="#444444" stroke-width="1.5">
+    <rect x="30" y="200" width="140" height="66" rx="4"/>
+    <rect x="240" y="200" width="170" height="66" rx="4" fill="#fdebd9" stroke="#d9661f"/>
+  </g>
+  <g fill="#1f6fb2">
+    <rect x="283" y="234" width="14" height="18"/>
+    <rect x="301" y="234" width="14" height="18"/>
+    <rect x="319" y="234" width="14" height="18"/>
+    <rect x="337" y="234" width="14" height="18"/>
+    <rect x="355" y="234" width="14" height="18"/>
+  </g>
+  <g fill="none" stroke="#444444" stroke-width="2">
+    <polyline points="580,154 580,233 421,233"/>
+    <line x1="240" y1="233" x2="181" y2="233"/>
+  </g>
+  <g fill="#444444">
+    <polygon points="411,233 422,228 422,238"/>
+    <polygon points="171,233 182,228 182,238"/>
+  </g>
+  <polyline points="100,266 100,312 640,312 640,165" fill="none" stroke="#d9661f" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="640,155 635,166 645,166" fill="#d9661f"/>
+  <g text-anchor="middle">
+    <text x="100" y="230" font-weight="bold">Receiver</text>
+    <text x="100" y="250" font-size="12" fill="#444444">times the arrivals</text>
+    <text x="325" y="220" font-weight="bold">Router</text>
+    <g font-size="12" fill="#a8460c">
+      <text x="325" y="284">the queue grows: the network is congested</text>
+      <text x="370" y="304">feedback: the arrival times of the packets</text>
+    </g>
+    <g font-size="12" fill="#444444">
+      <text x="496" y="223">packets</text>
+      <text x="205" y="223">jitter</text>
+    </g>
+  </g>
+
+  <!-- The departures and the arrivals of four groups. -->
+  <g stroke="#444444" stroke-width="1.5">
+    <line x1="120" y1="378" x2="682" y2="378"/>
+    <line x1="120" y1="468" x2="682" y2="468"/>
+  </g>
+  <g fill="#444444">
+    <polygon points="690,378 680,373 680,383"/>
+    <polygon points="690,468 680,463 680,473"/>
+  </g>
+  <text x="30" y="383" font-weight="bold">Departures</text>
+  <text x="30" y="473" font-weight="bold">Arrivals</text>
+  <g stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="6 5">
+    <line x1="150" y1="378" x2="190" y2="468"/>
+    <line x1="270" y1="378" x2="310" y2="468"/>
+    <line x1="390" y1="378" x2="455" y2="468"/>
+    <line x1="510" y1="378" x2="600" y2="468"/>
+  </g>
+  <g fill="#1f6fb2">
+    <rect x="143" y="369" width="14" height="18"/>
+    <rect x="263" y="369" width="14" height="18"/>
+    <rect x="383" y="369" width="14" height="18"/>
+    <rect x="503" y="369" width="14" height="18"/>
+    <rect x="183" y="459" width="14" height="18"/>
+    <rect x="303" y="459" width="14" height="18"/>
+    <rect x="448" y="459" width="14" height="18"/>
+    <rect x="593" y="459" width="14" height="18"/>
+  </g>
+  <g text-anchor="middle" font-size="12" fill="#444444">
+    <text x="210" y="363">33 ms</text>
+    <text x="330" y="363">33 ms</text>
+    <text x="450" y="363">33 ms</text>
+    <text x="250" y="494">33 ms + Z</text>
+    <text x="382" y="494">33 ms + Z</text>
+    <text x="527" y="494">33 ms + Z</text>
+  </g>
+  <g text-anchor="middle" fill="#a8460c">
+    <text x="360" y="530">Z, measured: the variation of the delay between two groups of packets</text>
+    <text x="360" y="552">X, estimated: the same without the jitter, positive while the queue grows</text>
+  </g>
+</svg>

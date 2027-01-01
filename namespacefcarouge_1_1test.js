@@ -35,6 +35,7 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{incomplete.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02incomplete_8cpp_03.xhtml#a322a2aed6b1bf364facb0982929e7197", null ]
     ] ],
+    [ "anonymous_namespace{jitter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03" ],
     [ "anonymous_namespace{lock.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02lock_8cpp_03.xhtml#ab79f47edbefed9fcf0c29b53b3e01ed6", null ]
     ] ],
@@ -58,6 +59,7 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{properties.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02properties_8cpp_03.xhtml#a2f71415ab6ad5ed485fcc3a16404de03", null ]
     ] ],
+    [ "anonymous_namespace{quantities.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02quantities_8cpp_03.xhtml", "namespacefcarouge_1_1test_1_1anonymous__namespace_02quantities_8cpp_03" ],
     [ "anonymous_namespace{race.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02race_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02race_8cpp_03.xhtml#afbf680f3b1cabf88e88b3f484dcbbcee", null ]
     ] ],

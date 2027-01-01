@@ -1,6 +1,7 @@
 var namespacefcarouge =
 [
     [ "kalman_filter", "namespacefcarouge_1_1kalman__filter.xhtml", "namespacefcarouge_1_1kalman__filter" ],
+    [ "packet_delay_variation", "namespacefcarouge_1_1packet__delay__variation.xhtml", "namespacefcarouge_1_1packet__delay__variation" ],
     [ "pixel", "namespacefcarouge_1_1pixel.xhtml", "namespacefcarouge_1_1pixel" ],
     [ "sample", "namespacefcarouge_1_1sample.xhtml", "namespacefcarouge_1_1sample" ],
     [ "test", "namespacefcarouge_1_1test.xhtml", "namespacefcarouge_1_1test" ],

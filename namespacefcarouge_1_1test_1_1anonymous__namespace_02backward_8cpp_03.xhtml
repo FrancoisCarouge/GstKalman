@@ -153,15 +153,15 @@ Variables</h2></td></tr>
 <div class="line">    <span class="keywordflow">return</span> estimate;</div>
 <div class="line">  }};</div>
 <div class="line"> </div>
-<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">filter</a>(6 * GST_SECOND, 0) == 0);</div>
-<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">filter</a>(5 * GST_SECOND, 128) == 64);</div>
-<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">filter</a>(0, 128) == 112);</div>
+<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(6 * GST_SECOND, 0) == 0);</div>
+<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(5 * GST_SECOND, 128) == 64);</div>
+<div class="line">  assert(<a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(0, 128) == 112);</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
+<div class="ttc" id="anamespacefcarouge_1_1packet__delay__variation_xhtml_a4ccab3441cc815a20d6a356e9cee5d5a"><div class="ttname"><a href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">fcarouge::packet_delay_variation::filter</a></div><div class="ttdeci">decltype(kalman{ state{variation{}}, output&lt; variation &gt;, estimate_uncertainty{variance{}}, process_uncertainty{variance{}}, output_uncertainty{variance{}}}) filter</div><div class="ttdoc">The filter detecting the congestion of a network from the variation of its delay.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00110">kf_1x1x0_packet_delay_variation.hpp:110</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml">fcarouge::pixel</a></div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8hpp_source.xhtml#l00044">kf_1x1x0_pixel.hpp:44</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml_aadebe501f4f944e972c90565b4e91bc8"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a></div><div class="ttdeci">decltype(kalman{ fcarouge::state{state{}}, output&lt; state &gt;, estimate_uncertainty{variance{}}, process_uncertainty{variance{}}, output_uncertainty{variance{}}}) filter</div><div class="ttdoc">The filter of the value of a pixel.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8hpp_source.xhtml#l00085">kf_1x1x0_pixel.hpp:85</a></div></div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000002">Test</a></b></dt><dd>Verifies the time elapsed between two frames is the same whichever comes first, as when a stream plays backward. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000005">Test</a></b></dt><dd>Verifies the time elapsed between two frames is the same whichever comes first, as when a stream plays backward. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="backward_8cpp_source.xhtml#l00043">43</a> of file <a class="el" href="backward_8cpp_source.xhtml">backward.cpp</a>.</p>
 

@@ -12,6 +12,7 @@ var hierarchy =
       [ "fcarouge::pixel::level", "structfcarouge_1_1pixel_1_1level.xhtml", null ]
     ] ],
     [ "mp_units::quantity_spec", null, [
+      [ "fcarouge::packet_delay_variation::delay_variation", "structfcarouge_1_1packet__delay__variation_1_1delay__variation.xhtml", null ],
       [ "fcarouge::pixel::intensity", "structfcarouge_1_1pixel_1_1intensity.xhtml", null ]
     ] ],
     [ "anonymous_namespace{kf_1x1x0_pixel.cpp}::release&lt; Function &gt;", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release.xhtml", null ],

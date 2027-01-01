@@ -1,5 +1,0 @@
-var filter_8cpp =
-[
-    [ "fcarouge::test::anonymous_namespace{filter.cpp}::level", "structfcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03_1_1level.xhtml", null ],
-    [ "fcarouge::test::anonymous_namespace{filter.cpp}::test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03.xhtml#ab8ddbb3cc08b6ae32c6cd2eda27edc7f", null ]
-];

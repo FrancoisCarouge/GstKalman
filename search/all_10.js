@@ -1,27 +1,7 @@
 var searchData=
 [
-  ['r_0',['r',['../structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman.xhtml#a513d0c3ce559e634f67b1dc57431b740',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::r'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::property::r']]],
-  ['race_2ecpp_1',['race.cpp',['../race_8cpp.xhtml',1,'']]],
-  ['rate_2',['rate',['../structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman.xhtml#a79d1134bfde5cae84aa538a52f0a48cc',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman']]],
-  ['rate_2ecpp_3',['rate.cpp',['../rate_8cpp.xhtml',1,'']]],
-  ['readme_2emd_4',['README.md',['../_r_e_a_d_m_e_8md.xhtml',1,'']]],
-  ['reciprocal_5fmotion_5',['reciprocal_motion',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a012930d606beac66cc10c743983195ad',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_motion'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a0a552c75662836864ee683b81d9766ae',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_motion']]],
-  ['reciprocal_5fposition_6',['reciprocal_position',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a8be7ddbead6aacd5dd276e7754ed1be9',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_position'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#aa09f7d3cf8fe1a58fb418eb2442b9f55',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_position']]],
-  ['reciprocal_5fvelocity_7',['reciprocal_velocity',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a900dac9d80dbb1a80d7f3993c8b474b8',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_velocity'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a125003f7ccfad27d1165e13aec9e915d',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_velocity']]],
-  ['registration_2ecpp_8',['registration.cpp',['../registration_8cpp.xhtml',1,'']]],
-  ['release_9',['release',['../structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release.xhtml',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::release&lt; Function &gt;'],['../structfcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03_1_1release.xhtml',1,'fcarouge::sample::anonymous_namespace{application.cpp}::release&lt; Function &gt;']]],
-  ['removed_10',['Removed',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#removed',1,'']]],
-  ['reporting_20a_20vulnerability_11',['Reporting a Vulnerability',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#reporting-a-vulnerability',1,'']]],
-  ['reporting_20bugs_12',['Reporting Bugs',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#reporting-bugs',1,'']]],
-  ['repository_20sources_13',['From Repository Sources',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#from-repository-sources',1,'']]],
-  ['representation_5funderlying_5ftype_3c_20fcarouge_3a_3atyped_5fmatrix_3c_20fcarouge_3a_3asparse_5fmatrix_3c_20type_2c_20pattern_20_3e_2c_20rowindexes_2c_20columnindexes_20_3e_20_3e_14',['representation_underlying_type&lt; fcarouge::typed_matrix&lt; fcarouge::sparse_matrix&lt; Type, Pattern &gt;, RowIndexes, ColumnIndexes &gt; &gt;',['../structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml',1,'mp_units']]],
-  ['request_20merge_20checklist_15',['Pull Request Merge Checklist',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pull-request-merge-checklist',1,'']]],
-  ['requesting_20features_16',['Requesting Features',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#requesting-features',1,'']]],
-  ['resolution_2ecpp_17',['resolution.cpp',['../resolution_8cpp.xhtml',1,'']]],
-  ['resources_18',['Resources',['../index.xhtml#resources',1,'']]],
-  ['responsibilities_19',['Our Responsibilities',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#our-responsibilities',1,'']]],
-  ['restart_2ecpp_20',['restart.cpp',['../restart_8cpp.xhtml',1,'']]],
-  ['rotation_2ecpp_21',['rotation.cpp',['../rotation_8cpp.xhtml',1,'']]],
-  ['rounding_2ecpp_22',['rounding.cpp',['../rounding_8cpp.xhtml',1,'']]],
-  ['run_23',['Development Build &amp;amp; Run',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#development-build--run',1,'']]]
+  ['q_0',['q',['../structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman.xhtml#ad8402f2c3499b154c1368d5ff726178f',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::q'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::property::q']]],
+  ['quantities_2ecpp_1',['quantities.cpp',['../quantities_8cpp.xhtml',1,'']]],
+  ['quantity_5felement_5ftyped_5fmatrix_2',['quantity_element_typed_matrix',['../conceptfcarouge_1_1quantity__element__typed__matrix.xhtml',1,'fcarouge']]],
+  ['quit_5fcallback_3',['quit_callback',['../namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a6e4b87365fcbbbe3697ccdfa16dfa550',1,'fcarouge::sample::anonymous_namespace{application.cpp}']]]
 ];

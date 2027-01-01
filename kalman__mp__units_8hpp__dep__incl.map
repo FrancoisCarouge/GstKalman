@@ -1,17 +1,27 @@
 <map id="/home/runner/work/GstKalman/GstKalman/source/fcarouge/kalman_mp_units.hpp" name="/home/runner/work/GstKalman/GstKalman/source/fcarouge/kalman_mp_units.hpp">
-<area shape="rect" id="Node000001" title="Kalman filter adaptation of the mp&#45;units quantities and units." alt="" coords="513,5,734,67"/>
-<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="513,115,734,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="625,80,626,116,621,113,622,85"/>
-<area shape="rect" id="Node000003" href="$kf__1x1x0__pixel_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="249,225,470,286"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="538,182,435,227,433,222,533,184"/>
-<area shape="rect" id="Node000007" href="$elements_8cpp.xhtml" title=" " alt="" coords="494,233,753,278"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="625,190,626,234,621,231,622,194"/>
-<area shape="rect" id="Node000008" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="776,233,1020,278"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="715,180,845,233,840,233,714,185"/>
-<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,334,226,396"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="279,292,185,336,183,331,274,294"/>
-<area shape="rect" id="Node000005" href="$filter_8cpp.xhtml" title=" " alt="" coords="249,334,470,396"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,300,362,335,357,332,358,304"/>
-<area shape="rect" id="Node000006" href="$measurement_8cpp.xhtml" title=" " alt="" coords="493,334,714,396"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="443,290,538,334,532,334,442,296"/>
+<area shape="rect" id="Node000001" title="Kalman filter adaptation of the mp&#45;units quantities and units." alt="" coords="921,5,1142,67"/>
+<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="651,124,871,185"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="950,73,832,125,830,120,945,74"/>
+<area shape="rect" id="Node000009" href="$kf__1x1x0__packet__delay__variation_8hpp.xhtml" title="The filter of the variation of the delay of the packets of a network." alt="" coords="1314,115,1568,194"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1153,69,1316,117,1310,117,1153,74"/>
+<area shape="rect" id="Node000003" href="$kf__1x1x0__pixel_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="249,250,470,312"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="647,191,483,244,457,252,456,247,481,239,652,189"/>
+<area shape="rect" id="Node000007" href="$elements_8cpp.xhtml" title=" " alt="" coords="494,259,753,303"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="719,194,649,260,646,256,714,197"/>
+<area shape="rect" id="Node000008" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="776,259,1020,303"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="806,193,877,259,872,258,804,198"/>
+<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,368,226,430"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="285,318,180,370,178,365,280,320"/>
+<area shape="rect" id="Node000005" href="$kf__1x1x0__pixel_2filter_8cpp.xhtml" title=" " alt="" coords="249,368,470,430"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,325,362,369,357,366,358,329"/>
+<area shape="rect" id="Node000006" href="$measurement_8cpp.xhtml" title=" " alt="" coords="493,368,714,430"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="437,316,543,368,537,368,436,321"/>
+<area shape="rect" id="Node000010" href="$kf__1x1x0__packet__delay__variation_8cpp.xhtml" title="The implementation of the filter of the variation of the delay of the packets of a network." alt="" coords="1044,242,1297,320"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1346,200,1255,244,1253,239,1341,201"/>
+<area shape="rect" id="Node000011" href="$kf__1x1x0__packet__delay__variation_2filter_8cpp.xhtml" title=" " alt="" coords="1321,250,1560,312"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="1443,207,1443,252,1439,248,1439,211"/>
+<area shape="rect" id="Node000012" href="$jitter_8cpp.xhtml" title=" " alt="" coords="1585,250,1825,312"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="1537,198,1643,250,1638,249,1536,203"/>
+<area shape="rect" id="Node000013" href="$quantities_8cpp.xhtml" title=" " alt="" coords="1848,250,2124,312"/>
+<area shape="poly" id="edge12_Node000009_Node000013" title=" " alt="" coords="1584,183,1837,239,1872,250,1867,249,1836,244,1583,188"/>
 </map>

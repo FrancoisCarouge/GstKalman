@@ -6,6 +6,9 @@ var annotated_dup =
       [ "release", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release" ]
     ] ],
     [ "fcarouge", "namespacefcarouge.xhtml", [
+      [ "packet_delay_variation", "namespacefcarouge_1_1packet__delay__variation.xhtml", [
+        [ "delay_variation", "structfcarouge_1_1packet__delay__variation_1_1delay__variation.xhtml", null ]
+      ] ],
       [ "pixel", "namespacefcarouge_1_1pixel.xhtml", [
         [ "dimension", "structfcarouge_1_1pixel_1_1dimension.xhtml", null ],
         [ "intensity", "structfcarouge_1_1pixel_1_1intensity.xhtml", null ],
@@ -18,7 +21,11 @@ var annotated_dup =
       ] ],
       [ "test", "namespacefcarouge_1_1test.xhtml", [
         [ "anonymous_namespace{filter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03.xhtml", [
+          [ "delay_variation", "structfcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03_1_1delay__variation.xhtml", null ],
           [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03_1_1level.xhtml", null ]
+        ] ],
+        [ "anonymous_namespace{jitter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03.xhtml", [
+          [ "delay_variation", "structfcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03_1_1delay__variation.xhtml", null ]
         ] ]
       ] ],
       [ "element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4" ],
