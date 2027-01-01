@@ -41,7 +41,7 @@ G_END_DECLS
 
 namespace fcarouge::test {
 namespace {
-//! @test Verifies an application linked to the plugin registers its element,
+//! @test Verifies an application linked to the plugin registers its elements,
 //! without any plugin found by the framework.
 [[maybe_unused]] const auto test{[] -> int {
   g_setenv("GST_REGISTRY_DISABLE", "yes", TRUE);
@@ -51,9 +51,11 @@ namespace {
 
   GST_PLUGIN_STATIC_REGISTER(kalman);
 
-  const std::unique_ptr<GstElement, decltype(&gst_object_unref)> element{
-      gst_element_factory_make("kalman", nullptr), gst_object_unref};
-  assert(element);
+  for (const auto *name : {"kalman", "rtpdelaytrend"}) {
+    const std::unique_ptr<GstElement, decltype(&gst_object_unref)> element{
+        gst_element_factory_make(name, nullptr), gst_object_unref};
+    assert(element);
+  }
 
   return 0;
 }()};

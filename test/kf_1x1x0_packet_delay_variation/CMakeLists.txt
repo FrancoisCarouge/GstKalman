@@ -29,10 +29,32 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org> ]]
 
+pass("buffer")
+pass("capabilities")
+pass("clock")
+pass("estimate")
+pass("event")
 pass("filter")
 pass("jitter")
+pass("jump")
+pass("list")
+pass("lock")
+pass("lost")
+pass("malformed")
+pass("notification")
+pass("outage")
+pass("paced")
+pass("properties")
 pass("quantities")
+pass("race")
+pass("reading")
+pass("reordered")
+pass("restart")
+pass("unknown")
 
+target_link_libraries(
+  gstkalman_kf_1x1x0_packet_delay_variation_estimate_pass_driver
+  PRIVATE gstkalman_kf_1x1x0_packet_delay_variation)
 target_link_libraries(
   gstkalman_kf_1x1x0_packet_delay_variation_filter_pass_driver
   PRIVATE gstkalman_kf_1x1x0_packet_delay_variation)
