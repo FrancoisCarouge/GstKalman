@@ -133,35 +133,10 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">{[] -&gt; <span class="keywordtype">int</span> {</div>
-<div class="line">  gst_init(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"> </div>
-<div class="line">  <span class="keyword">const</span> std::unique_ptr&lt;GstElement, <span class="keyword">decltype</span>(&amp;gst_object_unref)&gt; element{</div>
-<div class="line">      gst_element_factory_make(<span class="stringliteral">&quot;kalman&quot;</span>, <span class="keyword">nullptr</span>), gst_object_unref};</div>
-<div class="line">  <span class="keyword">auto</span> *<span class="keywordtype">object</span>{G_OBJECT(element.get())};</div>
-<div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> read{[object](<span class="keyword">const</span> gchar *name) -&gt; gfloat {</div>
-<div class="line">    GValue value{};</div>
-<div class="line">    g_object_get_property(<span class="keywordtype">object</span>, name, &amp;value);</div>
-<div class="line">    <span class="keywordflow">return</span> g_value_get_float(&amp;value);</div>
-<div class="line">  }};</div>
-<div class="line"> </div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;p&quot;</span>) == 1.F);</div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;q&quot;</span>) == 0.F);</div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;r&quot;</span>) == 1.F);</div>
-<div class="line"> </div>
-<div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;100&quot;</span>);</div>
-<div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;q&quot;</span>, <span class="stringliteral">&quot;0.5&quot;</span>);</div>
-<div class="line">  gst_util_set_object_arg(<span class="keywordtype">object</span>, <span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;25.5&quot;</span>);</div>
-<div class="line"> </div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;p&quot;</span>) == 100.F);</div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;q&quot;</span>) == 0.5F);</div>
-<div class="line">  assert(read(<span class="stringliteral">&quot;r&quot;</span>) == 25.5F);</div>
-<div class="line"> </div>
-<div class="line">  <span class="keywordflow">return</span> 0;</div>
-<div class="line">}()}</div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000019">Test</a></b></dt><dd>Verifies the properties read back their default values, then the values they are set to. </dd></dl>
+<dl class="test"><dt><b><a class="el" href="test.xhtml#_test000014">Test</a></b></dt><dd>Verifies the properties read back their default values, then the values they are set to, and the application cannot set the results: before any feedback, no variation, and the jitter of the property <span class="tt">r</span>. </dd></dl>
+<dl class="test"><dt><b><a class="el" href="test.xhtml#_test000038">Test</a></b></dt><dd>Verifies the properties read back their default values, then the values they are set to. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="properties_8cpp_source.xhtml#l00042">42</a> of file <a class="el" href="properties_8cpp_source.xhtml">properties.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_2properties_8cpp_source.xhtml#l00046">46</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_2properties_8cpp_source.xhtml">properties.cpp</a>.</p>
 
 </div>
 </div>

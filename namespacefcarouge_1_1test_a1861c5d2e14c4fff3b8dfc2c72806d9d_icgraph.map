@@ -1,0 +1,6 @@
+<map id="fcarouge::test::report" name="fcarouge::test::report">
+<area shape="rect" id="Node000001" title="Sends the feedback upstream to the element, as the RTP session of the sender does." alt="" coords="212,29,370,57"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="324,14,314,10,291,8,269,10,258,15,255,20,260,30,255,28,250,20,254,11,268,5,291,3,315,5,330,14"/>
+<area shape="rect" id="Node000002" href="$namespacefcarouge_1_1test.xhtml#a1d267fb15666ffe06a183ebfa540058b" title="Sends the feedback of the packets upstream to the element." alt="" coords="5,29,164,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,43,164,46,164,41,199,43"/>
+</map>

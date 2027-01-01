@@ -28,7 +28,7 @@
   <g text-anchor="middle">
     <text x="89" y="96" font-weight="bold">Payloader</text>
     <text x="89" y="113" font-size="12">images to packets</text>
-    <text x="325" y="96" font-weight="bold" font-size="12">kf_1x1x0_packet_delay_variation</text>
+    <text x="325" y="96" font-weight="bold">rtpdelaytrend</text>
     <text x="325" y="113" font-size="12">properties p, q, r</text>
     <text x="610" y="96" font-weight="bold">Session</text>
     <text x="610" y="113" font-size="12">rtpsession</text>

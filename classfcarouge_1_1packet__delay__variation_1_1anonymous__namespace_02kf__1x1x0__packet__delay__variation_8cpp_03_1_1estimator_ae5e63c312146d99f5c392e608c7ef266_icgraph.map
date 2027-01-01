@@ -1,0 +1,5 @@
+<map id="fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::estimator::joins" name="fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::estimator::joins">
+<area shape="rect" id="Node000001" title="Verifies the packet belongs to a group: it left shortly after the first one, or it arrived shortly af..." alt="" coords="293,14,571,92"/>
+<area shape="rect" id="Node000002" href="$classfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#ab20c0965dc81cc311ffe21f8414c778c" title="Takes the next packet received into account, and provides whether it completed a group,..." alt="" coords="5,5,245,101"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="274,53,245,56,245,51,280,53"/>
+</map>

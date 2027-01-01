@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,74,151,119"/>
+<area shape="rect" id="Node000001" href="$structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__va6cbd29eb7c64fe468e35a7f39131c36.xhtml" title="The origin of the clock of the receiver, unknown to the sender: the times of the two clocks are never..." alt="" coords="199,5,465,84"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="165,76,201,71,196,73,167,81"/>
+<area shape="rect" id="Node000002" href="$structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__v6b9dd7cf4e317e040d908de0df225991.xhtml" title="The origin of the clock of the sender." alt="" coords="203,108,460,187"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="166,111,205,121,200,122,166,117"/>
+</map>

@@ -141,13 +141,15 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line">  GST_PLUGIN_STATIC_REGISTER(kalman);</div>
 <div class="line"> </div>
-<div class="line">  <span class="keyword">const</span> std::unique_ptr&lt;GstElement, <span class="keyword">decltype</span>(&amp;gst_object_unref)&gt; element{</div>
-<div class="line">      gst_element_factory_make(<span class="stringliteral">&quot;kalman&quot;</span>, <span class="keyword">nullptr</span>), gst_object_unref};</div>
-<div class="line">  assert(element);</div>
+<div class="line">  <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> *name : {<span class="stringliteral">&quot;kalman&quot;</span>, <span class="stringliteral">&quot;rtpdelaytrend&quot;</span>}) {</div>
+<div class="line">    <span class="keyword">const</span> std::unique_ptr&lt;GstElement, <span class="keyword">decltype</span>(&amp;gst_object_unref)&gt; element{</div>
+<div class="line">        gst_element_factory_make(name, <span class="keyword">nullptr</span>), gst_object_unref};</div>
+<div class="line">    assert(element);</div>
+<div class="line">  }</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000035">Test</a></b></dt><dd>Verifies an application linked to the plugin registers its element, without any plugin found by the framework. </dd></dl>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000054">Test</a></b></dt><dd>Verifies an application linked to the plugin registers its elements, without any plugin found by the framework. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="registration_8cpp_source.xhtml#l00046">46</a> of file <a class="el" href="registration_8cpp_source.xhtml">registration.cpp</a>.</p>
 

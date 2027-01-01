@@ -1,0 +1,5 @@
+<map id="fcarouge::test::packet_times" name="fcarouge::test::packet_times">
+<area shape="rect" id="Node000001" title="When a packet left the sender, then reached the receiver, each by its own clock. A packet lost has no..." alt="" coords="5,173,157,262"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="30,5,132,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,75,84,156,79,156,80,80"/>
+</map>

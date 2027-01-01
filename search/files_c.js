@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['quantities_2ecpp_0',['quantities.cpp',['../quantities_8cpp.xhtml',1,'']]]
+  ['outage_2ecpp_0',['outage.cpp',['../outage_8cpp.xhtml',1,'']]]
 ];

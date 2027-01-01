@@ -118,7 +118,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_r_e_a_d_m_e"></a></p>
 <p>GStreamer is a pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows. The Kalman filter is a Bayesian filter that uses multivariate Gaussians.</p>
-<p>This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms.</p>
+<p>This library applies a single precision, no input, constant system dynamic model Kalman filter to the pixels of the frames of a raw video stream with computation performed on CPU with an opportunity for diverse execution parallelisms. It also estimates whether the delay of a network grows, an early sign of its congestion, from the feedback of the receiver of an RTP stream.</p>
 <p>See the <a href="https://francoiscarouge.github.io/GstKalman/index.xhtml">documentation</a> of the latest version.</p>
 <p><a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/pipeline.yml/badge.svg" alt="Pipeline" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/sanitizer.yml/badge.svg" alt="Sanitizer" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/format.yml/badge.svg" alt="Format" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/clang_tidy.yml/badge.svg" alt="ClangTidy" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/cppcheck.yml/badge.svg" alt="CppCheck" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/doxygen.yml/badge.svg" alt="Doxygen" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/valgrind_memory.yml/badge.svg" alt="Valgrind" style="pointer-events: none;" class="inline"/></a> <a href="https://raw.githubusercontent.com/francoiscarouge/GstKalman/master/LICENSE.txt"><img src="https://img.shields.io/badge/License-Public%20Domain%20%F0%9F%94%97-brightgreen" alt="Public Domain" class="inline"/></a> <a href="https://francoiscarouge.github.io/GstKalman/unit_test_coverage.xhtml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_coverage.yml/badge.svg" alt="Deploy Unit Test Code Coverage" style="pointer-events: none;" class="inline"/></a> <a href="https://francoiscarouge.github.io/GstKalman/index.xhtml"><img src="https://github.com/FrancoisCarouge/GstKalman/actions/workflows/deploy_doxygen.yml/badge.svg" alt="Deploy Doxygen" style="pointer-events: none;" class="inline"/></a> <a href="http://paypal.me/francoiscarouge"><img src="https://img.shields.io/badge/Support-Sponsor%20%F0%9F%94%97-brightgreen" alt="Sponsor" class="inline"/></a></p>
 <p>The GStreamer inspected plugin information: </p><div class="fragment"><div class="line">Plugin Details:</div>
@@ -132,10 +132,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="line">  Origin URL               https://github.com/FrancoisCarouge/GstKalman</div>
 <div class="line"> </div>
 <div class="line">  kalman: Kalman Filter</div>
+<div class="line">  rtpdelaytrend: RTP Delay Trend Estimator</div>
 <div class="line"> </div>
-<div class="line">  1 features:</div>
-<div class="line">  +-- 1 elements</div>
-</div><!-- fragment --><p>The GStreamer inspected sole element information: </p><div class="fragment"><div class="line">Factory Details:</div>
+<div class="line">  2 features:</div>
+<div class="line">  +-- 2 elements</div>
+</div><!-- fragment --><p>The GStreamer inspected information of the <span class="tt">kalman</span> element: </p><div class="fragment"><div class="line">Factory Details:</div>
 <div class="line">  Rank                     none (0)</div>
 <div class="line">  Long-name                Kalman Filter</div>
 <div class="line">  Klass                    Filter/Effect/Video</div>
@@ -206,12 +207,96 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="line">  r                   : Initialize output uncertainty.</div>
 <div class="line">                        flags: readable, writable</div>
 <div class="line">                        Float. Range:               0 -    3.402823e+38 Default:               1</div>
+</div><!-- fragment --><p>The GStreamer inspected information of the <span class="tt">rtpdelaytrend</span> element: </p><div class="fragment"><div class="line">Factory Details:</div>
+<div class="line">  Rank                     none (0)</div>
+<div class="line">  Long-name                RTP Delay Trend Estimator</div>
+<div class="line">  Klass                    Filter/Network/RTP</div>
+<div class="line">  Description              Estimates whether the delay of a network grows, an early sign of its congestion, from the feedback of the receiver of an RTP stream.</div>
+<div class="line">  Author                   Francois Carouge &lt;francois.carouge@gmail.com&gt;</div>
+<div class="line"> </div>
+<div class="line">Plugin Details:</div>
+<div class="line">  Name                     kalman</div>
+<div class="line">  Description              A video Kalman filter plugin.</div>
+<div class="line">  Filename                 build/source/libgstkalman.so</div>
+<div class="line">  Version                  0.1.0</div>
+<div class="line">  License                  Unlicense</div>
+<div class="line">  Source module            kalman</div>
+<div class="line">  Binary package           kalman</div>
+<div class="line">  Origin URL               https://github.com/FrancoisCarouge/GstKalman</div>
+<div class="line"> </div>
+<div class="line">GObject</div>
+<div class="line"> +----GInitiallyUnowned</div>
+<div class="line">       +----GstObject</div>
+<div class="line">             +----GstElement</div>
+<div class="line">                   +----GstRtpDelayTrend</div>
+<div class="line"> </div>
+<div class="line">Pad Templates:</div>
+<div class="line">  SINK template: &#39;sink&#39;</div>
+<div class="line">    Availability: Always</div>
+<div class="line">    Capabilities:</div>
+<div class="line">      application/x-rtp</div>
+<div class="line"> </div>
+<div class="line">  SRC template: &#39;src&#39;</div>
+<div class="line">    Availability: Always</div>
+<div class="line">    Capabilities:</div>
+<div class="line">      application/x-rtp</div>
+<div class="line"> </div>
+<div class="line">Element has no clocking capabilities.</div>
+<div class="line">Element has no URI handling capabilities.</div>
+<div class="line"> </div>
+<div class="line">Pads:</div>
+<div class="line">  SINK: &#39;sink&#39;</div>
+<div class="line">    Pad Template: &#39;sink&#39;</div>
+<div class="line">  SRC: &#39;src&#39;</div>
+<div class="line">    Pad Template: &#39;src&#39;</div>
+<div class="line"> </div>
+<div class="line">Element Properties:</div>
+<div class="line"> </div>
+<div class="line">  jitter              : Deviation of the jitter of the network, in ms.</div>
+<div class="line">                        flags: readable</div>
+<div class="line">                        Double. Range:               0 -   1.797693e+308 Default:               1</div>
+<div class="line"> </div>
+<div class="line">  name                : The name of the object</div>
+<div class="line">                        flags: readable, writable</div>
+<div class="line">                        String. Default: &quot;rtpdelaytrend0&quot;</div>
+<div class="line"> </div>
+<div class="line">  p                   : Initialize estimate uncertainty: the variance of the variation at first, in ms^2.</div>
+<div class="line">                        flags: readable, writable</div>
+<div class="line">                        Double. Range:               0 -   1.797693e+308 Default:             0.1</div>
+<div class="line"> </div>
+<div class="line">  parent              : The parent of the object</div>
+<div class="line">                        flags: readable, writable</div>
+<div class="line">                        Object of type &quot;GstObject&quot;</div>
+<div class="line"> </div>
+<div class="line">  q                   : Initialize process uncertainty: the variance of the change of the variation from one group of packets to the next, in ms^2.</div>
+<div class="line">                        flags: readable, writable</div>
+<div class="line">                        Double. Range:               0 -   1.797693e+308 Default:           0.001</div>
+<div class="line"> </div>
+<div class="line">  r                   : Initialize output uncertainty: the variance of the jitter until the filter learns it, in ms^2.</div>
+<div class="line">                        flags: readable, writable</div>
+<div class="line">                        Double. Range:               0 -   1.797693e+308 Default:               1</div>
+<div class="line"> </div>
+<div class="line">  variation           : Estimate of the variation of the delay between two groups of packets, in ms: positive when a queue grows on the path, negative when it empties.</div>
+<div class="line">                        flags: readable</div>
+<div class="line">                        Double. Range:  -1.797693e+308 -   1.797693e+308 Default:               0</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="examples"></a>
 Examples</h1>
 <p>Once the plugin is <a class="el" href="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation" title="installation">installed</a>, filter the sample video, from the directory of the installation commands. On Ubuntu, reading this video takes the <span class="tt">gstreamer1.0-plugins-good</span> and <span class="tt">gstreamer1.0-libav</span> packages.</p>
 <div class="fragment"><div class="line">gst-launch-1.0 uridecodebin uri=&quot;file://$PWD/gstkalman/sample/data/roundhay_garden.mp4&quot; \</div>
 <div class="line">  ! videoconvert ! kalman p=100 r=100 ! autovideosink</div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="installation-1"></a>
+</div><!-- fragment --><p>Estimate the trend of the delay between a sender and a receiver, both on this computer. The receiver returns the arrival times of the packets, as their transport-wide congestion control extension asks. The command prints the estimate, <span class="tt">variation</span>, and the deviation of the noise, <span class="tt">jitter</span>, in milliseconds, each time they are updated, until it is interrupted. On Ubuntu, it takes the <span class="tt">gstreamer1.0-plugins-good</span> package.</p>
+<div class="fragment"><div class="line">CAPS=&quot;application/x-rtp,media=video,clock-rate=90000,encoding-name=RAW,payload=96,rtcp-fb-transport-cc=(boolean)true,extmap-1=http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01&quot;</div>
+<div class="line">gst-launch-1.0 --verbose rtpbin name=sender rtp-profile=avpf rtpbin name=receiver rtp-profile=avpf \</div>
+<div class="line">  videotestsrc is-live=true ! video/x-raw,width=160,height=120 ! rtpvrawpay ! &quot;$CAPS&quot; \</div>
+<div class="line">  ! rtpdelaytrend ! sender.send_rtp_sink_0 \</div>
+<div class="line">  sender.send_rtp_src_0 ! udpsink host=127.0.0.1 port=5000 async=false \</div>
+<div class="line">  udpsrc port=5000 caps=&quot;$CAPS&quot; ! receiver.recv_rtp_sink_0 \</div>
+<div class="line">  receiver. ! application/x-rtp ! fakesink async=false \</div>
+<div class="line">  receiver.send_rtcp_src_0 ! udpsink host=127.0.0.1 port=5001 sync=false async=false \</div>
+<div class="line">  udpsrc port=5001 caps=application/x-rtcp ! sender.recv_rtcp_sink_0 \</div>
+<div class="line">  | grep --line-buffered --extended-regexp &quot;variation = |jitter = &quot;</div>
+</div><!-- fragment --><p>An application reads these properties, or connects to their <span class="tt">notify</span> signals, to lower its bitrate when the variation stays positive, before the network loses packets.</p>
+<h1 class="doxsection"><a class="anchor" id="installation-1"></a>
 Installation</h1>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
 <div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot; -DCMAKE_BUILD_TYPE=&quot;Release&quot;</div>
