@@ -77,7 +77,9 @@ The plugin offers Kalman filters as GStreamer elements, and only the filters. Wh
 
 ### Plugin and element
 
-`source/kf_1x1x0_pixel/kf_1x1x0_pixel.cpp` holds the plugin, whose entry point is `initialize`, and its only element, `kalman`, whose filter is in `source/kf_1x1x0_pixel/kf_1x1x0_pixel.hpp`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, or per color and transparency of each pixel, initialized by the first frame, then predicted and updated by each following one, until the resolution or the format changes, or the stream stops, is flushed by a seek, or is followed by another. Its properties `p`, `q`, and `r` are the initial estimate uncertainty, the process uncertainty of one second, and the output uncertainty. Each prediction scales the process uncertainty by the time elapsed since the last frame, from their timestamps, or else from the frame rate.
+`source/plugin.cpp` holds the plugin: its metadata, and its entry point, `initialize`, which registers each element.
+
+`source/kf_1x1x0_pixel/kf_1x1x0_pixel.cpp` holds its only element, `kalman`, whose filter is in `source/kf_1x1x0_pixel/kf_1x1x0_pixel.hpp`. The element is a `GstBaseTransform` working in place: it runs one Kalman filter per pixel of a raw video, or per color and transparency of each pixel, initialized by the first frame, then predicted and updated by each following one, until the resolution or the format changes, or the stream stops, is flushed by a seek, or is followed by another. Its properties `p`, `q`, and `r` are the initial estimate uncertainty, the process uncertainty of one second, and the output uncertainty. Each prediction scales the process uncertainty by the time elapsed since the last frame, from their timestamps, or else from the frame rate.
 
 Beside the code of an element, in the folder of its filter, are the images which help a user understand it. The documentation of its structure, in its source file, shows them; the README does not:
 
@@ -142,7 +144,7 @@ The project depends on the three, never the reverse, and shares their convention
 1. **Proposal.** Describe the use case, the element's name, its pads, its properties with their ranges and defaults, the metadata it reads and writes, its filter's model, and what it leaves to other elements; agree on it first (see AI agent conduct).
 2. **Model.** Write the filter in its own header, typed and without GStreamer, with its tests: values against a published reference, and the mixes of quantities which must not compile.
 3. **Element.** Write it in its own source file, under the name of its filter: verbatim Unlicense SPDX block, the instance's C++ members constructed and destroyed, each property both set and read, and pad templates limited to the formats it supports.
-4. **Registration.** Register it in the plugin's `initialize`, with `GST_RANK_NONE`, so that no pipeline selects it automatically.
+4. **Registration.** Define the function which registers it by `GST_ELEMENT_REGISTER_DEFINE`, at the end of its source file, out of the unnamed namespace, with `GST_RANK_NONE`, so that no pipeline selects it automatically. Declare this function in `source/plugin.cpp`, and call it in `initialize`.
 5. **Tests.** Cover the negotiation of each format, a missing timestamp, a gap in the stream, a change of format, and a restart, as well as the computed values.
 6. **Documentation.** Describe it on its structure, with its situational diagram, its plot, and the graph of its pipeline (see Plugin and element). Open the page in a browser: Doxygen does not verify the images.
 7. **README.** Add the element, its properties, and an example pipeline.

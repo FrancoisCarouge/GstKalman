@@ -47,7 +47,9 @@ target_link_libraries(
 add_subdirectory("kf_1x1x0_packet_delay_variation")
 add_subdirectory("kf_1x1x0_pixel")
 
-add_library(gstkalman_library SHARED "kf_1x1x0_pixel/kf_1x1x0_pixel.cpp")
+add_library(
+  gstkalman_library
+  SHARED "plugin.cpp" "kf_1x1x0_pixel/kf_1x1x0_pixel.cpp")
 set_target_properties(gstkalman_library PROPERTIES OUTPUT_NAME "gstkalman")
 target_compile_definitions(gstkalman_library PRIVATE PACKAGE="kalman")
 target_link_libraries(
