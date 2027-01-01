@@ -1,15 +1,15 @@
-<map id="/home/runner/work/GstKalman/GstKalman/test/kalman/race.cpp" name="/home/runner/work/GstKalman/GstKalman/test/kalman/race.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="253,5,490,50"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,176,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="299,52,151,96,149,91,295,49"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="200,98,277,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="339,50,274,92,271,87,334,51"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="302,98,357,126"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="363,49,345,86,341,82,358,52"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="380,98,449,126"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="384,48,403,85,398,83,382,53"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="472,98,533,126"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="407,48,471,90,466,89,406,53"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="556,98,633,126"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="431,48,547,92,542,92,430,53"/>
+<map id="/home/runner/work/GstKalman/GstKalman/test/kf_1x1x0_pixel/race.cpp" name="/home/runner/work/GstKalman/GstKalman/test/kf_1x1x0_pixel/race.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="262,5,482,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,115,176,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="280,68,146,112,145,107,275,67"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="200,115,277,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="330,67,272,108,269,104,325,68"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="302,115,357,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="360,66,344,103,340,99,355,69"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="380,115,449,143"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="387,65,404,102,399,100,385,70"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="472,115,533,143"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="416,65,474,106,469,106,415,70"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="556,115,633,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="447,65,551,109,546,109,445,70"/>
 </map>

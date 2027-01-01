@@ -1,9 +1,9 @@
 var annotated_dup =
 [
-    [ "anonymous_namespace{gstkalman.cpp}", "namespaceanonymous__namespace_02gstkalman_8cpp_03.xhtml", [
-      [ "GstKalman", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1_gst_kalman" ],
-      [ "level", "structanonymous__namespace_02gstkalman_8cpp_03_1_1level.xhtml", null ],
-      [ "release", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02gstkalman_8cpp_03_1_1release" ]
+    [ "anonymous_namespace{kf_1x1x0_pixel.cpp}", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml", [
+      [ "GstKalman", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman.xhtml", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1_gst_kalman" ],
+      [ "level", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1level.xhtml", null ],
+      [ "release", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release.xhtml", "structanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1release" ]
     ] ],
     [ "fcarouge", "namespacefcarouge.xhtml", [
       [ "pixel", "namespacefcarouge_1_1pixel.xhtml", [
@@ -17,8 +17,8 @@ var annotated_dup =
         ] ]
       ] ],
       [ "test", "namespacefcarouge_1_1test.xhtml", [
-        [ "anonymous_namespace{pixel_filter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03.xhtml", [
-          [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02pixel__filter_8cpp_03_1_1level.xhtml", null ]
+        [ "anonymous_namespace{filter.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03.xhtml", [
+          [ "level", "structfcarouge_1_1test_1_1anonymous__namespace_02filter_8cpp_03_1_1level.xhtml", null ]
         ] ]
       ] ],
       [ "element_caster&lt; To, From &gt;", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml", "structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4" ],

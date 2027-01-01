@@ -1,17 +1,17 @@
 <map id="/home/runner/work/GstKalman/GstKalman/source/fcarouge/sparse.hpp" name="/home/runner/work/GstKalman/GstKalman/source/fcarouge/sparse.hpp">
-<area shape="rect" id="Node000001" title="Typed matrices over the compile&#45;time sparsity pattern storage of the Sparse Linear Algebra library." alt="" coords="577,5,797,67"/>
-<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="577,115,797,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="689,80,689,116,685,113,685,85"/>
-<area shape="rect" id="Node000003" href="$pixel__filter_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="313,225,533,286"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="601,182,498,227,496,222,596,184"/>
-<area shape="rect" id="Node000007" href="$elements_8cpp.xhtml" title=" " alt="" coords="558,233,816,278"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="689,190,689,234,685,231,685,194"/>
-<area shape="rect" id="Node000008" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="840,233,1083,278"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="779,180,909,233,904,233,778,185"/>
-<area shape="rect" id="Node000004" href="$gstkalman_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,343,249,388"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="328,291,188,345,186,340,323,293"/>
-<area shape="rect" id="Node000005" href="$measurement_8cpp.xhtml" title=" " alt="" coords="273,343,573,388"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="425,300,425,344,421,341,421,304"/>
-<area shape="rect" id="Node000006" href="$pixel__filter_8cpp.xhtml" title=" " alt="" coords="597,334,817,396"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="517,290,630,334,625,334,516,295"/>
+<area shape="rect" id="Node000001" title="Typed matrices over the compile&#45;time sparsity pattern storage of the Sparse Linear Algebra library." alt="" coords="513,5,734,67"/>
+<area shape="rect" id="Node000002" href="$linalg_8hpp.xhtml" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="513,115,734,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="625,80,626,116,621,113,622,85"/>
+<area shape="rect" id="Node000003" href="$kf__1x1x0__pixel_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="249,225,470,286"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="538,182,435,227,433,222,533,184"/>
+<area shape="rect" id="Node000007" href="$elements_8cpp.xhtml" title=" " alt="" coords="494,233,753,278"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="625,190,626,234,621,231,622,194"/>
+<area shape="rect" id="Node000008" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="776,233,1020,278"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="715,180,845,233,840,233,714,185"/>
+<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The GStreamer Kalman filter video plugin element implementation." alt="" coords="5,334,226,396"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="279,292,185,336,183,331,274,294"/>
+<area shape="rect" id="Node000005" href="$filter_8cpp.xhtml" title=" " alt="" coords="249,334,470,396"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,300,362,335,357,332,358,304"/>
+<area shape="rect" id="Node000006" href="$measurement_8cpp.xhtml" title=" " alt="" coords="493,334,714,396"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="443,290,538,334,532,334,442,296"/>
 </map>

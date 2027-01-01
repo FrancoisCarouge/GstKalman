@@ -208,10 +208,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.xhtml','
 <div class="line">                        Float. Range:               0 -    3.402823e+38 Default:               1</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="examples"></a>
 Examples</h1>
-<p>Once the plugin is <a class="el" href="md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_i_n_s_t_a_l_l.xhtml#installation" title="installation">installed</a>, filter the sample video, from the directory of the installation commands. On Ubuntu, reading this video takes the <span class="tt">gstreamer1.0-plugins-good</span> and <span class="tt">gstreamer1.0-libav</span> packages.</p>
+<p>Once the plugin is <a class="el" href="#installation" title="Installation">installed</a>, filter the sample video, from the directory of the installation commands. On Ubuntu, reading this video takes the <span class="tt">gstreamer1.0-plugins-good</span> and <span class="tt">gstreamer1.0-libav</span> packages.</p>
 <div class="fragment"><div class="line">gst-launch-1.0 uridecodebin uri=&quot;file://$PWD/gstkalman/sample/data/roundhay_garden.mp4&quot; \</div>
 <div class="line">  ! videoconvert ! kalman p=100 r=100 ! autovideosink</div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="installation-1"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="installation"></a>
 Installation</h1>
 <div class="fragment"><div class="line">git clone --depth 1 &quot;https://github.com/FrancoisCarouge/gstkalman&quot;</div>
 <div class="line">cmake -S &quot;gstkalman&quot; -B &quot;build&quot; -DCMAKE_BUILD_TYPE=&quot;Release&quot;</div>
