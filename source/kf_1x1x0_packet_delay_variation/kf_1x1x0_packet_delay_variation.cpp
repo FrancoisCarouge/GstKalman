@@ -312,6 +312,10 @@ constexpr double default_p{0.1};
 constexpr double default_q{0.001};
 constexpr double default_r{1.};
 
+//! @brief The least output uncertainty, in ms^2: the filter never learns a
+//! smaller jitter.
+constexpr double minimum_r{1.};
+
 //! @brief The unit of the results, which the properties give as numbers.
 constexpr variation millisecond{1. * delay_variation[ms]};
 
@@ -395,7 +399,8 @@ void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data) {
       g_param_spec_double("r", "R",
                           "Initialize output uncertainty: the variance of the "
                           "jitter until the filter learns it, in ms^2.",
-                          0., max_double, default_r, described_readwrite));
+                          minimum_r, max_double, default_r,
+                          described_readwrite));
   g_object_class_install_property(
       object_klass, property::variation,
       g_param_spec_double("variation", "Variation",
