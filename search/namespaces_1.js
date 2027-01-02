@@ -54,5 +54,6 @@ var searchData=
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7btransparency_2ecpp_7d_51',['anonymous_namespace{transparency.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02transparency_8cpp_03.xhtml',1,'fcarouge::test']]],
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunknown_2ecpp_7d_52',['anonymous_namespace{unknown.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unknown_8cpp_03.xhtml',1,'fcarouge::test']]],
   ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunmappable_2ecpp_7d_53',['anonymous_namespace{unmappable.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml',1,'fcarouge::test']]],
-  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunsupported_2ecpp_7d_54',['anonymous_namespace{unsupported.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml',1,'fcarouge::test']]]
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunsupported_2ecpp_7d_54',['anonymous_namespace{unsupported.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml',1,'fcarouge::test']]],
+  ['fcarouge_3a_3atest_3a_3aanonymous_5fnamespace_7bunused_2ecpp_7d_55',['anonymous_namespace{unused.cpp}',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unused_8cpp_03.xhtml',1,'fcarouge::test']]]
 ];

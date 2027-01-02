@@ -151,6 +151,9 @@ var namespacefcarouge_1_1test =
     [ "anonymous_namespace{unsupported.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml", [
       [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml#a0a2e543469c5d0c51fa28877b5817a84", null ]
     ] ],
+    [ "anonymous_namespace{unused.cpp}", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unused_8cpp_03.xhtml", [
+      [ "test", "namespacefcarouge_1_1test_1_1anonymous__namespace_02unused_8cpp_03.xhtml#a8caee5ddc25bf716ff5a5ea5ab621af4", null ]
+    ] ],
     [ "packet_times", "structfcarouge_1_1test_1_1packet__times.xhtml", "structfcarouge_1_1test_1_1packet__times" ],
     [ "read", "namespacefcarouge_1_1test.xhtml#a4ed7af6652477586a9eaa2d79b40da5b", null ],
     [ "report", "namespacefcarouge_1_1test.xhtml#a1d267fb15666ffe06a183ebfa540058b", null ],

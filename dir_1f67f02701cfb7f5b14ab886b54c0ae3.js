@@ -29,5 +29,6 @@ var dir_1f67f02701cfb7f5b14ab886b54c0ae3 =
     [ "transparency.cpp", "transparency_8cpp.xhtml", "transparency_8cpp" ],
     [ "unknown.cpp", "kf__1x1x0__pixel_2unknown_8cpp.xhtml", null ],
     [ "unmappable.cpp", "unmappable_8cpp.xhtml", "unmappable_8cpp" ],
-    [ "unsupported.cpp", "unsupported_8cpp.xhtml", "unsupported_8cpp" ]
+    [ "unsupported.cpp", "unsupported_8cpp.xhtml", "unsupported_8cpp" ],
+    [ "unused.cpp", "unused_8cpp.xhtml", "unused_8cpp" ]
 ];

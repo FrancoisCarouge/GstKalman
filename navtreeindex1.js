@@ -38,9 +38,9 @@ var NAVTREEINDEX1 =
 "namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#a6e4b87365fcbbbe3697ccdfa16dfa550":[11,0,2,2,0,3],
 "namespacefcarouge_1_1sample_1_1anonymous__namespace_02application_8cpp_03.xhtml#abb1e2265da72f61970789a5e43e4a59c":[11,0,2,2,0,2],
 "namespacefcarouge_1_1test.xhtml":[11,0,2,3],
-"namespacefcarouge_1_1test.xhtml#a1861c5d2e14c4fff3b8dfc2c72806d9d":[11,0,2,3,50],
-"namespacefcarouge_1_1test.xhtml#a1d267fb15666ffe06a183ebfa540058b":[11,0,2,3,49],
-"namespacefcarouge_1_1test.xhtml#a4ed7af6652477586a9eaa2d79b40da5b":[11,0,2,3,48],
+"namespacefcarouge_1_1test.xhtml#a1861c5d2e14c4fff3b8dfc2c72806d9d":[11,0,2,3,51],
+"namespacefcarouge_1_1test.xhtml#a1d267fb15666ffe06a183ebfa540058b":[11,0,2,3,50],
+"namespacefcarouge_1_1test.xhtml#a4ed7af6652477586a9eaa2d79b40da5b":[11,0,2,3,49],
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02average_8cpp_03.xhtml":[11,0,2,3,0],
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02average_8cpp_03.xhtml#a409ed4b8e73df4ef930a9cf5bc28095d":[11,0,2,3,0,0],
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02backward_8cpp_03.xhtml":[11,0,2,3,1],
@@ -159,6 +159,8 @@ var NAVTREEINDEX1 =
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#aeb6613250702e8087e85a5f28f0268b9":[11,0,2,3,45,5],
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml":[11,0,2,3,46],
 "namespacefcarouge_1_1test_1_1anonymous__namespace_02unsupported_8cpp_03.xhtml#a0a2e543469c5d0c51fa28877b5817a84":[11,0,2,3,46,0],
+"namespacefcarouge_1_1test_1_1anonymous__namespace_02unused_8cpp_03.xhtml":[11,0,2,3,47],
+"namespacefcarouge_1_1test_1_1anonymous__namespace_02unused_8cpp_03.xhtml#a8caee5ddc25bf716ff5a5ea5ab621af4":[11,0,2,3,47,0],
 "namespacemembers.xhtml":[11,1,0],
 "namespacemembers_func.xhtml":[11,1,1],
 "namespacemembers_type.xhtml":[11,1,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator_1_1group.xhtml#a38103368ddee2c65fe3c71565681a2a1":[11,0,2,0,4,0,1],
 "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator_1_1group.xhtml#a38103368ddee2c65fe3c71565681a2a1":[13,0,1,0,3,0,1],
 "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator_1_1group.xhtml#ab5bf2c2d644e4f434a341195601cfe50":[11,0,2,0,4,0,0],
-"structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator_1_1group.xhtml#ab5bf2c2d644e4f434a341195601cfe50":[13,0,1,0,3,0,0],
-"structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml":[11,0,2,0,3],
-"structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml":[13,0,1,0,2]
+"structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator_1_1group.xhtml#ab5bf2c2d644e4f434a341195601cfe50":[13,0,1,0,3,0,0]
 };
