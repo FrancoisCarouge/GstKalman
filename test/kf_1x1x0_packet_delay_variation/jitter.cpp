@@ -36,26 +36,21 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
-using packet_delay_variation::delay_variation;
-using packet_delay_variation::ms;
-
 //! @test Verifies the variance of the jitter averages the squares of the
 //! innovations by the time elapsed, limits the outliers of either sign, and
 //! keeps its minimum.
 [[maybe_unused]] const auto test{[] -> int {
   // The variance after an innovation, from 4 ms^2.
   const auto jitter{[](double innovation,
-                       double interval) -> packet_delay_variation::variance {
-    return packet_delay_variation::jitter(4. * pow<2>(delay_variation[ms]),
-                                          innovation * delay_variation[ms],
-                                          interval * ms);
+                       double interval) -> variation_variance {
+    return fcarouge::jitter(4. * pow<2>(delay_variation[ms]),
+                            innovation * delay_variation[ms], interval * ms);
   }};
   // The expected variance is in ms^2.
-  const auto near{
-      [](packet_delay_variation::variance value, double expected) -> bool {
-        return abs(value - (expected * pow<2>(delay_variation[ms]))) <
-               1e-12 * pow<2>(delay_variation[ms]);
-      }};
+  const auto near{[](variation_variance value, double expected) -> bool {
+    return abs(value - (expected * pow<2>(delay_variation[ms]))) <
+           1e-12 * pow<2>(delay_variation[ms]);
+  }};
   constexpr double period{1000. / 30.};
 
   // As large as the deviation, 2, an innovation keeps the variance.

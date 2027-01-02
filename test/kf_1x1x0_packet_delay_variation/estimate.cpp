@@ -58,13 +58,10 @@ namespace {
   const std::unique_ptr<GstHarness, decltype(&gst_harness_teardown)> harness{
       gst_harness_new("rtpdelaytrend"), gst_harness_teardown};
 
-  using packet_delay_variation::delay_variation;
-  using packet_delay_variation::duration;
-  using packet_delay_variation::variation;
-  using mp_units::si::unit_symbols::ms;
   using mp_units::si::unit_symbols::ns;
+  using duration = mp_units::quantity<mp_units::isq::time[ms]>;
 
-  packet_delay_variation::filter filter{
+  delay_variation_filter filter{
       state{0. * delay_variation[ms]}, output<variation>,
       estimate_uncertainty{0.1 * pow<2>(delay_variation[ms])},
       process_uncertainty{0.001 * pow<2>(delay_variation[ms])},
@@ -108,10 +105,9 @@ namespace {
       intervals.push_back(departing);
 
       filter.predict();
-      filter.r(packet_delay_variation::jitter(
-          filter.r(), measured - filter.x(),
-          std::ranges::min(intervals | std::views::reverse |
-                           std::views::take(30))));
+      filter.r(jitter(filter.r(), measured - filter.x(),
+                      std::ranges::min(intervals | std::views::reverse |
+                                       std::views::take(30))));
       filter.update(measured);
       assert(filter.x() != 0. * delay_variation[ms]);
     }

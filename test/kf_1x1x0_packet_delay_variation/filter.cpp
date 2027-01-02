@@ -39,16 +39,12 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
-using packet_delay_variation::delay_variation;
-using packet_delay_variation::ms;
-
 //! @test Verifies the filter estimates the variation of the delay as the
 //! equations of the IETF draft do, written here with numbers, for groups of
 //! packets at varying intervals, late ones included.
 [[maybe_unused]] const auto test{[] -> int {
-  packet_delay_variation::filter filter{
-      state{0. * delay_variation[ms]},
-      output<packet_delay_variation::variation>,
+  delay_variation_filter filter{
+      state{0. * delay_variation[ms]}, output<variation>,
       estimate_uncertainty{0.1 * pow<2>(delay_variation[ms])},
       process_uncertainty{0.001 * pow<2>(delay_variation[ms])},
       output_uncertainty{1. * pow<2>(delay_variation[ms])}};
@@ -87,10 +83,9 @@ using packet_delay_variation::ms;
     m_hat += z_i * gain;
     e_i = (1. - gain) * (e_i + q_i);
 
-    const packet_delay_variation::variation measured{d_i * delay_variation[ms]};
+    const variation measured{d_i * delay_variation[ms]};
     filter.predict();
-    filter.r(packet_delay_variation::jitter(filter.r(), measured - filter.x(),
-                                            interval * ms));
+    filter.r(jitter(filter.r(), measured - filter.x(), interval * ms));
     filter.update(measured);
 
     assert(near(filter.x(), m_hat * delay_variation[ms]));

@@ -35,25 +35,24 @@ For more information, please refer to <https://unlicense.org> */
 
 namespace fcarouge::test {
 namespace {
+using duration = mp_units::quantity<mp_units::isq::time[ms]>;
+
 //! @brief A value of the type gives the filter an innovation, from which it
 //! learns the jitter.
 template <typename Type>
 concept measurement =
-    requires(packet_delay_variation::filter filter, Type value,
-             packet_delay_variation::duration interval) {
-      packet_delay_variation::jitter(filter.r(), value - filter.x(), interval);
+    requires(delay_variation_filter filter, Type value, duration interval) {
+      jitter(filter.r(), value - filter.x(), interval);
       filter.update(value);
     };
 
 //! @test Verifies the filter measures the variation of a delay only: neither a
 //! duration, which becomes one explicitly, its variance, nor a number.
-static_assert(measurement<packet_delay_variation::variation>);
-static_assert(not measurement<packet_delay_variation::duration>);
-static_assert(not measurement<packet_delay_variation::variance>);
+static_assert(measurement<variation>);
+static_assert(not measurement<duration>);
+static_assert(not measurement<variation_variance>);
 static_assert(not measurement<double>);
-static_assert(not std::convertible_to<packet_delay_variation::duration,
-                                      packet_delay_variation::variation>);
-static_assert(std::constructible_from<packet_delay_variation::variation,
-                                      packet_delay_variation::duration>);
+static_assert(not std::convertible_to<duration, variation>);
+static_assert(std::constructible_from<variation, duration>);
 } // namespace
 } // namespace fcarouge::test
