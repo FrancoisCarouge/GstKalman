@@ -47,7 +47,7 @@ namespace {
       gst_harness_new_parse("kalman"), gst_harness_teardown};
 
   for (const std::string format :
-       {"BGRx", "YUY2", "GRAY16_LE", "I420_10LE", "P010_10LE", "NV12_64Z32"}) {
+       {"AYUV", "YUY2", "GRAY16_LE", "I420_10LE", "P010_10LE", "NV12_64Z32"}) {
     const std::unique_ptr<GstCaps, decltype(&gst_caps_unref)> capabilities{
         gst_caps_from_string(("video/x-raw,format=" + format +
                               ",width=4,height=2,framerate=30/1")

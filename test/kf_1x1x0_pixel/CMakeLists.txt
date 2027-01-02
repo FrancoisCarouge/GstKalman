@@ -59,6 +59,7 @@ pass("transparency")
 pass("unknown")
 pass("unmappable")
 pass("unsupported")
+pass("unused")
 
 target_link_libraries(
   gstkalman_kf_1x1x0_pixel_filter_pass_driver

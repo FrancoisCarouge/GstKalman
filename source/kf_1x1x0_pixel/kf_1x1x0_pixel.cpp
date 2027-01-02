@@ -149,10 +149,11 @@ constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
 
 //! @brief The formats of the element: those which start by the luma of the
 //! picture, on its own, of one byte per pixel, and those of three colors per
-//! pixel, with or without its transparency, of one byte each.
+//! pixel, of one byte each, alone, with its transparency, or with an unused
+//! byte.
 constexpr const gchar *capabilities{
     "video/x-raw,format={GRAY8,I420,YV12,NV12,NV21,Y42B,Y444,"
-    "RGB,BGR,RGBA,BGRA,ARGB,ABGR}"};
+    "RGB,BGR,RGBA,BGRA,ARGB,ABGR,RGBx,BGRx,xRGB,xBGR}"};
 
 auto gst_kalman_get_type() -> GType;
 void gst_kalman_class_init(gpointer klass, gpointer data);
@@ -401,7 +402,14 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
       letters.contains("RGB") or letters.contains("BGR") ? letters.size() : 1};
   const std::size_t columns{static_cast<std::size_t>(width) * depth};
   const auto rows{static_cast<std::size_t>(height)};
-  const std::size_t resolution{columns * rows};
+
+  // The letter `x` of a format is a byte unused, the first or the last one of a
+  // pixel: it has no filter.
+  constexpr std::size_t colors{3};
+  const bool unused{letters.contains('x')};
+  const std::size_t offset{letters.starts_with('x') ? 1U : 0U};
+  const std::size_t filtered{unused ? columns / depth * colors : columns};
+  const std::size_t resolution{filtered * rows};
 
   // Each row is padded to a multiple of four bytes: the framework provides
   // other strides only to the elements which declare their support.
@@ -428,15 +436,26 @@ auto gst_kalman_transform_in_place(GstBaseTransform *element_base,
   std::vector<std::size_t> indices(rows);
   std::ranges::iota(indices, std::size_t{0});
   const auto transform_pixels{[&](auto function) -> void {
-    std::for_each(std::execution::par, std::begin(indices), std::end(indices),
-                  [&](std::size_t row) -> void {
-                    const auto pixels{values.subspan(row * stride, columns)};
-                    const auto estimators{
-                        std::span{filters}.subspan(row * columns, columns)};
-                    std::transform(std::execution::unseq, std::begin(pixels),
-                                   std::end(pixels), std::begin(estimators),
-                                   std::begin(pixels), function);
-                  });
+    std::for_each(
+        std::execution::par, std::begin(indices), std::end(indices),
+        [&](std::size_t row) -> void {
+          const auto pixels{values.subspan(row * stride, columns)};
+          const auto estimators{
+              std::span{filters}.subspan(row * filtered, filtered)};
+          if (not unused) {
+            std::transform(std::execution::unseq, std::begin(pixels),
+                           std::end(pixels), std::begin(estimators),
+                           std::begin(pixels), function);
+            return;
+          }
+          for (std::size_t pixel{0}; pixel < filtered / colors; ++pixel) {
+            const auto bytes{
+                pixels.subspan((pixel * depth) + offset).first<colors>()};
+            std::ranges::transform(
+                bytes, estimators.subspan(pixel * colors).first<colors>(),
+                std::begin(bytes), function);
+          }
+        });
   }};
 
   //! @todo Should this check be performed as an event, signal, or capabilities
