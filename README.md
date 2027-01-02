@@ -43,7 +43,7 @@ Factory Details:
   Rank                     none (0)
   Long-name                Kalman Filter
   Klass                    Filter/Effect/Video
-  Description              A video Kalman filter plugin.
+  Description              Filters the noise of a video, each pixel by its own Kalman filter.
   Author                   Francois Carouge <francois.carouge@gmail.com>
 
 Plugin Details:

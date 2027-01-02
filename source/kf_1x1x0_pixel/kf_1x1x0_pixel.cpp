@@ -143,7 +143,8 @@ constexpr guint r{3};
 constexpr const gchar *name{"kalman"};
 constexpr const gchar *classification{"Filter/Effect/Video"};
 constexpr const gchar *long_name{"Kalman Filter"};
-constexpr const gchar *description{"A video Kalman filter plugin."};
+constexpr const gchar *description{
+    "Filters the noise of a video, each pixel by its own Kalman filter."};
 constexpr const gchar *author{"Francois Carouge <francois.carouge@gmail.com>"};
 
 //! @brief The formats of the element: those which start by the luma of the
