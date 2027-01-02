@@ -122,7 +122,7 @@ The filters are those of [Kalman](https://github.com/FrancoisCarouge/Kalman), de
 - Implement a model from its paper or specification, cited by `@see`, never from the source of another project whose license is not the Unlicense.
 - Kalman does not install the linear algebra facades of its `support/` directory: those of its `mp_units_sparse` backend are copied in `source/fcarouge/`. Keep them synchronized, and unchanged but for the SPDX header. Link `gstkalman_linalg` and include `fcarouge/linalg.hpp`.
 - A filter of one state and one output needs no linear algebra: declare it with quantities alone, and include `fcarouge/kalman_mp_units.hpp` instead.
-- `source/kf_1x1x0_packet_delay_variation/` holds the filter of the variation of the delay of packets. Kalman has a sample of it: keep the two aligned, their names, comments, documentation, and plots included. As these names are generic, `variance` for example, they keep a namespace of their own, `fcarouge::packet_delay_variation`. The three plots are of the `.json` file, that of the sample, what the filter measures and estimates for each group of packets: draw them again by `gnuplot source/kf_1x1x0_packet_delay_variation/kf_1x1x0_packet_delay_variation.plt`, which needs `jq`.
+- `source/kf_1x1x0_packet_delay_variation/` holds the filter of the variation of the delay of packets. Kalman has a sample of it: keep the two aligned, their names, comments, documentation, and plots included. The three plots are of the `.json` file, that of the sample, what the filter measures and estimates for each group of packets: draw them again by `gnuplot source/kf_1x1x0_packet_delay_variation/kf_1x1x0_packet_delay_variation.plt`, which needs `jq`.
 
 ### Tests
 

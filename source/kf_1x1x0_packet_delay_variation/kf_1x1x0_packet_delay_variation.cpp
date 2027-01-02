@@ -54,20 +54,25 @@ For more information, please refer to <https://unlicense.org> */
 #include <type_traits>
 #include <vector>
 
-namespace fcarouge::packet_delay_variation {
-auto jitter(variance previous, variation innovation, duration interval)
-    -> variance {
-  constexpr variance minimum{1. * pow<2>(delay_variation[ms])};
+namespace fcarouge {
+namespace {
+//! @brief The time between two packets, or between two groups of packets.
+using duration = mp_units::quantity<mp_units::isq::time[ms]>;
+} // namespace
+
+auto jitter(variation_variance previous, variation innovation,
+            duration interval) -> variation_variance {
+  constexpr variation_variance minimum{1. * pow<2>(delay_variation[ms])};
   constexpr duration period{1000. / 30. * ms};
   // The filter coefficient chi of the IETF draft, from its range of 0.001 to
   // 0.1.
   constexpr double weight{0.01};
   const double periods{interval / period};
   const double memory{std::pow(1. - weight, periods)};
-  const variance square{
-      std::min<variance>(innovation * innovation, 9. * previous)};
-  return std::max<variance>((memory * previous) + ((1. - memory) * square),
-                            minimum);
+  const variation_variance square{
+      std::min<variation_variance>(innovation * innovation, 9. * previous)};
+  return std::max<variation_variance>(
+      (memory * previous) + ((1. - memory) * square), minimum);
 }
 
 namespace {
@@ -109,8 +114,7 @@ struct packet_times {
 //! @see @cite holmer2016, sections 5.1 to 5.3.
 class estimator {
 public:
-  explicit estimator(const packet_delay_variation::filter &initial)
-      : filter{initial} {
+  explicit estimator(const delay_variation_filter &initial) : filter{initial} {
     intervals.fill(duration::max());
   }
 
@@ -197,12 +201,12 @@ private:
     ++count;
 
     filter.predict();
-    filter.r(packet_delay_variation::jitter(filter.r(), measured - filter.x(),
-                                            std::ranges::min(intervals)));
+    filter.r(fcarouge::jitter(filter.r(), measured - filter.x(),
+                              std::ranges::min(intervals)));
     filter.update(measured);
   }
 
-  packet_delay_variation::filter filter;
+  delay_variation_filter filter;
 
   //! @brief The last packet of the group before the current one.
   std::optional<packet_times> previous;
@@ -608,7 +612,7 @@ auto gst_rtp_delay_trend_source_event(GstPad *pad, GstObject *parent,
     GST_OBJECT_LOCK(element);
     if (not element->estimation) {
       constexpr auto square{pow<2>(delay_variation[ms])};
-      element->estimation.emplace(packet_delay_variation::filter{
+      element->estimation.emplace(delay_variation_filter{
           state{0. * delay_variation[ms]}, output<variation>,
           estimate_uncertainty{element->p * square},
           process_uncertainty{element->q * square},
@@ -633,4 +637,4 @@ auto gst_rtp_delay_trend_source_event(GstPad *pad, GstObject *parent,
 // Defines the function which registers the element in the plugin.
 GST_ELEMENT_REGISTER_DEFINE(rtpdelaytrend, name, GST_RANK_NONE,
                             gst_rtp_delay_trend_get_type());
-} // namespace fcarouge::packet_delay_variation
+} // namespace fcarouge

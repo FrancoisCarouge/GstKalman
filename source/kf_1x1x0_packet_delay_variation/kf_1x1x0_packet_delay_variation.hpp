@@ -42,7 +42,7 @@ For more information, please refer to <https://unlicense.org> */
 #include <mp-units/systems/isq/space_and_time.h>
 #include <mp-units/systems/si.h>
 
-namespace fcarouge::packet_delay_variation {
+namespace fcarouge {
 //! @brief The variation of the delay between two groups of packets: the time
 //! between their arrivals, less the time between their departures.
 //!
@@ -55,9 +55,8 @@ inline constexpr struct delay_variation
 
 using mp_units::si::unit_symbols::ms;
 
-using duration = mp_units::quantity<mp_units::isq::time[ms]>;
 using variation = mp_units::quantity<delay_variation[ms]>;
-using variance = mp_units::quantity<pow<2>(delay_variation[ms])>;
+using variation_variance = mp_units::quantity<pow<2>(delay_variation[ms])>;
 
 //! @brief The filter detecting the congestion of a network from the variation
 //! of its delay.
@@ -107,9 +106,11 @@ using variance = mp_units::quantity<pow<2>(delay_variation[ms])>;
 //! its gain falls. Then the queue empties, and the estimate turns negative:
 //!
 //! @image html kf_1x1x0_packet_delay_variation.svg
-using filter = decltype(kalman{
-    state{variation{}}, output<variation>, estimate_uncertainty{variance{}},
-    process_uncertainty{variance{}}, output_uncertainty{variance{}}});
+using delay_variation_filter =
+    decltype(kalman{state{variation{}}, output<variation>,
+                    estimate_uncertainty{variation_variance{}},
+                    process_uncertainty{variation_variance{}},
+                    output_uncertainty{variation_variance{}}});
 
 //! @brief The variance of the jitter, the output uncertainty R, learned from
 //! the innovation: what the prediction missed is mostly jitter.
@@ -125,8 +126,9 @@ using filter = decltype(kalman{
 //! among the last ones.
 //!
 //! @see @cite holmer2016, section 5.3.
-[[nodiscard]] auto jitter(variance previous, variation innovation,
-                          duration interval) -> variance;
-} // namespace fcarouge::packet_delay_variation
+[[nodiscard]] auto jitter(variation_variance previous, variation innovation,
+                          mp_units::quantity<mp_units::isq::time[ms]> interval)
+    -> variation_variance;
+} // namespace fcarouge
 
 #endif // KF_1X1X0_PACKET_DELAY_VARIATION_HPP
