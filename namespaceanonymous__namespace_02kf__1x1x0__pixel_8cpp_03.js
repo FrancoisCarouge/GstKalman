@@ -24,6 +24,9 @@ var namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03 =
     [ "author", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a49ea6501937a97abbf92f38217aea15f", null ],
     [ "capabilities", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#abdf2490058eff785a34e5c0372fff0ed", null ],
     [ "classification", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a59b9b3a83277317f6683bc7c4a01bf47", null ],
+    [ "default_p", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#ae22dbdc5c46fef018050c047f7fdaed0", null ],
+    [ "default_q", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aa901ac7e1481b34558ebdca2da0f53b7", null ],
+    [ "default_r", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a87d1da5b942c41019377d0aab4a9aa3a", null ],
     [ "description", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a8303f95a13d950166ecfa03f9c2660d6", null ],
     [ "long_name", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aab1bb76d1f8cb1c8b58c8c807bc613cf", null ],
     [ "name", "namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a252e45051e796e98354c865848e8c78e", null ]

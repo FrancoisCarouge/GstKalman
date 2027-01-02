@@ -32,7 +32,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" target="_top" xlink:title="Instantiates the element and its pads.">
+<g id="a_Node000002"><a xlink:href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" target="_top" xlink:title="Instantiates the element and its pads, its properties at their default values.">
 <polygon fill="white" stroke="#666666" points="930.5,-380.62 761.5,-380.62 761.5,-321.62 930.5,-321.62 930.5,-380.62"/>
 <text xml:space="preserve" text-anchor="start" x="769.5" y="-367.12" font-family="Helvetica,sans-Serif" font-size="10.00">fcarouge::anonymous</text>
 <text xml:space="preserve" text-anchor="start" x="769.5" y="-354.37" font-family="Helvetica,sans-Serif" font-size="10.00">_namespace{kf_1x1x0</text>

@@ -13,7 +13,7 @@
 <area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="372,290,360,285,337,283,318,285,305,289,298,296,298,305,293,303,294,294,302,285,317,279,337,277,361,280,377,289"/>
 <area shape="rect" id="Node000005" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a3d02042b7d2cb31780a70aa8aaa90aa2" title="Provides the element instance data on property request." alt="" coords="5,485,200,547"/>
 <area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="288,378,201,452,152,487,149,483,198,447,291,374"/>
-<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" title="Instantiates the element." alt="" coords="13,248,192,310"/>
+<area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" title="Instantiates the element, its properties at their default values." alt="" coords="13,248,192,310"/>
 <area shape="poly" id="edge10_Node000004_Node000006" title=" " alt="" coords="230,311,194,303,192,298,235,309"/>
 <area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#afb214125e5249553f1caa4304899b63c" title="Update the element instance data on property change." alt="" coords="6,595,199,656"/>
 <area shape="poly" id="edge13_Node000004_Node000007" title=" " alt="" coords="318,378,271,468,238,516,202,561,159,596,156,592,198,557,234,513,266,465,314,381"/>

@@ -53,7 +53,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" target="_top" xlink:title="Instantiates the element and its pads.">
+<g id="a_Node000003"><a xlink:href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" target="_top" xlink:title="Instantiates the element and its pads, its properties at their default values.">
 <polygon fill="white" stroke="#666666" points="353,-540.6 184,-540.6 184,-481.6 353,-481.6 353,-540.6"/>
 <text xml:space="preserve" text-anchor="start" x="192" y="-527.1" font-family="Helvetica,sans-Serif" font-size="10.00">fcarouge::anonymous</text>
 <text xml:space="preserve" text-anchor="start" x="192" y="-514.35" font-family="Helvetica,sans-Serif" font-size="10.00">_namespace{kf_1x1x0</text>

@@ -6,7 +6,7 @@
 <!-- Title: anonymous_namespace{kf_1x1x0_pixel::cpp}::gst_kalman_transform_in_place Pages: 1 -->
 <svg width="836pt" height="482pt"
  viewBox="0.00 0.00 836.00 482.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="page0,1_graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 478.25)">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 478.25)">
 <title>anonymous_namespace{kf_1x1x0_pixel::cpp}::gst_kalman_transform_in_place</title>
 <!-- Node1 -->
 <g id="Node000001" class="node">
@@ -168,7 +168,7 @@
 <!-- Node7 -->
 <g id="Node000007" class="node">
 <title>Node7</title>
-<g id="a_Node000007"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" target="_top" xlink:title="Instantiates the element.">
+<g id="a_Node000007"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" target="_top" xlink:title="Instantiates the element, its properties at their default values.">
 <polygon fill="white" stroke="#666666" points="140.12,-292.25 5.62,-292.25 5.62,-246 140.12,-246 140.12,-292.25"/>
 <text xml:space="preserve" text-anchor="start" x="13.62" y="-278.75" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
 <text xml:space="preserve" text-anchor="start" x="13.62" y="-266" font-family="Helvetica,sans-Serif" font-size="10.00">{kf_1x1x0_pixel::cpp}</text>

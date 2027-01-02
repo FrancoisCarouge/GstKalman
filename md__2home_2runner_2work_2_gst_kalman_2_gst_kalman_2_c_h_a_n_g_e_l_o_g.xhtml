@@ -163,7 +163,8 @@ Fixed</h2>
 <li><span class="tt">kalman</span> rounds each pixel to the nearest level, rather than drop the fraction of its estimate: a noisy video no longer comes out darker, by half a level on average.</li>
 <li><span class="tt">kalman</span> filters the whole picture when its width is not a multiple of four, as that of a 1918x1080 video: it took the padding of the rows for pixels, and left out the end of the picture.</li>
 <li><span class="tt">kalman</span> counts the pixels of the frames larger than 46340x46340, rather than overflow.</li>
-<li>An application can set and read the properties of <span class="tt">kalman</span> from another thread while the stream runs, without a data race. </li>
+<li>An application can set and read the properties of <span class="tt">kalman</span> from another thread while the stream runs, without a data race.</li>
+<li><span class="tt">kalman</span> created with a value out of the range of a property, such as <span class="tt">r=-1</span> in a <span class="tt">gst-launch-1.0</span> pipeline, keeps its default, rather than 0. </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

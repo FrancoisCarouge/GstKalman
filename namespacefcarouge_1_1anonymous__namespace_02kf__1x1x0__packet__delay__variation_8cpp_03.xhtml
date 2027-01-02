@@ -149,7 +149,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7533ab04d35111338721da48c56f3098" id="r_a7533ab04d35111338721da48c56f3098"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7533ab04d35111338721da48c56f3098">gst_rtp_delay_trend_class_init</a> (gpointer klass, gpointer data)</td></tr>
 <tr class="memdesc:a7533ab04d35111338721da48c56f3098"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the element details: its metadata, pads, and properties.  <br /></td></tr>
 <tr class="memitem:a2c50ce2474a23da31610c4be9d80faef" id="r_a2c50ce2474a23da31610c4be9d80faef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2c50ce2474a23da31610c4be9d80faef">gst_rtp_delay_trend_init</a> (GTypeInstance *instance, gpointer klass)</td></tr>
-<tr class="memdesc:a2c50ce2474a23da31610c4be9d80faef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiates the element and its pads.  <br /></td></tr>
+<tr class="memdesc:a2c50ce2474a23da31610c4be9d80faef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiates the element and its pads, its properties at their default values.  <br /></td></tr>
 <tr class="memitem:a502aafb979f234033755590f1be1f849" id="r_a502aafb979f234033755590f1be1f849"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a502aafb979f234033755590f1be1f849">gst_rtp_delay_trend_set_property</a> (GObject *object, guint prop_id, const GValue *value, GParamSpec *pspec)</td></tr>
 <tr class="memdesc:a502aafb979f234033755590f1be1f849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the element instance data on property change.  <br /></td></tr>
 <tr class="memitem:aa919a0fddd2fa0d3c28e382711e24c37" id="r_aa919a0fddd2fa0d3c28e382711e24c37"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa919a0fddd2fa0d3c28e382711e24c37">gst_rtp_delay_trend_get_property</a> (GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</td></tr>
@@ -171,6 +171,9 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a432104d2c71e756f889b4b60cf440150" id="r_a432104d2c71e756f889b4b60cf440150"><td class="memItemLeft">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::sender_clock&#160;</td><td class="memItemRight"><a class="el" href="#a432104d2c71e756f889b4b60cf440150">sender_clock</a></td></tr>
 <tr class="memitem:a13ba7abe39da1cfc2ba49a7bb18b76fe" id="r_a13ba7abe39da1cfc2ba49a7bb18b76fe"><td class="memItemLeft">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::receiver_clock&#160;</td><td class="memItemRight"><a class="el" href="#a13ba7abe39da1cfc2ba49a7bb18b76fe">receiver_clock</a></td></tr>
+<tr class="memitem:a8010f79c3e1e769a6550841e709952a6" id="r_a8010f79c3e1e769a6550841e709952a6"><td class="memItemLeft">constexpr double&#160;</td><td class="memItemRight"><a class="el" href="#a8010f79c3e1e769a6550841e709952a6">default_p</a> {0.1}</td></tr>
+<tr class="memitem:a48b65535d852190f02ed56aa309298ca" id="r_a48b65535d852190f02ed56aa309298ca"><td class="memItemLeft">constexpr double&#160;</td><td class="memItemRight"><a class="el" href="#a48b65535d852190f02ed56aa309298ca">default_q</a> {0.001}</td></tr>
+<tr class="memitem:ac1c19901d0ee59bb0b49e76579ba27c3" id="r_ac1c19901d0ee59bb0b49e76579ba27c3"><td class="memItemLeft">constexpr double&#160;</td><td class="memItemRight"><a class="el" href="#ac1c19901d0ee59bb0b49e76579ba27c3">default_r</a> {1.}</td></tr>
 <tr class="memitem:ac2790de5d45f6b838c33ba4800708094" id="r_ac2790de5d45f6b838c33ba4800708094"><td class="memItemLeft">constexpr <a class="el" href="namespacefcarouge.xhtml#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac2790de5d45f6b838c33ba4800708094">millisecond</a> {1. * <a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]}</td></tr>
 <tr class="memdesc:ac2790de5d45f6b838c33ba4800708094"><td class="mdescLeft">&#160;</td><td class="mdescRight">The unit of the results, which the properties give as numbers.  <br /></td></tr>
 <tr class="memitem:a2f7b705d6500d9a75e2bf38e965576b1" id="r_a2f7b705d6500d9a75e2bf38e965576b1"><td class="memItemLeft">constexpr const gchar *&#160;</td><td class="memItemRight"><a class="el" href="#a2f7b705d6500d9a75e2bf38e965576b1">name</a> {&quot;rtpdelaytrend&quot;}</td></tr>
@@ -256,17 +259,17 @@ Variables</h2></td></tr>
 <p>Provides the element of an instance. </p>
 <p>The framework warns when the instance is not of the element's type. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">356</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  356</span>                                                                       {</div>
-<div class="line"><span class="lineno">  357</span>  <span class="keywordflow">return</span> G_TYPE_CHECK_INSTANCE_CAST(instance, <a class="code hl_function" href="#a2b59263c52b79a934df3c4eed888fe32">gst_rtp_delay_trend_get_type</a>(),</div>
-<div class="line"><span class="lineno">  358</span>                                    <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml">GstRtpDelayTrend</a>);</div>
-<div class="line"><span class="lineno">  359</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2b59263c52b79a934df3c4eed888fe32"><div class="ttname"><a href="#a2b59263c52b79a934df3c4eed888fe32">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_get_type</a></div><div class="ttdeci">auto gst_rtp_delay_trend_get_type() -&gt; GType</div><div class="ttdoc">Provides the type of the element.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">kf_1x1x0_packet_delay_variation.cpp:344</a></div></div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">360</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  360</span>                                                                       {</div>
+<div class="line"><span class="lineno">  361</span>  <span class="keywordflow">return</span> G_TYPE_CHECK_INSTANCE_CAST(instance, <a class="code hl_function" href="#a2b59263c52b79a934df3c4eed888fe32">gst_rtp_delay_trend_get_type</a>(),</div>
+<div class="line"><span class="lineno">  362</span>                                    <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml">GstRtpDelayTrend</a>);</div>
+<div class="line"><span class="lineno">  363</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2b59263c52b79a934df3c4eed888fe32"><div class="ttname"><a href="#a2b59263c52b79a934df3c4eed888fe32">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_get_type</a></div><div class="ttdeci">auto gst_rtp_delay_trend_get_type() -&gt; GType</div><div class="ttdoc">Provides the type of the element.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">kf_1x1x0_packet_delay_variation.cpp:348</a></div></div>
 <div class="ttc" id="astructfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend_xhtml"><div class="ttname"><a href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::GstRtpDelayTrend</a></div><div class="ttdoc">The element rtpdelaytrend: it estimates whether the delay of a network grows, an early sign of its co...</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00277">kf_1x1x0_packet_delay_variation.cpp:277</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">gst_rtp_delay_trend_get_type()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">gst_rtp_delay_trend_get_type()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">gst_rtp_delay_trend_chain()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">gst_rtp_delay_trend_chain_list()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">gst_rtp_delay_trend_change_state()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">gst_rtp_delay_trend_set_property()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">gst_rtp_delay_trend_source_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">gst_rtp_delay_trend_chain()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">gst_rtp_delay_trend_chain_list()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">gst_rtp_delay_trend_change_state()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">gst_rtp_delay_trend_set_property()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">gst_rtp_delay_trend_source_event()</a>.</p>
 <div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-0-summary" class="dynsummary">
 </div>
@@ -308,17 +311,17 @@ Variables</h2></td></tr>
 
 <p>Lets a packet through. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">546</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  547</span>                                                                   {</div>
-<div class="line"><span class="lineno">  548</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pad);</div>
-<div class="line"><span class="lineno">  549</span> </div>
-<div class="line"><span class="lineno">  550</span>  <span class="keywordflow">return</span> gst_pad_push(<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)-&gt;source, buffer);</div>
-<div class="line"><span class="lineno">  551</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a01ae4c54ef7a64173f17b2414613d73a"><div class="ttname"><a href="#a01ae4c54ef7a64173f17b2414613d73a">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_cast</a></div><div class="ttdeci">auto gst_rtp_delay_trend_cast(gpointer instance) -&gt; GstRtpDelayTrend *</div><div class="ttdoc">Provides the element of an instance.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">kf_1x1x0_packet_delay_variation.cpp:356</a></div></div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">554</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  555</span>                                                                   {</div>
+<div class="line"><span class="lineno">  556</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pad);</div>
+<div class="line"><span class="lineno">  557</span> </div>
+<div class="line"><span class="lineno">  558</span>  <span class="keywordflow">return</span> gst_pad_push(<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)-&gt;source, buffer);</div>
+<div class="line"><span class="lineno">  559</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a01ae4c54ef7a64173f17b2414613d73a"><div class="ttname"><a href="#a01ae4c54ef7a64173f17b2414613d73a">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_cast</a></div><div class="ttdeci">auto gst_rtp_delay_trend_cast(gpointer instance) -&gt; GstRtpDelayTrend *</div><div class="ttdoc">Provides the element of an instance.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">kf_1x1x0_packet_delay_variation.cpp:360</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">gst_rtp_delay_trend_chain()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">gst_rtp_delay_trend_chain()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">gst_rtp_delay_trend_chain()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">gst_rtp_delay_trend_chain()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
 <div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-2-summary" class="dynsummary">
 </div>
@@ -360,16 +363,16 @@ Variables</h2></td></tr>
 
 <p>Lets a list of packets through, whole: the sinks of the network send a list faster than its packets one by one. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">555</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  556</span>                                                                          {</div>
-<div class="line"><span class="lineno">  557</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pad);</div>
-<div class="line"><span class="lineno">  558</span> </div>
-<div class="line"><span class="lineno">  559</span>  <span class="keywordflow">return</span> gst_pad_push_list(<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)-&gt;source, list);</div>
-<div class="line"><span class="lineno">  560</span>}</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">563</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  564</span>                                                                          {</div>
+<div class="line"><span class="lineno">  565</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pad);</div>
+<div class="line"><span class="lineno">  566</span> </div>
+<div class="line"><span class="lineno">  567</span>  <span class="keywordflow">return</span> gst_pad_push_list(<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)-&gt;source, list);</div>
+<div class="line"><span class="lineno">  568</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">gst_rtp_delay_trend_chain_list()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">gst_rtp_delay_trend_chain_list()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">gst_rtp_delay_trend_chain_list()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">gst_rtp_delay_trend_chain_list()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
 <div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-4-summary" class="dynsummary">
 </div>
@@ -406,23 +409,23 @@ Variables</h2></td></tr>
 
 <p>Forgets the network when the stream stops, as the next one starts anew. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">530</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  532</span>                            {</div>
-<div class="line"><span class="lineno">  533</span>  <span class="keyword">const</span> <span class="keyword">auto</span> result{GST_ELEMENT_CLASS(g_type_class_peek(GST_TYPE_ELEMENT))</div>
-<div class="line"><span class="lineno">  534</span>                        -&gt;change_state(base, transition)};</div>
-<div class="line"><span class="lineno">  535</span> </div>
-<div class="line"><span class="lineno">  536</span>  <span class="keywordflow">if</span> (transition == GST_STATE_CHANGE_PAUSED_TO_READY) {</div>
-<div class="line"><span class="lineno">  537</span>    GST_OBJECT_LOCK(base);</div>
-<div class="line"><span class="lineno">  538</span>    <a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(base)-&gt;estimation.reset();</div>
-<div class="line"><span class="lineno">  539</span>    GST_OBJECT_UNLOCK(base);</div>
-<div class="line"><span class="lineno">  540</span>  }</div>
-<div class="line"><span class="lineno">  541</span> </div>
-<div class="line"><span class="lineno">  542</span>  <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  543</span>}</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">538</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  540</span>                            {</div>
+<div class="line"><span class="lineno">  541</span>  <span class="keyword">const</span> <span class="keyword">auto</span> result{GST_ELEMENT_CLASS(g_type_class_peek(GST_TYPE_ELEMENT))</div>
+<div class="line"><span class="lineno">  542</span>                        -&gt;change_state(base, transition)};</div>
+<div class="line"><span class="lineno">  543</span> </div>
+<div class="line"><span class="lineno">  544</span>  <span class="keywordflow">if</span> (transition == GST_STATE_CHANGE_PAUSED_TO_READY) {</div>
+<div class="line"><span class="lineno">  545</span>    GST_OBJECT_LOCK(base);</div>
+<div class="line"><span class="lineno">  546</span>    <a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(base)-&gt;estimation.reset();</div>
+<div class="line"><span class="lineno">  547</span>    GST_OBJECT_UNLOCK(base);</div>
+<div class="line"><span class="lineno">  548</span>  }</div>
+<div class="line"><span class="lineno">  549</span> </div>
+<div class="line"><span class="lineno">  550</span>  <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  551</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">gst_rtp_delay_trend_change_state()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">gst_rtp_delay_trend_change_state()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">gst_rtp_delay_trend_change_state()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">gst_rtp_delay_trend_change_state()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
 <div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-6-summary" class="dynsummary">
 </div>
@@ -459,95 +462,97 @@ Variables</h2></td></tr>
 
 <p>Defines the element details: its metadata, pads, and properties. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">362</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  362</span>                                                                   {</div>
-<div class="line"><span class="lineno">  363</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
-<div class="line"><span class="lineno">  364</span> </div>
-<div class="line"><span class="lineno">  365</span>  <span class="keyword">auto</span> *object_klass{G_OBJECT_CLASS(klass)};</div>
-<div class="line"><span class="lineno">  366</span>  object_klass-&gt;set_property = <a class="code hl_function" href="#a502aafb979f234033755590f1be1f849">gst_rtp_delay_trend_set_property</a>;</div>
-<div class="line"><span class="lineno">  367</span>  object_klass-&gt;get_property = <a class="code hl_function" href="#aa919a0fddd2fa0d3c28e382711e24c37">gst_rtp_delay_trend_get_property</a>;</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">366</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  366</span>                                                                   {</div>
+<div class="line"><span class="lineno">  367</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(data);</div>
 <div class="line"><span class="lineno">  368</span> </div>
-<div class="line"><span class="lineno">  369</span>  <span class="keyword">constexpr</span> GParamFlags described_readwrite{</div>
-<div class="line"><span class="lineno">  370</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READWRITE) |</div>
-<div class="line"><span class="lineno">  371</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_CONSTRUCT) |</div>
-<div class="line"><span class="lineno">  372</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_STATIC_STRINGS))};</div>
-<div class="line"><span class="lineno">  373</span>  <span class="keyword">constexpr</span> GParamFlags described_readable{</div>
-<div class="line"><span class="lineno">  374</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READABLE) |</div>
+<div class="line"><span class="lineno">  369</span>  <span class="keyword">auto</span> *object_klass{G_OBJECT_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  370</span>  object_klass-&gt;set_property = <a class="code hl_function" href="#a502aafb979f234033755590f1be1f849">gst_rtp_delay_trend_set_property</a>;</div>
+<div class="line"><span class="lineno">  371</span>  object_klass-&gt;get_property = <a class="code hl_function" href="#aa919a0fddd2fa0d3c28e382711e24c37">gst_rtp_delay_trend_get_property</a>;</div>
+<div class="line"><span class="lineno">  372</span> </div>
+<div class="line"><span class="lineno">  373</span>  <span class="keyword">constexpr</span> GParamFlags described_readwrite{</div>
+<div class="line"><span class="lineno">  374</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READWRITE) |</div>
 <div class="line"><span class="lineno">  375</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_STATIC_STRINGS))};</div>
-<div class="line"><span class="lineno">  376</span>  <span class="keyword">constexpr</span> <span class="keyword">auto</span> max_double{std::numeric_limits&lt;double&gt;::max()};</div>
-<div class="line"><span class="lineno">  377</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  378</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a6c5ae4bfe4ecfb1e68b7572b34aff1eb">property::p</a>,</div>
-<div class="line"><span class="lineno">  379</span>      g_param_spec_double(<span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;P&quot;</span>,</div>
-<div class="line"><span class="lineno">  380</span>                          <span class="stringliteral">&quot;Initialize estimate uncertainty: the variance of &quot;</span></div>
-<div class="line"><span class="lineno">  381</span>                          <span class="stringliteral">&quot;the variation at first, in ms^2.&quot;</span>,</div>
-<div class="line"><span class="lineno">  382</span>                          0., max_double, 0.1, described_readwrite));</div>
-<div class="line"><span class="lineno">  383</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  384</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#aab684c2e88f1b695c2f10b68e9cc67de">property::q</a>,</div>
-<div class="line"><span class="lineno">  385</span>      g_param_spec_double(<span class="stringliteral">&quot;q&quot;</span>, <span class="stringliteral">&quot;Q&quot;</span>,</div>
-<div class="line"><span class="lineno">  386</span>                          <span class="stringliteral">&quot;Initialize process uncertainty: the variance of the &quot;</span></div>
-<div class="line"><span class="lineno">  387</span>                          <span class="stringliteral">&quot;change of the variation from one group of packets &quot;</span></div>
-<div class="line"><span class="lineno">  388</span>                          <span class="stringliteral">&quot;to the next, in ms^2.&quot;</span>,</div>
-<div class="line"><span class="lineno">  389</span>                          0., max_double, 0.001, described_readwrite));</div>
-<div class="line"><span class="lineno">  390</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  391</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a51447c9a7b0e71483dddbc1ebeae1383">property::r</a>,</div>
-<div class="line"><span class="lineno">  392</span>      g_param_spec_double(<span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;R&quot;</span>,</div>
-<div class="line"><span class="lineno">  393</span>                          <span class="stringliteral">&quot;Initialize output uncertainty: the variance of the &quot;</span></div>
-<div class="line"><span class="lineno">  394</span>                          <span class="stringliteral">&quot;jitter until the filter learns it, in ms^2.&quot;</span>,</div>
-<div class="line"><span class="lineno">  395</span>                          0., max_double, 1., described_readwrite));</div>
-<div class="line"><span class="lineno">  396</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  397</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c">property::variation</a>,</div>
-<div class="line"><span class="lineno">  398</span>      g_param_spec_double(<span class="stringliteral">&quot;variation&quot;</span>, <span class="stringliteral">&quot;Variation&quot;</span>,</div>
-<div class="line"><span class="lineno">  399</span>                          <span class="stringliteral">&quot;Estimate of the variation of the delay between two &quot;</span></div>
-<div class="line"><span class="lineno">  400</span>                          <span class="stringliteral">&quot;groups of packets, in ms: positive when a queue &quot;</span></div>
-<div class="line"><span class="lineno">  401</span>                          <span class="stringliteral">&quot;grows on the path, negative when it empties.&quot;</span>,</div>
-<div class="line"><span class="lineno">  402</span>                          -max_double, max_double, 0., described_readable));</div>
-<div class="line"><span class="lineno">  403</span>  g_object_class_install_property(</div>
-<div class="line"><span class="lineno">  404</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70">property::jitter</a>,</div>
-<div class="line"><span class="lineno">  405</span>      g_param_spec_double(<span class="stringliteral">&quot;jitter&quot;</span>, <span class="stringliteral">&quot;Jitter&quot;</span>,</div>
-<div class="line"><span class="lineno">  406</span>                          <span class="stringliteral">&quot;Deviation of the jitter of the network, in ms.&quot;</span>, 0.,</div>
-<div class="line"><span class="lineno">  407</span>                          max_double, 1., described_readable));</div>
-<div class="line"><span class="lineno">  408</span> </div>
-<div class="line"><span class="lineno">  409</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
-<div class="line"><span class="lineno">  410</span>  gstelement_klass-&gt;change_state =</div>
-<div class="line"><span class="lineno">  411</span>      GST_DEBUG_FUNCPTR(<a class="code hl_function" href="#a3cb48f2a1926025f742d6335d7c29a78">gst_rtp_delay_trend_change_state</a>);</div>
-<div class="line"><span class="lineno">  412</span>  gst_element_class_set_static_metadata(gstelement_klass, <a class="code hl_variable" href="#a39625a91c6d0a59bb72fbd82b6014500">long_name</a>,</div>
-<div class="line"><span class="lineno">  413</span>                                        <a class="code hl_variable" href="#a527b9413807965c607c4cfa8fb5add59">classification</a>, <a class="code hl_variable" href="#a7234387be557203de256464c825a1ada">description</a>, <a class="code hl_variable" href="#a61027585ad4e0a68aec35e76a153a810">author</a>);</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>  GstStaticPadTemplate sink_template{</div>
-<div class="line"><span class="lineno">  416</span>      .name_template = <span class="stringliteral">&quot;sink&quot;</span>,</div>
-<div class="line"><span class="lineno">  417</span>      .direction = GstPadDirection::GST_PAD_SINK,</div>
-<div class="line"><span class="lineno">  418</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
-<div class="line"><span class="lineno">  419</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#ad277abb3bf46a665dfb1d8c12aee7c1b">capabilities</a>),</div>
-<div class="line"><span class="lineno">  420</span>  };</div>
-<div class="line"><span class="lineno">  421</span>  gst_element_class_add_pad_template(</div>
-<div class="line"><span class="lineno">  422</span>      gstelement_klass, gst_static_pad_template_get(&amp;sink_template));</div>
-<div class="line"><span class="lineno">  423</span> </div>
-<div class="line"><span class="lineno">  424</span>  GstStaticPadTemplate source_template{</div>
-<div class="line"><span class="lineno">  425</span>      .name_template = <span class="stringliteral">&quot;src&quot;</span>,</div>
-<div class="line"><span class="lineno">  426</span>      .direction = GstPadDirection::GST_PAD_SRC,</div>
-<div class="line"><span class="lineno">  427</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
-<div class="line"><span class="lineno">  428</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#ad277abb3bf46a665dfb1d8c12aee7c1b">capabilities</a>),</div>
-<div class="line"><span class="lineno">  429</span>  };</div>
-<div class="line"><span class="lineno">  430</span>  gst_element_class_add_pad_template(</div>
-<div class="line"><span class="lineno">  431</span>      gstelement_klass, gst_static_pad_template_get(&amp;source_template));</div>
-<div class="line"><span class="lineno">  432</span>}</div>
+<div class="line"><span class="lineno">  376</span>  <span class="keyword">constexpr</span> GParamFlags described_readable{</div>
+<div class="line"><span class="lineno">  377</span>      <span class="keyword">static_cast&lt;</span>GParamFlags<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_READABLE) |</div>
+<div class="line"><span class="lineno">  378</span>                               <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span><span class="keyword">&gt;</span>(G_PARAM_STATIC_STRINGS))};</div>
+<div class="line"><span class="lineno">  379</span>  <span class="keyword">constexpr</span> <span class="keyword">auto</span> max_double{std::numeric_limits&lt;double&gt;::max()};</div>
+<div class="line"><span class="lineno">  380</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  381</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a6c5ae4bfe4ecfb1e68b7572b34aff1eb">property::p</a>,</div>
+<div class="line"><span class="lineno">  382</span>      g_param_spec_double(<span class="stringliteral">&quot;p&quot;</span>, <span class="stringliteral">&quot;P&quot;</span>,</div>
+<div class="line"><span class="lineno">  383</span>                          <span class="stringliteral">&quot;Initialize estimate uncertainty: the variance of &quot;</span></div>
+<div class="line"><span class="lineno">  384</span>                          <span class="stringliteral">&quot;the variation at first, in ms^2.&quot;</span>,</div>
+<div class="line"><span class="lineno">  385</span>                          0., max_double, <a class="code hl_variable" href="#a8010f79c3e1e769a6550841e709952a6">default_p</a>, described_readwrite));</div>
+<div class="line"><span class="lineno">  386</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  387</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#aab684c2e88f1b695c2f10b68e9cc67de">property::q</a>,</div>
+<div class="line"><span class="lineno">  388</span>      g_param_spec_double(<span class="stringliteral">&quot;q&quot;</span>, <span class="stringliteral">&quot;Q&quot;</span>,</div>
+<div class="line"><span class="lineno">  389</span>                          <span class="stringliteral">&quot;Initialize process uncertainty: the variance of the &quot;</span></div>
+<div class="line"><span class="lineno">  390</span>                          <span class="stringliteral">&quot;change of the variation from one group of packets &quot;</span></div>
+<div class="line"><span class="lineno">  391</span>                          <span class="stringliteral">&quot;to the next, in ms^2.&quot;</span>,</div>
+<div class="line"><span class="lineno">  392</span>                          0., max_double, <a class="code hl_variable" href="#a48b65535d852190f02ed56aa309298ca">default_q</a>, described_readwrite));</div>
+<div class="line"><span class="lineno">  393</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  394</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a51447c9a7b0e71483dddbc1ebeae1383">property::r</a>,</div>
+<div class="line"><span class="lineno">  395</span>      g_param_spec_double(<span class="stringliteral">&quot;r&quot;</span>, <span class="stringliteral">&quot;R&quot;</span>,</div>
+<div class="line"><span class="lineno">  396</span>                          <span class="stringliteral">&quot;Initialize output uncertainty: the variance of the &quot;</span></div>
+<div class="line"><span class="lineno">  397</span>                          <span class="stringliteral">&quot;jitter until the filter learns it, in ms^2.&quot;</span>,</div>
+<div class="line"><span class="lineno">  398</span>                          0., max_double, <a class="code hl_variable" href="#ac1c19901d0ee59bb0b49e76579ba27c3">default_r</a>, described_readwrite));</div>
+<div class="line"><span class="lineno">  399</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  400</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c">property::variation</a>,</div>
+<div class="line"><span class="lineno">  401</span>      g_param_spec_double(<span class="stringliteral">&quot;variation&quot;</span>, <span class="stringliteral">&quot;Variation&quot;</span>,</div>
+<div class="line"><span class="lineno">  402</span>                          <span class="stringliteral">&quot;Estimate of the variation of the delay between two &quot;</span></div>
+<div class="line"><span class="lineno">  403</span>                          <span class="stringliteral">&quot;groups of packets, in ms: positive when a queue &quot;</span></div>
+<div class="line"><span class="lineno">  404</span>                          <span class="stringliteral">&quot;grows on the path, negative when it empties.&quot;</span>,</div>
+<div class="line"><span class="lineno">  405</span>                          -max_double, max_double, 0., described_readable));</div>
+<div class="line"><span class="lineno">  406</span>  g_object_class_install_property(</div>
+<div class="line"><span class="lineno">  407</span>      object_klass, <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70">property::jitter</a>,</div>
+<div class="line"><span class="lineno">  408</span>      g_param_spec_double(<span class="stringliteral">&quot;jitter&quot;</span>, <span class="stringliteral">&quot;Jitter&quot;</span>,</div>
+<div class="line"><span class="lineno">  409</span>                          <span class="stringliteral">&quot;Deviation of the jitter of the network, in ms.&quot;</span>, 0.,</div>
+<div class="line"><span class="lineno">  410</span>                          max_double, 1., described_readable));</div>
+<div class="line"><span class="lineno">  411</span> </div>
+<div class="line"><span class="lineno">  412</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  413</span>  gstelement_klass-&gt;change_state =</div>
+<div class="line"><span class="lineno">  414</span>      GST_DEBUG_FUNCPTR(<a class="code hl_function" href="#a3cb48f2a1926025f742d6335d7c29a78">gst_rtp_delay_trend_change_state</a>);</div>
+<div class="line"><span class="lineno">  415</span>  gst_element_class_set_static_metadata(gstelement_klass, <a class="code hl_variable" href="#a39625a91c6d0a59bb72fbd82b6014500">long_name</a>,</div>
+<div class="line"><span class="lineno">  416</span>                                        <a class="code hl_variable" href="#a527b9413807965c607c4cfa8fb5add59">classification</a>, <a class="code hl_variable" href="#a7234387be557203de256464c825a1ada">description</a>, <a class="code hl_variable" href="#a61027585ad4e0a68aec35e76a153a810">author</a>);</div>
+<div class="line"><span class="lineno">  417</span> </div>
+<div class="line"><span class="lineno">  418</span>  GstStaticPadTemplate sink_template{</div>
+<div class="line"><span class="lineno">  419</span>      .name_template = <span class="stringliteral">&quot;sink&quot;</span>,</div>
+<div class="line"><span class="lineno">  420</span>      .direction = GstPadDirection::GST_PAD_SINK,</div>
+<div class="line"><span class="lineno">  421</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
+<div class="line"><span class="lineno">  422</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#ad277abb3bf46a665dfb1d8c12aee7c1b">capabilities</a>),</div>
+<div class="line"><span class="lineno">  423</span>  };</div>
+<div class="line"><span class="lineno">  424</span>  gst_element_class_add_pad_template(</div>
+<div class="line"><span class="lineno">  425</span>      gstelement_klass, gst_static_pad_template_get(&amp;sink_template));</div>
+<div class="line"><span class="lineno">  426</span> </div>
+<div class="line"><span class="lineno">  427</span>  GstStaticPadTemplate source_template{</div>
+<div class="line"><span class="lineno">  428</span>      .name_template = <span class="stringliteral">&quot;src&quot;</span>,</div>
+<div class="line"><span class="lineno">  429</span>      .direction = GstPadDirection::GST_PAD_SRC,</div>
+<div class="line"><span class="lineno">  430</span>      .presence = GstPadPresence::GST_PAD_ALWAYS,</div>
+<div class="line"><span class="lineno">  431</span>      .static_caps = GST_STATIC_CAPS(<a class="code hl_variable" href="#ad277abb3bf46a665dfb1d8c12aee7c1b">capabilities</a>),</div>
+<div class="line"><span class="lineno">  432</span>  };</div>
+<div class="line"><span class="lineno">  433</span>  gst_element_class_add_pad_template(</div>
+<div class="line"><span class="lineno">  434</span>      gstelement_klass, gst_static_pad_template_get(&amp;source_template));</div>
+<div class="line"><span class="lineno">  435</span>}</div>
 <div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property_xhtml_a51447c9a7b0e71483dddbc1ebeae1383"><div class="ttname"><a href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a51447c9a7b0e71483dddbc1ebeae1383">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a></div><div class="ttdeci">constexpr guint r</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">kf_1x1x0_packet_delay_variation.cpp:306</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property_xhtml_a6c5ae4bfe4ecfb1e68b7572b34aff1eb"><div class="ttname"><a href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a6c5ae4bfe4ecfb1e68b7572b34aff1eb">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a></div><div class="ttdeci">constexpr guint p</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">kf_1x1x0_packet_delay_variation.cpp:304</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property_xhtml_aab684c2e88f1b695c2f10b68e9cc67de"><div class="ttname"><a href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#aab684c2e88f1b695c2f10b68e9cc67de">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a></div><div class="ttdeci">constexpr guint q</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">kf_1x1x0_packet_delay_variation.cpp:305</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property_xhtml_ae9e1a264580ad7c57a212651dd47107c"><div class="ttname"><a href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::variation</a></div><div class="ttdeci">constexpr guint variation</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00307">kf_1x1x0_packet_delay_variation.cpp:307</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property_xhtml_af8355109716020597ec85c586bdeea70"><div class="ttname"><a href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::jitter</a></div><div class="ttdeci">constexpr guint jitter</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00308">kf_1x1x0_packet_delay_variation.cpp:308</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a39625a91c6d0a59bb72fbd82b6014500"><div class="ttname"><a href="#a39625a91c6d0a59bb72fbd82b6014500">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::long_name</a></div><div class="ttdeci">constexpr const gchar * long_name</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00316">kf_1x1x0_packet_delay_variation.cpp:316</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a3cb48f2a1926025f742d6335d7c29a78"><div class="ttname"><a href="#a3cb48f2a1926025f742d6335d7c29a78">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_change_state</a></div><div class="ttdeci">auto gst_rtp_delay_trend_change_state(GstElement *base, GstStateChange transition) -&gt; GstStateChangeReturn</div><div class="ttdoc">Forgets the network when the stream stops, as the next one starts anew.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">kf_1x1x0_packet_delay_variation.cpp:530</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a502aafb979f234033755590f1be1f849"><div class="ttname"><a href="#a502aafb979f234033755590f1be1f849">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_set_property</a></div><div class="ttdeci">void gst_rtp_delay_trend_set_property(GObject *object, guint prop_id, const GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Update the element instance data on property change.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">kf_1x1x0_packet_delay_variation.cpp:459</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a527b9413807965c607c4cfa8fb5add59"><div class="ttname"><a href="#a527b9413807965c607c4cfa8fb5add59">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::classification</a></div><div class="ttdeci">constexpr const gchar * classification</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00315">kf_1x1x0_packet_delay_variation.cpp:315</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a61027585ad4e0a68aec35e76a153a810"><div class="ttname"><a href="#a61027585ad4e0a68aec35e76a153a810">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::author</a></div><div class="ttdeci">constexpr const gchar * author</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">kf_1x1x0_packet_delay_variation.cpp:320</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7234387be557203de256464c825a1ada"><div class="ttname"><a href="#a7234387be557203de256464c825a1ada">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::description</a></div><div class="ttdeci">constexpr const gchar * description</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00317">kf_1x1x0_packet_delay_variation.cpp:317</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_aa919a0fddd2fa0d3c28e382711e24c37"><div class="ttname"><a href="#aa919a0fddd2fa0d3c28e382711e24c37">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_get_property</a></div><div class="ttdeci">void gst_rtp_delay_trend_get_property(GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Provides the element instance data on property request.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">kf_1x1x0_packet_delay_variation.cpp:486</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_ad277abb3bf46a665dfb1d8c12aee7c1b"><div class="ttname"><a href="#ad277abb3bf46a665dfb1d8c12aee7c1b">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::capabilities</a></div><div class="ttdeci">constexpr const gchar * capabilities</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">kf_1x1x0_packet_delay_variation.cpp:321</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a39625a91c6d0a59bb72fbd82b6014500"><div class="ttname"><a href="#a39625a91c6d0a59bb72fbd82b6014500">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::long_name</a></div><div class="ttdeci">constexpr const gchar * long_name</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">kf_1x1x0_packet_delay_variation.cpp:320</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a3cb48f2a1926025f742d6335d7c29a78"><div class="ttname"><a href="#a3cb48f2a1926025f742d6335d7c29a78">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_change_state</a></div><div class="ttdeci">auto gst_rtp_delay_trend_change_state(GstElement *base, GstStateChange transition) -&gt; GstStateChangeReturn</div><div class="ttdoc">Forgets the network when the stream stops, as the next one starts anew.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">kf_1x1x0_packet_delay_variation.cpp:538</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a48b65535d852190f02ed56aa309298ca"><div class="ttname"><a href="#a48b65535d852190f02ed56aa309298ca">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_q</a></div><div class="ttdeci">constexpr double default_q</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00312">kf_1x1x0_packet_delay_variation.cpp:312</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a502aafb979f234033755590f1be1f849"><div class="ttname"><a href="#a502aafb979f234033755590f1be1f849">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_set_property</a></div><div class="ttdeci">void gst_rtp_delay_trend_set_property(GObject *object, guint prop_id, const GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Update the element instance data on property change.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">kf_1x1x0_packet_delay_variation.cpp:467</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a527b9413807965c607c4cfa8fb5add59"><div class="ttname"><a href="#a527b9413807965c607c4cfa8fb5add59">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::classification</a></div><div class="ttdeci">constexpr const gchar * classification</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00319">kf_1x1x0_packet_delay_variation.cpp:319</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a61027585ad4e0a68aec35e76a153a810"><div class="ttname"><a href="#a61027585ad4e0a68aec35e76a153a810">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::author</a></div><div class="ttdeci">constexpr const gchar * author</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00324">kf_1x1x0_packet_delay_variation.cpp:324</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7234387be557203de256464c825a1ada"><div class="ttname"><a href="#a7234387be557203de256464c825a1ada">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::description</a></div><div class="ttdeci">constexpr const gchar * description</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">kf_1x1x0_packet_delay_variation.cpp:321</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a8010f79c3e1e769a6550841e709952a6"><div class="ttname"><a href="#a8010f79c3e1e769a6550841e709952a6">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_p</a></div><div class="ttdeci">constexpr double default_p</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00311">kf_1x1x0_packet_delay_variation.cpp:311</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_aa919a0fddd2fa0d3c28e382711e24c37"><div class="ttname"><a href="#aa919a0fddd2fa0d3c28e382711e24c37">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_get_property</a></div><div class="ttdeci">void gst_rtp_delay_trend_get_property(GObject *object, guint prop_id, GValue *value, GParamSpec *pspec)</div><div class="ttdoc">Provides the element instance data on property request.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">kf_1x1x0_packet_delay_variation.cpp:494</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_ac1c19901d0ee59bb0b49e76579ba27c3"><div class="ttname"><a href="#ac1c19901d0ee59bb0b49e76579ba27c3">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_r</a></div><div class="ttdeci">constexpr double default_r</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00313">kf_1x1x0_packet_delay_variation.cpp:313</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_ad277abb3bf46a665dfb1d8c12aee7c1b"><div class="ttname"><a href="#ad277abb3bf46a665dfb1d8c12aee7c1b">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::capabilities</a></div><div class="ttdeci">constexpr const gchar * capabilities</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00325">kf_1x1x0_packet_delay_variation.cpp:325</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">author</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">capabilities</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00315">classification</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00317">description</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00530">gst_rtp_delay_trend_change_state()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">gst_rtp_delay_trend_set_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00308">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::jitter</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00316">long_name</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00307">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::variation</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00324">author</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00325">capabilities</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00319">classification</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00311">default_p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00312">default_q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00313">default_r</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">description</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00538">gst_rtp_delay_trend_change_state()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">gst_rtp_delay_trend_set_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00308">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::jitter</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">long_name</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00307">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::variation</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">gst_rtp_delay_trend_get_type()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">gst_rtp_delay_trend_get_type()</a>.</p>
 <div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-8-summary" class="dynsummary">
 </div>
@@ -594,54 +599,54 @@ Variables</h2></td></tr>
 
 <p>Provides the element instance data on property request. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">486</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  487</span>                                                                        {</div>
-<div class="line"><span class="lineno">  488</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
-<div class="line"><span class="lineno">  489</span> </div>
-<div class="line"><span class="lineno">  490</span>  <span class="keywordflow">switch</span> (<span class="keyword">const</span> <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
-<div class="line"><span class="lineno">  491</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a2fa49430b5c3905e243eb3ae38d556cd">property::p</a>:</div>
-<div class="line"><span class="lineno">  492</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  493</span>    g_value_set_double(value, element-&gt;p);</div>
-<div class="line"><span class="lineno">  494</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  495</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  496</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749">property::q</a>:</div>
-<div class="line"><span class="lineno">  497</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  498</span>    g_value_set_double(value, element-&gt;q);</div>
-<div class="line"><span class="lineno">  499</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  500</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  501</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874">property::r</a>:</div>
-<div class="line"><span class="lineno">  502</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  503</span>    g_value_set_double(value, element-&gt;r);</div>
-<div class="line"><span class="lineno">  504</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  505</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  506</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c">property::variation</a>:</div>
-<div class="line"><span class="lineno">  507</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  508</span>    g_value_set_double(</div>
-<div class="line"><span class="lineno">  509</span>        value, element-&gt;estimation</div>
-<div class="line"><span class="lineno">  510</span>                   ? <span class="keywordtype">double</span>{element-&gt;estimation-&gt;estimate() / millisecond}</div>
-<div class="line"><span class="lineno">  511</span>                   : 0.);</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">494</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  495</span>                                                                        {</div>
+<div class="line"><span class="lineno">  496</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
+<div class="line"><span class="lineno">  497</span> </div>
+<div class="line"><span class="lineno">  498</span>  <span class="keywordflow">switch</span> (<span class="keyword">const</span> <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
+<div class="line"><span class="lineno">  499</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a2fa49430b5c3905e243eb3ae38d556cd">property::p</a>:</div>
+<div class="line"><span class="lineno">  500</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  501</span>    g_value_set_double(value, element-&gt;p);</div>
+<div class="line"><span class="lineno">  502</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  503</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  504</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749">property::q</a>:</div>
+<div class="line"><span class="lineno">  505</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  506</span>    g_value_set_double(value, element-&gt;q);</div>
+<div class="line"><span class="lineno">  507</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  508</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  509</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874">property::r</a>:</div>
+<div class="line"><span class="lineno">  510</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  511</span>    g_value_set_double(value, element-&gt;r);</div>
 <div class="line"><span class="lineno">  512</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
 <div class="line"><span class="lineno">  513</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  514</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70">property::jitter</a>:</div>
+<div class="line"><span class="lineno">  514</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c">property::variation</a>:</div>
 <div class="line"><span class="lineno">  515</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  516</span>    g_value_set_double(value,</div>
-<div class="line"><span class="lineno">  517</span>                       element-&gt;estimation</div>
-<div class="line"><span class="lineno">  518</span>                           ? <span class="keywordtype">double</span>{element-&gt;estimation-&gt;jitter() / millisecond}</div>
-<div class="line"><span class="lineno">  519</span>                           : std::sqrt(element-&gt;r));</div>
+<div class="line"><span class="lineno">  516</span>    g_value_set_double(</div>
+<div class="line"><span class="lineno">  517</span>        value, element-&gt;estimation</div>
+<div class="line"><span class="lineno">  518</span>                   ? <span class="keywordtype">double</span>{element-&gt;estimation-&gt;estimate() / millisecond}</div>
+<div class="line"><span class="lineno">  519</span>                   : 0.);</div>
 <div class="line"><span class="lineno">  520</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
 <div class="line"><span class="lineno">  521</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  522</span>  <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  523</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
-<div class="line"><span class="lineno">  524</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  525</span>  }</div>
-<div class="line"><span class="lineno">  526</span>}</div>
+<div class="line"><span class="lineno">  522</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70">property::jitter</a>:</div>
+<div class="line"><span class="lineno">  523</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  524</span>    g_value_set_double(value,</div>
+<div class="line"><span class="lineno">  525</span>                       element-&gt;estimation</div>
+<div class="line"><span class="lineno">  526</span>                           ? <span class="keywordtype">double</span>{element-&gt;estimation-&gt;jitter() / millisecond}</div>
+<div class="line"><span class="lineno">  527</span>                           : std::sqrt(element-&gt;r));</div>
+<div class="line"><span class="lineno">  528</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  529</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  530</span>  <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  531</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  532</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  533</span>  }</div>
+<div class="line"><span class="lineno">  534</span>}</div>
 <div class="ttc" id="anamespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property_xhtml_a2fa49430b5c3905e243eb3ae38d556cd"><div class="ttname"><a href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a2fa49430b5c3905e243eb3ae38d556cd">anonymous_namespace{kf_1x1x0_pixel.cpp}::property::p</a></div><div class="ttdeci">constexpr guint p</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8cpp_source.xhtml#l00138">kf_1x1x0_pixel.cpp:138</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property_xhtml_a324f32f83f69990975109ddd9706f874"><div class="ttname"><a href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874">anonymous_namespace{kf_1x1x0_pixel.cpp}::property::r</a></div><div class="ttdeci">constexpr guint r</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8cpp_source.xhtml#l00140">kf_1x1x0_pixel.cpp:140</a></div></div>
 <div class="ttc" id="anamespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property_xhtml_a9dba57123008d47e346d7a125e18e749"><div class="ttname"><a href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749">anonymous_namespace{kf_1x1x0_pixel.cpp}::property::q</a></div><div class="ttdeci">constexpr guint q</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8cpp_source.xhtml#l00139">kf_1x1x0_pixel.cpp:139</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00308">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::jitter</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00307">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::variation</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">gst_rtp_delay_trend_get_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00308">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::jitter</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00307">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::variation</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00486">gst_rtp_delay_trend_get_property()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00494">gst_rtp_delay_trend_get_property()</a>.</p>
 <div id="dynsection-10" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary">
 </div>
@@ -675,21 +680,21 @@ Variables</h2></td></tr>
 <p>Provides the type of the element. </p>
 <p>The first call registers the type in the framework: a final class derived from that of the elements, to which it adds nothing. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">344</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  344</span>                                             {</div>
-<div class="line"><span class="lineno">  345</span>  <span class="keyword">static</span> <span class="keyword">const</span> GType type{g_type_register_static_simple(</div>
-<div class="line"><span class="lineno">  346</span>      GST_TYPE_ELEMENT, <span class="stringliteral">&quot;GstRtpDelayTrend&quot;</span>, <span class="keyword">sizeof</span>(GstElementClass),</div>
-<div class="line"><span class="lineno">  347</span>      <a class="code hl_function" href="#a7533ab04d35111338721da48c56f3098">gst_rtp_delay_trend_class_init</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml">GstRtpDelayTrend</a>),</div>
-<div class="line"><span class="lineno">  348</span>      <a class="code hl_function" href="#a2c50ce2474a23da31610c4be9d80faef">gst_rtp_delay_trend_init</a>, G_TYPE_FLAG_FINAL)};</div>
-<div class="line"><span class="lineno">  349</span> </div>
-<div class="line"><span class="lineno">  350</span>  <span class="keywordflow">return</span> type;</div>
-<div class="line"><span class="lineno">  351</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2c50ce2474a23da31610c4be9d80faef"><div class="ttname"><a href="#a2c50ce2474a23da31610c4be9d80faef">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_init</a></div><div class="ttdeci">void gst_rtp_delay_trend_init(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Instantiates the element and its pads.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">kf_1x1x0_packet_delay_variation.cpp:438</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7533ab04d35111338721da48c56f3098"><div class="ttname"><a href="#a7533ab04d35111338721da48c56f3098">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_class_init</a></div><div class="ttdeci">void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the element details: its metadata, pads, and properties.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">kf_1x1x0_packet_delay_variation.cpp:362</a></div></div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">348</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  348</span>                                             {</div>
+<div class="line"><span class="lineno">  349</span>  <span class="keyword">static</span> <span class="keyword">const</span> GType type{g_type_register_static_simple(</div>
+<div class="line"><span class="lineno">  350</span>      GST_TYPE_ELEMENT, <span class="stringliteral">&quot;GstRtpDelayTrend&quot;</span>, <span class="keyword">sizeof</span>(GstElementClass),</div>
+<div class="line"><span class="lineno">  351</span>      <a class="code hl_function" href="#a7533ab04d35111338721da48c56f3098">gst_rtp_delay_trend_class_init</a>, <span class="keyword">sizeof</span>(<a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml">GstRtpDelayTrend</a>),</div>
+<div class="line"><span class="lineno">  352</span>      <a class="code hl_function" href="#a2c50ce2474a23da31610c4be9d80faef">gst_rtp_delay_trend_init</a>, G_TYPE_FLAG_FINAL)};</div>
+<div class="line"><span class="lineno">  353</span> </div>
+<div class="line"><span class="lineno">  354</span>  <span class="keywordflow">return</span> type;</div>
+<div class="line"><span class="lineno">  355</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2c50ce2474a23da31610c4be9d80faef"><div class="ttname"><a href="#a2c50ce2474a23da31610c4be9d80faef">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_init</a></div><div class="ttdeci">void gst_rtp_delay_trend_init(GTypeInstance *instance, gpointer klass)</div><div class="ttdoc">Instantiates the element and its pads, its properties at their default values.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">kf_1x1x0_packet_delay_variation.cpp:443</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7533ab04d35111338721da48c56f3098"><div class="ttname"><a href="#a7533ab04d35111338721da48c56f3098">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_class_init</a></div><div class="ttdeci">void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data)</div><div class="ttdoc">Defines the element details: its metadata, pads, and properties.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">kf_1x1x0_packet_delay_variation.cpp:366</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">gst_rtp_delay_trend_get_type()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">gst_rtp_delay_trend_get_type()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">gst_rtp_delay_trend_get_type()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">gst_rtp_delay_trend_get_type()</a>.</p>
 <div id="dynsection-12" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-12-summary" class="dynsummary">
 </div>
@@ -724,36 +729,39 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Instantiates the element and its pads. </p>
-<p>The pads negotiate as if the element was not there. The framework sets the properties to their default values next. </p>
+<p>Instantiates the element and its pads, its properties at their default values. </p>
+<p>The pads negotiate as if the element was not there. The framework sets the properties which the application gives next, but for a value out of its range, which leaves the default. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">438</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  438</span>                                                                       {</div>
-<div class="line"><span class="lineno">  439</span>  <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(instance)};</div>
-<div class="line"><span class="lineno">  440</span>  std::construct_at(&amp;element-&gt;estimation);</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
-<div class="line"><span class="lineno">  443</span>  GstPad *sink{gst_pad_new_from_template(</div>
-<div class="line"><span class="lineno">  444</span>      gst_element_class_get_pad_template(gstelement_klass, <span class="stringliteral">&quot;sink&quot;</span>), <span class="stringliteral">&quot;sink&quot;</span>)};</div>
-<div class="line"><span class="lineno">  445</span>  gst_pad_set_chain_function(sink, <a class="code hl_function" href="#a61c135b8250f4347b8971b1ffed1819d">gst_rtp_delay_trend_chain</a>);</div>
-<div class="line"><span class="lineno">  446</span>  gst_pad_set_chain_list_function(sink, <a class="code hl_function" href="#a2861c446aef01eb80fc89a23cd770176">gst_rtp_delay_trend_chain_list</a>);</div>
-<div class="line"><span class="lineno">  447</span>  GST_PAD_SET_PROXY_CAPS(sink);</div>
-<div class="line"><span class="lineno">  448</span>  GST_PAD_SET_PROXY_ALLOCATION(sink);</div>
-<div class="line"><span class="lineno">  449</span>  gst_element_add_pad(&amp;element-&gt;element, sink);</div>
-<div class="line"><span class="lineno">  450</span> </div>
-<div class="line"><span class="lineno">  451</span>  element-&gt;source = gst_pad_new_from_template(</div>
-<div class="line"><span class="lineno">  452</span>      gst_element_class_get_pad_template(gstelement_klass, <span class="stringliteral">&quot;src&quot;</span>), <span class="stringliteral">&quot;src&quot;</span>);</div>
-<div class="line"><span class="lineno">  453</span>  gst_pad_set_event_function(element-&gt;source, <a class="code hl_function" href="#a7cff5b5db038957d6711fd885d87627a">gst_rtp_delay_trend_source_event</a>);</div>
-<div class="line"><span class="lineno">  454</span>  GST_PAD_SET_PROXY_CAPS(element-&gt;source);</div>
-<div class="line"><span class="lineno">  455</span>  gst_element_add_pad(&amp;element-&gt;element, element-&gt;source);</div>
-<div class="line"><span class="lineno">  456</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2861c446aef01eb80fc89a23cd770176"><div class="ttname"><a href="#a2861c446aef01eb80fc89a23cd770176">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_chain_list</a></div><div class="ttdeci">auto gst_rtp_delay_trend_chain_list(GstPad *pad, GstObject *parent, GstBufferList *list) -&gt; GstFlowReturn</div><div class="ttdoc">Lets a list of packets through, whole: the sinks of the network send a list faster than its packets o...</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">kf_1x1x0_packet_delay_variation.cpp:555</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a61c135b8250f4347b8971b1ffed1819d"><div class="ttname"><a href="#a61c135b8250f4347b8971b1ffed1819d">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_chain</a></div><div class="ttdeci">auto gst_rtp_delay_trend_chain(GstPad *pad, GstObject *parent, GstBuffer *buffer) -&gt; GstFlowReturn</div><div class="ttdoc">Lets a packet through.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">kf_1x1x0_packet_delay_variation.cpp:546</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7cff5b5db038957d6711fd885d87627a"><div class="ttname"><a href="#a7cff5b5db038957d6711fd885d87627a">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_source_event</a></div><div class="ttdeci">auto gst_rtp_delay_trend_source_event(GstPad *pad, GstObject *parent, GstEvent *event) -&gt; gboolean</div><div class="ttdoc">Estimates the variation of the delay from the feedback of the receiver, and lets every event through.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">kf_1x1x0_packet_delay_variation.cpp:604</a></div></div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">443</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  443</span>                                                                       {</div>
+<div class="line"><span class="lineno">  444</span>  <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(instance)};</div>
+<div class="line"><span class="lineno">  445</span>  std::construct_at(&amp;element-&gt;estimation);</div>
+<div class="line"><span class="lineno">  446</span>  element-&gt;p = <a class="code hl_variable" href="#a8010f79c3e1e769a6550841e709952a6">default_p</a>;</div>
+<div class="line"><span class="lineno">  447</span>  element-&gt;q = <a class="code hl_variable" href="#a48b65535d852190f02ed56aa309298ca">default_q</a>;</div>
+<div class="line"><span class="lineno">  448</span>  element-&gt;r = <a class="code hl_variable" href="#ac1c19901d0ee59bb0b49e76579ba27c3">default_r</a>;</div>
+<div class="line"><span class="lineno">  449</span> </div>
+<div class="line"><span class="lineno">  450</span>  <span class="keyword">auto</span> *gstelement_klass{GST_ELEMENT_CLASS(klass)};</div>
+<div class="line"><span class="lineno">  451</span>  GstPad *sink{gst_pad_new_from_template(</div>
+<div class="line"><span class="lineno">  452</span>      gst_element_class_get_pad_template(gstelement_klass, <span class="stringliteral">&quot;sink&quot;</span>), <span class="stringliteral">&quot;sink&quot;</span>)};</div>
+<div class="line"><span class="lineno">  453</span>  gst_pad_set_chain_function(sink, <a class="code hl_function" href="#a61c135b8250f4347b8971b1ffed1819d">gst_rtp_delay_trend_chain</a>);</div>
+<div class="line"><span class="lineno">  454</span>  gst_pad_set_chain_list_function(sink, <a class="code hl_function" href="#a2861c446aef01eb80fc89a23cd770176">gst_rtp_delay_trend_chain_list</a>);</div>
+<div class="line"><span class="lineno">  455</span>  GST_PAD_SET_PROXY_CAPS(sink);</div>
+<div class="line"><span class="lineno">  456</span>  GST_PAD_SET_PROXY_ALLOCATION(sink);</div>
+<div class="line"><span class="lineno">  457</span>  gst_element_add_pad(&amp;element-&gt;element, sink);</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>  element-&gt;source = gst_pad_new_from_template(</div>
+<div class="line"><span class="lineno">  460</span>      gst_element_class_get_pad_template(gstelement_klass, <span class="stringliteral">&quot;src&quot;</span>), <span class="stringliteral">&quot;src&quot;</span>);</div>
+<div class="line"><span class="lineno">  461</span>  gst_pad_set_event_function(element-&gt;source, <a class="code hl_function" href="#a7cff5b5db038957d6711fd885d87627a">gst_rtp_delay_trend_source_event</a>);</div>
+<div class="line"><span class="lineno">  462</span>  GST_PAD_SET_PROXY_CAPS(element-&gt;source);</div>
+<div class="line"><span class="lineno">  463</span>  gst_element_add_pad(&amp;element-&gt;element, element-&gt;source);</div>
+<div class="line"><span class="lineno">  464</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a2861c446aef01eb80fc89a23cd770176"><div class="ttname"><a href="#a2861c446aef01eb80fc89a23cd770176">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_chain_list</a></div><div class="ttdeci">auto gst_rtp_delay_trend_chain_list(GstPad *pad, GstObject *parent, GstBufferList *list) -&gt; GstFlowReturn</div><div class="ttdoc">Lets a list of packets through, whole: the sinks of the network send a list faster than its packets o...</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">kf_1x1x0_packet_delay_variation.cpp:563</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a61c135b8250f4347b8971b1ffed1819d"><div class="ttname"><a href="#a61c135b8250f4347b8971b1ffed1819d">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_chain</a></div><div class="ttdeci">auto gst_rtp_delay_trend_chain(GstPad *pad, GstObject *parent, GstBuffer *buffer) -&gt; GstFlowReturn</div><div class="ttdoc">Lets a packet through.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">kf_1x1x0_packet_delay_variation.cpp:554</a></div></div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a7cff5b5db038957d6711fd885d87627a"><div class="ttname"><a href="#a7cff5b5db038957d6711fd885d87627a">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_source_event</a></div><div class="ttdeci">auto gst_rtp_delay_trend_source_event(GstPad *pad, GstObject *parent, GstEvent *event) -&gt; gboolean</div><div class="ttdoc">Estimates the variation of the delay from the feedback of the receiver, and lets every event through.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">kf_1x1x0_packet_delay_variation.cpp:612</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00546">gst_rtp_delay_trend_chain()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00555">gst_rtp_delay_trend_chain_list()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">gst_rtp_delay_trend_source_event()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00311">default_p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00312">default_q</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00313">default_r</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00554">gst_rtp_delay_trend_chain()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00563">gst_rtp_delay_trend_chain_list()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">gst_rtp_delay_trend_source_event()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00344">gst_rtp_delay_trend_get_type()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00348">gst_rtp_delay_trend_get_type()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
 <div id="dynsection-14" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-14-summary" class="dynsummary">
 </div>
@@ -786,48 +794,48 @@ Variables</h2></td></tr>
 
 <p>Provides the packets of the feedback which reached the receiver, in the order of their arrival. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00564">564</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  565</span>                               {</div>
-<div class="line"><span class="lineno">  566</span>  <span class="comment">// By its name: GLib deprecates the type of the array of the session.</span></div>
-<div class="line"><span class="lineno">  567</span>  <span class="keyword">const</span> GValue *value{gst_structure_get_value(feedback, <span class="stringliteral">&quot;packets&quot;</span>)};</div>
-<div class="line"><span class="lineno">  568</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *array{</div>
-<div class="line"><span class="lineno">  569</span>      value != <span class="keyword">nullptr</span> and G_VALUE_HOLDS(value, g_type_from_name(<span class="stringliteral">&quot;GValueArray&quot;</span>))</div>
-<div class="line"><span class="lineno">  570</span>          ? <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>GValueArray *<span class="keyword">&gt;</span>(g_value_get_boxed(value))</div>
-<div class="line"><span class="lineno">  571</span>          : nullptr};</div>
-<div class="line"><span class="lineno">  572</span>  <span class="keywordflow">if</span> (array == <span class="keyword">nullptr</span>) {</div>
-<div class="line"><span class="lineno">  573</span>    <span class="keywordflow">return</span> {};</div>
-<div class="line"><span class="lineno">  574</span>  }</div>
-<div class="line"><span class="lineno">  575</span> </div>
-<div class="line"><span class="lineno">  576</span>  std::vector&lt;packet_times&gt; packets;</div>
-<div class="line"><span class="lineno">  577</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> GValue &amp;item : std::span{array-&gt;values, array-&gt;n_values}) {</div>
-<div class="line"><span class="lineno">  578</span>    <span class="comment">// A packet lost has no arrival time.</span></div>
-<div class="line"><span class="lineno">  579</span>    GstClockTime sent{GST_CLOCK_TIME_NONE};</div>
-<div class="line"><span class="lineno">  580</span>    GstClockTime received{GST_CLOCK_TIME_NONE};</div>
-<div class="line"><span class="lineno">  581</span>    <span class="keyword">const</span> GstStructure *times{GST_VALUE_HOLDS_STRUCTURE(&amp;item) != FALSE</div>
-<div class="line"><span class="lineno">  582</span>                                  ? gst_value_get_structure(&amp;item)</div>
-<div class="line"><span class="lineno">  583</span>                                  : nullptr};</div>
-<div class="line"><span class="lineno">  584</span>    <span class="keywordflow">if</span> (times != <span class="keyword">nullptr</span>) {</div>
-<div class="line"><span class="lineno">  585</span>      gst_structure_get_clock_time(times, <span class="stringliteral">&quot;local-ts&quot;</span>, &amp;sent);</div>
-<div class="line"><span class="lineno">  586</span>      gst_structure_get_clock_time(times, <span class="stringliteral">&quot;remote-ts&quot;</span>, &amp;received);</div>
-<div class="line"><span class="lineno">  587</span>    }</div>
-<div class="line"><span class="lineno">  588</span> </div>
-<div class="line"><span class="lineno">  589</span>    <span class="keywordflow">if</span> (GST_CLOCK_TIME_IS_VALID(sent) and GST_CLOCK_TIME_IS_VALID(received)) {</div>
-<div class="line"><span class="lineno">  590</span>      packets.push_back(</div>
-<div class="line"><span class="lineno">  591</span>          {.sent = <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1sender__clock.xhtml">sender_clock</a> + (<span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(sent) * ns),</div>
-<div class="line"><span class="lineno">  592</span>           .received =</div>
-<div class="line"><span class="lineno">  593</span>               <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1receiver__clock.xhtml">receiver_clock</a> + (<span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(received) * ns)});</div>
-<div class="line"><span class="lineno">  594</span>    }</div>
-<div class="line"><span class="lineno">  595</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00572">572</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  573</span>                               {</div>
+<div class="line"><span class="lineno">  574</span>  <span class="comment">// By its name: GLib deprecates the type of the array of the session.</span></div>
+<div class="line"><span class="lineno">  575</span>  <span class="keyword">const</span> GValue *value{gst_structure_get_value(feedback, <span class="stringliteral">&quot;packets&quot;</span>)};</div>
+<div class="line"><span class="lineno">  576</span>  <span class="keyword">const</span> <span class="keyword">auto</span> *array{</div>
+<div class="line"><span class="lineno">  577</span>      value != <span class="keyword">nullptr</span> and G_VALUE_HOLDS(value, g_type_from_name(<span class="stringliteral">&quot;GValueArray&quot;</span>))</div>
+<div class="line"><span class="lineno">  578</span>          ? <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>GValueArray *<span class="keyword">&gt;</span>(g_value_get_boxed(value))</div>
+<div class="line"><span class="lineno">  579</span>          : nullptr};</div>
+<div class="line"><span class="lineno">  580</span>  <span class="keywordflow">if</span> (array == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  581</span>    <span class="keywordflow">return</span> {};</div>
+<div class="line"><span class="lineno">  582</span>  }</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>  std::vector&lt;packet_times&gt; packets;</div>
+<div class="line"><span class="lineno">  585</span>  <span class="keywordflow">for</span> (<span class="keyword">const</span> GValue &amp;item : std::span{array-&gt;values, array-&gt;n_values}) {</div>
+<div class="line"><span class="lineno">  586</span>    <span class="comment">// A packet lost has no arrival time.</span></div>
+<div class="line"><span class="lineno">  587</span>    GstClockTime sent{GST_CLOCK_TIME_NONE};</div>
+<div class="line"><span class="lineno">  588</span>    GstClockTime received{GST_CLOCK_TIME_NONE};</div>
+<div class="line"><span class="lineno">  589</span>    <span class="keyword">const</span> GstStructure *times{GST_VALUE_HOLDS_STRUCTURE(&amp;item) != FALSE</div>
+<div class="line"><span class="lineno">  590</span>                                  ? gst_value_get_structure(&amp;item)</div>
+<div class="line"><span class="lineno">  591</span>                                  : nullptr};</div>
+<div class="line"><span class="lineno">  592</span>    <span class="keywordflow">if</span> (times != <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  593</span>      gst_structure_get_clock_time(times, <span class="stringliteral">&quot;local-ts&quot;</span>, &amp;sent);</div>
+<div class="line"><span class="lineno">  594</span>      gst_structure_get_clock_time(times, <span class="stringliteral">&quot;remote-ts&quot;</span>, &amp;received);</div>
+<div class="line"><span class="lineno">  595</span>    }</div>
 <div class="line"><span class="lineno">  596</span> </div>
-<div class="line"><span class="lineno">  597</span>  std::ranges::stable_sort(packets, {}, &amp;<a class="code hl_variable" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml#ae5600f3db0c8728ea73c6eb7212ff26d">packet_times::received</a>);</div>
-<div class="line"><span class="lineno">  598</span> </div>
-<div class="line"><span class="lineno">  599</span>  <span class="keywordflow">return</span> packets;</div>
-<div class="line"><span class="lineno">  600</span>}</div>
+<div class="line"><span class="lineno">  597</span>    <span class="keywordflow">if</span> (GST_CLOCK_TIME_IS_VALID(sent) and GST_CLOCK_TIME_IS_VALID(received)) {</div>
+<div class="line"><span class="lineno">  598</span>      packets.push_back(</div>
+<div class="line"><span class="lineno">  599</span>          {.sent = <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1sender__clock.xhtml">sender_clock</a> + (<span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(sent) * ns),</div>
+<div class="line"><span class="lineno">  600</span>           .received =</div>
+<div class="line"><span class="lineno">  601</span>               <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1receiver__clock.xhtml">receiver_clock</a> + (<span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(received) * ns)});</div>
+<div class="line"><span class="lineno">  602</span>    }</div>
+<div class="line"><span class="lineno">  603</span>  }</div>
+<div class="line"><span class="lineno">  604</span> </div>
+<div class="line"><span class="lineno">  605</span>  std::ranges::stable_sort(packets, {}, &amp;<a class="code hl_variable" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml#ae5600f3db0c8728ea73c6eb7212ff26d">packet_times::received</a>);</div>
+<div class="line"><span class="lineno">  606</span> </div>
+<div class="line"><span class="lineno">  607</span>  <span class="keywordflow">return</span> packets;</div>
+<div class="line"><span class="lineno">  608</span>}</div>
 <div class="ttc" id="astructfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times_xhtml_ae5600f3db0c8728ea73c6eb7212ff26d"><div class="ttname"><a href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml#ae5600f3db0c8728ea73c6eb7212ff26d">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times::received</a></div><div class="ttdeci">arrival received</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00104">kf_1x1x0_packet_delay_variation.cpp:104</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00564">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00104">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times::received</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00572">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00104">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times::received</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00564">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">gst_rtp_delay_trend_source_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00572">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">gst_rtp_delay_trend_source_event()</a>.</p>
 <div id="dynsection-16" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-16-summary" class="dynsummary">
 </div>
@@ -874,35 +882,35 @@ Variables</h2></td></tr>
 
 <p>Update the element instance data on property change. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">459</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  460</span>                                                                              {</div>
-<div class="line"><span class="lineno">  461</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>  <span class="keywordflow">switch</span> (<span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
-<div class="line"><span class="lineno">  464</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a2fa49430b5c3905e243eb3ae38d556cd">property::p</a>:</div>
-<div class="line"><span class="lineno">  465</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  466</span>    element-&gt;p = g_value_get_double(value);</div>
-<div class="line"><span class="lineno">  467</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  468</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  469</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749">property::q</a>:</div>
-<div class="line"><span class="lineno">  470</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  471</span>    element-&gt;q = g_value_get_double(value);</div>
-<div class="line"><span class="lineno">  472</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  473</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  474</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874">property::r</a>:</div>
-<div class="line"><span class="lineno">  475</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  476</span>    element-&gt;r = g_value_get_double(value);</div>
-<div class="line"><span class="lineno">  477</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
-<div class="line"><span class="lineno">  478</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  479</span>  <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  480</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">467</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  468</span>                                                                              {</div>
+<div class="line"><span class="lineno">  469</span>  <span class="keyword">static_cast&lt;</span><span class="keywordtype">void</span><span class="keyword">&gt;</span>(pspec);</div>
+<div class="line"><span class="lineno">  470</span> </div>
+<div class="line"><span class="lineno">  471</span>  <span class="keywordflow">switch</span> (<span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(<span class="keywordtype">object</span>)}; prop_id) {</div>
+<div class="line"><span class="lineno">  472</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a2fa49430b5c3905e243eb3ae38d556cd">property::p</a>:</div>
+<div class="line"><span class="lineno">  473</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  474</span>    element-&gt;p = g_value_get_double(value);</div>
+<div class="line"><span class="lineno">  475</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  476</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  477</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a9dba57123008d47e346d7a125e18e749">property::q</a>:</div>
+<div class="line"><span class="lineno">  478</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  479</span>    element-&gt;q = g_value_get_double(value);</div>
+<div class="line"><span class="lineno">  480</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
 <div class="line"><span class="lineno">  481</span>    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  482</span>  }</div>
-<div class="line"><span class="lineno">  483</span>}</div>
+<div class="line"><span class="lineno">  482</span>  <span class="keywordflow">case</span> <a class="code hl_variable" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03_1_1property.xhtml#a324f32f83f69990975109ddd9706f874">property::r</a>:</div>
+<div class="line"><span class="lineno">  483</span>    GST_OBJECT_LOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  484</span>    element-&gt;r = g_value_get_double(value);</div>
+<div class="line"><span class="lineno">  485</span>    GST_OBJECT_UNLOCK(<span class="keywordtype">object</span>);</div>
+<div class="line"><span class="lineno">  486</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  487</span>  <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  488</span>    G_OBJECT_WARN_INVALID_PROPERTY_ID(<span class="keywordtype">object</span>, prop_id, pspec);</div>
+<div class="line"><span class="lineno">  489</span>    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  490</span>  }</div>
+<div class="line"><span class="lineno">  491</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">gst_rtp_delay_trend_set_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">gst_rtp_delay_trend_set_property()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00304">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::p</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00305">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::q</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00306">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::property::r</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00459">gst_rtp_delay_trend_set_property()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00467">gst_rtp_delay_trend_set_property()</a>.</p>
 <div id="dynsection-18" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-18-summary" class="dynsummary">
 </div>
@@ -944,44 +952,44 @@ Variables</h2></td></tr>
 
 <p>Estimates the variation of the delay from the feedback of the receiver, and lets every event through. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">604</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  605</span>                                                                   {</div>
-<div class="line"><span class="lineno">  606</span>  <span class="keywordflow">if</span> (gst_event_has_name(event, <span class="stringliteral">&quot;RTPTWCCPackets&quot;</span>) != FALSE) {</div>
-<div class="line"><span class="lineno">  607</span>    <span class="keyword">const</span> <span class="keyword">auto</span> packets{</div>
-<div class="line"><span class="lineno">  608</span>        <a class="code hl_function" href="#a6d631d53e90bee1fc9c7f7d74e8be267">gst_rtp_delay_trend_received</a>(gst_event_get_structure(event))};</div>
-<div class="line"><span class="lineno">  609</span>    <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)};</div>
-<div class="line"><span class="lineno">  610</span>    <span class="keywordtype">bool</span> updated{<span class="keyword">false</span>};</div>
-<div class="line"><span class="lineno">  611</span> </div>
-<div class="line"><span class="lineno">  612</span>    GST_OBJECT_LOCK(element);</div>
-<div class="line"><span class="lineno">  613</span>    <span class="keywordflow">if</span> (not element-&gt;estimation) {</div>
-<div class="line"><span class="lineno">  614</span>      <span class="keyword">constexpr</span> <span class="keyword">auto</span> square{pow&lt;2&gt;(<a class="code hl_variable" href="namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc">delay_variation</a>[ms])};</div>
-<div class="line"><span class="lineno">  615</span>      element-&gt;estimation.emplace(<a class="code hl_typedef" href="namespacefcarouge.xhtml#a965c8f44a66c6a9c2a56e853864c74c9">delay_variation_filter</a>{</div>
-<div class="line"><span class="lineno">  616</span>          state{0. * <a class="code hl_variable" href="namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc">delay_variation</a>[ms]}, output&lt;variation&gt;,</div>
-<div class="line"><span class="lineno">  617</span>          estimate_uncertainty{element-&gt;p * square},</div>
-<div class="line"><span class="lineno">  618</span>          process_uncertainty{element-&gt;q * square},</div>
-<div class="line"><span class="lineno">  619</span>          output_uncertainty{element-&gt;r * square}});</div>
-<div class="line"><span class="lineno">  620</span>    }</div>
-<div class="line"><span class="lineno">  621</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml">packet_times</a> &amp;next : packets) {</div>
-<div class="line"><span class="lineno">  622</span>      updated = (*element-&gt;estimation)(next) or updated;</div>
-<div class="line"><span class="lineno">  623</span>    }</div>
-<div class="line"><span class="lineno">  624</span>    GST_OBJECT_UNLOCK(element);</div>
-<div class="line"><span class="lineno">  625</span> </div>
-<div class="line"><span class="lineno">  626</span>    <span class="keywordflow">if</span> (updated) {</div>
-<div class="line"><span class="lineno">  627</span>      g_object_notify(&amp;parent-&gt;object, <span class="stringliteral">&quot;variation&quot;</span>);</div>
-<div class="line"><span class="lineno">  628</span>      g_object_notify(&amp;parent-&gt;object, <span class="stringliteral">&quot;jitter&quot;</span>);</div>
-<div class="line"><span class="lineno">  629</span>    }</div>
-<div class="line"><span class="lineno">  630</span>  }</div>
-<div class="line"><span class="lineno">  631</span> </div>
-<div class="line"><span class="lineno">  632</span>  <span class="keywordflow">return</span> gst_pad_event_default(pad, parent, event);</div>
-<div class="line"><span class="lineno">  633</span>}</div>
-<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a6d631d53e90bee1fc9c7f7d74e8be267"><div class="ttname"><a href="#a6d631d53e90bee1fc9c7f7d74e8be267">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_received</a></div><div class="ttdeci">auto gst_rtp_delay_trend_received(const GstStructure *feedback) -&gt; std::vector&lt; packet_times &gt;</div><div class="ttdoc">Provides the packets of the feedback which reached the receiver, in the order of their arrival.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00564">kf_1x1x0_packet_delay_variation.cpp:564</a></div></div>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">612</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  613</span>                                                                   {</div>
+<div class="line"><span class="lineno">  614</span>  <span class="keywordflow">if</span> (gst_event_has_name(event, <span class="stringliteral">&quot;RTPTWCCPackets&quot;</span>) != FALSE) {</div>
+<div class="line"><span class="lineno">  615</span>    <span class="keyword">const</span> <span class="keyword">auto</span> packets{</div>
+<div class="line"><span class="lineno">  616</span>        <a class="code hl_function" href="#a6d631d53e90bee1fc9c7f7d74e8be267">gst_rtp_delay_trend_received</a>(gst_event_get_structure(event))};</div>
+<div class="line"><span class="lineno">  617</span>    <span class="keyword">auto</span> *element{<a class="code hl_function" href="#a01ae4c54ef7a64173f17b2414613d73a">gst_rtp_delay_trend_cast</a>(parent)};</div>
+<div class="line"><span class="lineno">  618</span>    <span class="keywordtype">bool</span> updated{<span class="keyword">false</span>};</div>
+<div class="line"><span class="lineno">  619</span> </div>
+<div class="line"><span class="lineno">  620</span>    GST_OBJECT_LOCK(element);</div>
+<div class="line"><span class="lineno">  621</span>    <span class="keywordflow">if</span> (not element-&gt;estimation) {</div>
+<div class="line"><span class="lineno">  622</span>      <span class="keyword">constexpr</span> <span class="keyword">auto</span> square{pow&lt;2&gt;(<a class="code hl_variable" href="namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc">delay_variation</a>[ms])};</div>
+<div class="line"><span class="lineno">  623</span>      element-&gt;estimation.emplace(<a class="code hl_typedef" href="namespacefcarouge.xhtml#a965c8f44a66c6a9c2a56e853864c74c9">delay_variation_filter</a>{</div>
+<div class="line"><span class="lineno">  624</span>          state{0. * <a class="code hl_variable" href="namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc">delay_variation</a>[ms]}, output&lt;variation&gt;,</div>
+<div class="line"><span class="lineno">  625</span>          estimate_uncertainty{element-&gt;p * square},</div>
+<div class="line"><span class="lineno">  626</span>          process_uncertainty{element-&gt;q * square},</div>
+<div class="line"><span class="lineno">  627</span>          output_uncertainty{element-&gt;r * square}});</div>
+<div class="line"><span class="lineno">  628</span>    }</div>
+<div class="line"><span class="lineno">  629</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml">packet_times</a> &amp;next : packets) {</div>
+<div class="line"><span class="lineno">  630</span>      updated = (*element-&gt;estimation)(next) or updated;</div>
+<div class="line"><span class="lineno">  631</span>    }</div>
+<div class="line"><span class="lineno">  632</span>    GST_OBJECT_UNLOCK(element);</div>
+<div class="line"><span class="lineno">  633</span> </div>
+<div class="line"><span class="lineno">  634</span>    <span class="keywordflow">if</span> (updated) {</div>
+<div class="line"><span class="lineno">  635</span>      g_object_notify(&amp;parent-&gt;object, <span class="stringliteral">&quot;variation&quot;</span>);</div>
+<div class="line"><span class="lineno">  636</span>      g_object_notify(&amp;parent-&gt;object, <span class="stringliteral">&quot;jitter&quot;</span>);</div>
+<div class="line"><span class="lineno">  637</span>    }</div>
+<div class="line"><span class="lineno">  638</span>  }</div>
+<div class="line"><span class="lineno">  639</span> </div>
+<div class="line"><span class="lineno">  640</span>  <span class="keywordflow">return</span> gst_pad_event_default(pad, parent, event);</div>
+<div class="line"><span class="lineno">  641</span>}</div>
+<div class="ttc" id="anamespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_xhtml_a6d631d53e90bee1fc9c7f7d74e8be267"><div class="ttname"><a href="#a6d631d53e90bee1fc9c7f7d74e8be267">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::gst_rtp_delay_trend_received</a></div><div class="ttdeci">auto gst_rtp_delay_trend_received(const GstStructure *feedback) -&gt; std::vector&lt; packet_times &gt;</div><div class="ttdoc">Provides the packets of the feedback which reached the receiver, in the order of their arrival.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00572">kf_1x1x0_packet_delay_variation.cpp:572</a></div></div>
 <div class="ttc" id="anamespacefcarouge_xhtml_a74ea87d7ea05493cbf4b47e85ee428dc"><div class="ttname"><a href="namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc">fcarouge::delay_variation</a></div><div class="ttdeci">fcarouge::delay_variation delay_variation</div></div>
 <div class="ttc" id="anamespacefcarouge_xhtml_a965c8f44a66c6a9c2a56e853864c74c9"><div class="ttname"><a href="namespacefcarouge.xhtml#a965c8f44a66c6a9c2a56e853864c74c9">fcarouge::delay_variation_filter</a></div><div class="ttdeci">decltype(kalman{state{variation{}}, output&lt; variation &gt;, estimate_uncertainty{variation_variance{}}, process_uncertainty{variation_variance{}}, output_uncertainty{variation_variance{}}}) delay_variation_filter</div><div class="ttdoc">The filter detecting the congestion of a network from the variation of its delay.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00109">kf_1x1x0_packet_delay_variation.hpp:109</a></div></div>
 <div class="ttc" id="astructfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times_xhtml"><div class="ttname"><a href="structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times</a></div><div class="ttdoc">The times of a packet: when it left the sender, and when it reached the receiver.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00102">kf_1x1x0_packet_delay_variation.cpp:102</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00356">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00564">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">gst_rtp_delay_trend_source_event()</a>.</p>
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00360">gst_rtp_delay_trend_cast()</a>, <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00572">gst_rtp_delay_trend_received()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">gst_rtp_delay_trend_source_event()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00438">gst_rtp_delay_trend_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00604">gst_rtp_delay_trend_source_event()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00612">gst_rtp_delay_trend_source_event()</a>.</p>
 <div id="dynsection-20" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-20-summary" class="dynsummary">
 </div>
@@ -1018,9 +1026,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">320</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00324">324</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
 
 </div>
 </div>
@@ -1044,9 +1052,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">321</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00325">325</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
 
 </div>
 </div>
@@ -1070,9 +1078,87 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00315">315</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00319">319</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
+
+</div>
+</div>
+<a id="a8010f79c3e1e769a6550841e709952a6" name="a8010f79c3e1e769a6550841e709952a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8010f79c3e1e769a6550841e709952a6">&#9670;&#160;</a></span>default_p</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_p {0.1}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00311">311</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
+
+</div>
+</div>
+<a id="a48b65535d852190f02ed56aa309298ca" name="a48b65535d852190f02ed56aa309298ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48b65535d852190f02ed56aa309298ca">&#9670;&#160;</a></span>default_q</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_q {0.001}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00312">312</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
+
+</div>
+</div>
+<a id="ac1c19901d0ee59bb0b49e76579ba27c3" name="ac1c19901d0ee59bb0b49e76579ba27c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1c19901d0ee59bb0b49e76579ba27c3">&#9670;&#160;</a></span>default_r</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::default_r {1.}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00313">313</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00443">gst_rtp_delay_trend_init()</a>.</p>
 
 </div>
 </div>
@@ -1099,9 +1185,9 @@ Variables</h2></td></tr>
 <div class="line">    <span class="stringliteral">&quot;Estimates whether the delay of a network grows, an early sign of its &quot;</span></div>
 <div class="line">    <span class="stringliteral">&quot;congestion, from the feedback of the receiver of an RTP stream.&quot;</span>}</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00317">317</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00321">321</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
 
 </div>
 </div>
@@ -1125,9 +1211,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00316">316</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00320">320</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00362">gst_rtp_delay_trend_class_init()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00366">gst_rtp_delay_trend_class_init()</a>.</p>
 
 </div>
 </div>
@@ -1153,7 +1239,7 @@ Variables</h2></td></tr>
 
 <p>The unit of the results, which the properties give as numbers. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00312">312</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00316">316</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
 </div>
 </div>
@@ -1177,7 +1263,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00314">314</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00318">318</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
 
 </div>
 </div>

@@ -1,5 +1,5 @@
 <map id="anonymous_namespace{kf_1x1x0_pixel::cpp}::gst_kalman_init" name="anonymous_namespace{kf_1x1x0_pixel::cpp}::gst_kalman_init">
-<area shape="rect" id="Node000001" title="Instantiates the element." alt="" coords="5,343,185,404"/>
+<area shape="rect" id="Node000001" title="Instantiates the element, its properties at their default values." alt="" coords="5,343,185,404"/>
 <area shape="poly" id="edge28_Node000001_Node000001" title=" " alt="" coords="50,342,51,332,60,324,74,318,95,316,119,319,135,327,130,329,117,324,95,321,75,323,63,328,56,334,55,343"/>
 <area shape="rect" id="Node000002" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a47b6774d43c0595cf265152574bede54" title="Provides the element of an instance." alt="" coords="233,303,412,364"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,355,219,350,215,354,186,360"/>

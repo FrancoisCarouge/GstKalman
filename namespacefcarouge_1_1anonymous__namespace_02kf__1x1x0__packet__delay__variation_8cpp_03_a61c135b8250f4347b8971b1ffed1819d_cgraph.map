@@ -9,7 +9,7 @@
 <area shape="poly" id="edge15_Node000003_Node000003" title=" " alt="" coords="620,178,625,169,635,160,650,155,671,153,696,156,714,166,708,167,694,161,671,159,651,160,637,165,629,172,624,181"/>
 <area shape="rect" id="Node000004" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7533ab04d35111338721da48c56f3098" title="Defines the element details: its metadata, pads, and properties." alt="" coords="831,176,1029,272"/>
 <area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="769,224,818,225,813,226,770,229"/>
-<area shape="rect" id="Node000008" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" title="Instantiates the element and its pads." alt="" coords="817,426,1043,504"/>
+<area shape="rect" id="Node000008" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" title="Instantiates the element and its pads, its properties at their default values." alt="" coords="817,426,1043,504"/>
 <area shape="poly" id="edge16_Node000003_Node000008" title=" " alt="" coords="725,273,878,415,872,415,723,278"/>
 <area shape="poly" id="edge8_Node000004_Node000004" title=" " alt="" coords="880,174,884,165,894,156,910,151,930,149,955,152,973,163,968,163,954,157,930,155,911,156,897,161,888,168,884,177"/>
 <area shape="rect" id="Node000005" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a3cb48f2a1926025f742d6335d7c29a78" title="Forgets the network when the stream stops, as the next one starts anew." alt="" coords="1091,29,1288,125"/>

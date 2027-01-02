@@ -270,7 +270,7 @@
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" target="_top" xlink:title="Instantiates the element.">
+<g id="a_Node000005"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" target="_top" xlink:title="Instantiates the element, its properties at their default values.">
 <polygon fill="white" stroke="#666666" points="827.75,-201.09 693.25,-201.09 693.25,-154.84 827.75,-154.84 827.75,-201.09"/>
 <text xml:space="preserve" text-anchor="start" x="701.25" y="-187.59" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
 <text xml:space="preserve" text-anchor="start" x="701.25" y="-174.84" font-family="Helvetica,sans-Serif" font-size="10.00">{kf_1x1x0_pixel::cpp}</text>

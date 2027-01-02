@@ -15,7 +15,7 @@
 <area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="288,378,201,452,152,487,149,483,198,447,291,374"/>
 <area shape="rect" id="Node000006" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a3d02042b7d2cb31780a70aa8aaa90aa2" title="Provides the element instance data on property request." alt="" coords="5,595,200,656"/>
 <area shape="poly" id="edge9_Node000004_Node000006" title=" " alt="" coords="318,378,271,468,238,516,202,561,159,596,156,592,198,557,234,513,266,465,314,381"/>
-<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" title="Instantiates the element." alt="" coords="13,248,192,310"/>
+<area shape="rect" id="Node000007" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" title="Instantiates the element, its properties at their default values." alt="" coords="13,248,192,310"/>
 <area shape="poly" id="edge12_Node000004_Node000007" title=" " alt="" coords="230,311,194,303,192,298,235,309"/>
 <area shape="rect" id="Node000008" href="$namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#afb214125e5249553f1caa4304899b63c" title="Update the element instance data on property change." alt="" coords="6,29,199,91"/>
 <area shape="poly" id="edge15_Node000004_Node000008" title=" " alt="" coords="317,289,298,247,271,198,238,148,198,105,185,94,184,89,201,101,242,145,276,195,302,245,322,290"/>

@@ -19,6 +19,7 @@ var dir_1f67f02701cfb7f5b14ab886b54c0ae3 =
     [ "properties.cpp", "kf__1x1x0__pixel_2properties_8cpp.xhtml", null ],
     [ "race.cpp", "kf__1x1x0__pixel_2race_8cpp.xhtml", null ],
     [ "rate.cpp", "rate_8cpp.xhtml", "rate_8cpp" ],
+    [ "refused.cpp", "kf__1x1x0__pixel_2refused_8cpp.xhtml", null ],
     [ "resolution.cpp", "resolution_8cpp.xhtml", "resolution_8cpp" ],
     [ "restart.cpp", "kf__1x1x0__pixel_2restart_8cpp.xhtml", null ],
     [ "rotation.cpp", "rotation_8cpp.xhtml", "rotation_8cpp" ],

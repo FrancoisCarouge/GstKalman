@@ -9,7 +9,7 @@
 <area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="721,401,707,396,682,393,661,395,646,400,638,406,635,416,630,413,633,403,643,395,660,390,682,388,708,391,727,401"/>
 <area shape="rect" id="Node000004" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a61c135b8250f4347b8971b1ffed1819d" title="Lets a packet through." alt="" coords="279,414,518,493"/>
 <area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="548,455,519,456,518,451,553,453"/>
-<area shape="rect" id="Node000005" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" title="Instantiates the element and its pads." alt="" coords="5,228,231,306"/>
+<area shape="rect" id="Node000005" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" title="Instantiates the element and its pads, its properties at their default values." alt="" coords="5,228,231,306"/>
 <area shape="poly" id="edge19_Node000003_Node000005" title=" " alt="" coords="589,408,517,380,451,362,398,354,345,346,278,330,219,310,217,305,279,325,346,340,399,348,452,357,519,375,594,407"/>
 <area shape="rect" id="Node000006" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2861c446aef01eb80fc89a23cd770176" title="Lets a list of packets through, whole: the sinks of the network send a list faster than its packets o..." alt="" coords="300,75,497,171"/>
 <area shape="poly" id="edge10_Node000003_Node000006" title=" " alt="" coords="656,400,633,351,602,294,562,237,516,185,498,170,497,164,520,181,567,233,606,291,638,349,662,401"/>
