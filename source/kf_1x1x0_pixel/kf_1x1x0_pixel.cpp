@@ -98,7 +98,7 @@ using variance_rate =
 //!
 //! @note The framework allocates the element as zeroed memory, without calling
 //! its constructor nor its destructor: `gst_kalman_init` and
-//! `gst_kalman_finalize` do so for the filters, and the framework sets the
+//! `gst_kalman_finalize` do so for the filters, and the former sets the
 //! properties to their default values. The application sets the properties
 //! while the stream runs: the object's lock guards them.
 struct GstKalman {
@@ -139,6 +139,10 @@ constexpr guint p{1};
 constexpr guint q{2};
 constexpr guint r{3};
 } // namespace property
+
+constexpr float default_p{1.F};
+constexpr float default_q{0.F};
+constexpr float default_r{1.F};
 
 constexpr const gchar *name{"kalman"};
 constexpr const gchar *classification{"Filter/Effect/Video"};
@@ -203,23 +207,22 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
 
   constexpr GParamFlags described_readwrite{
       static_cast<GParamFlags>(static_cast<unsigned>(G_PARAM_READWRITE) |
-                               static_cast<unsigned>(G_PARAM_CONSTRUCT) |
                                static_cast<unsigned>(G_PARAM_STATIC_STRINGS))};
   constexpr auto max_float{std::numeric_limits<float>::max()};
   g_object_class_install_property(
       object_klass, property::p,
       g_param_spec_float("p", "P", "Initialize estimate uncertainty.", 0.,
-                         max_float, 1., described_readwrite));
+                         max_float, default_p, described_readwrite));
   g_object_class_install_property(
       object_klass, property::q,
       g_param_spec_float("q", "Q",
                          "Initialize process uncertainty: the variance of the "
                          "change of a pixel in one second.",
-                         0., max_float, 0., described_readwrite));
+                         0., max_float, default_q, described_readwrite));
   g_object_class_install_property(
       object_klass, property::r,
       g_param_spec_float("r", "R", "Initialize output uncertainty.", 0.,
-                         max_float, 1., described_readwrite));
+                         max_float, default_r, described_readwrite));
 
   auto *gstelement_klass{GST_ELEMENT_CLASS(klass)};
   gst_element_class_set_static_metadata(gstelement_klass, long_name,
@@ -304,13 +307,18 @@ void gst_kalman_get_property(GObject *object, guint prop_id, GValue *value,
   }
 }
 
-//! @brief Instantiates the element.
+//! @brief Instantiates the element, its properties at their default values.
 //!
-//! @details The framework sets the properties to their default values next.
+//! @details The framework sets those which the application gives next, but for
+//! a value out of its range, which leaves the default.
 void gst_kalman_init(GTypeInstance *instance, gpointer klass) {
   static_cast<void>(klass);
 
-  std::construct_at(&gst_kalman_cast(instance)->filters);
+  auto *element{gst_kalman_cast(instance)};
+  std::construct_at(&element->filters);
+  element->p = default_p;
+  element->q = default_q;
+  element->r = default_r;
 }
 
 //! @brief Destroys the element.

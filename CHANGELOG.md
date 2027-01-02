@@ -45,3 +45,4 @@ No version is released yet. These are the changes since the development of 2022 
 - `kalman` filters the whole picture when its width is not a multiple of four, as that of a 1918x1080 video: it took the padding of the rows for pixels, and left out the end of the picture.
 - `kalman` counts the pixels of the frames larger than 46340x46340, rather than overflow.
 - An application can set and read the properties of `kalman` from another thread while the stream runs, without a data race.
+- `kalman` created with a value out of the range of a property, such as `r=-1` in a `gst-launch-1.0` pipeline, keeps its default, rather than 0.

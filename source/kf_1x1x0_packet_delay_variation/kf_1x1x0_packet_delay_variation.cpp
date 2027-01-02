@@ -308,6 +308,10 @@ constexpr guint variation{4};
 constexpr guint jitter{5};
 } // namespace property
 
+constexpr double default_p{0.1};
+constexpr double default_q{0.001};
+constexpr double default_r{1.};
+
 //! @brief The unit of the results, which the properties give as numbers.
 constexpr variation millisecond{1. * delay_variation[ms]};
 
@@ -368,7 +372,6 @@ void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data) {
 
   constexpr GParamFlags described_readwrite{
       static_cast<GParamFlags>(static_cast<unsigned>(G_PARAM_READWRITE) |
-                               static_cast<unsigned>(G_PARAM_CONSTRUCT) |
                                static_cast<unsigned>(G_PARAM_STATIC_STRINGS))};
   constexpr GParamFlags described_readable{
       static_cast<GParamFlags>(static_cast<unsigned>(G_PARAM_READABLE) |
@@ -379,20 +382,20 @@ void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data) {
       g_param_spec_double("p", "P",
                           "Initialize estimate uncertainty: the variance of "
                           "the variation at first, in ms^2.",
-                          0., max_double, 0.1, described_readwrite));
+                          0., max_double, default_p, described_readwrite));
   g_object_class_install_property(
       object_klass, property::q,
       g_param_spec_double("q", "Q",
                           "Initialize process uncertainty: the variance of the "
                           "change of the variation from one group of packets "
                           "to the next, in ms^2.",
-                          0., max_double, 0.001, described_readwrite));
+                          0., max_double, default_q, described_readwrite));
   g_object_class_install_property(
       object_klass, property::r,
       g_param_spec_double("r", "R",
                           "Initialize output uncertainty: the variance of the "
                           "jitter until the filter learns it, in ms^2.",
-                          0., max_double, 1., described_readwrite));
+                          0., max_double, default_r, described_readwrite));
   g_object_class_install_property(
       object_klass, property::variation,
       g_param_spec_double("variation", "Variation",
@@ -431,13 +434,18 @@ void gst_rtp_delay_trend_class_init(gpointer klass, gpointer data) {
       gstelement_klass, gst_static_pad_template_get(&source_template));
 }
 
-//! @brief Instantiates the element and its pads.
+//! @brief Instantiates the element and its pads, its properties at their
+//! default values.
 //!
 //! @details The pads negotiate as if the element was not there. The framework
-//! sets the properties to their default values next.
+//! sets the properties which the application gives next, but for a value out of
+//! its range, which leaves the default.
 void gst_rtp_delay_trend_init(GTypeInstance *instance, gpointer klass) {
   auto *element{gst_rtp_delay_trend_cast(instance)};
   std::construct_at(&element->estimation);
+  element->p = default_p;
+  element->q = default_q;
+  element->r = default_r;
 
   auto *gstelement_klass{GST_ELEMENT_CLASS(klass)};
   GstPad *sink{gst_pad_new_from_template(
