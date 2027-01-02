@@ -17,6 +17,7 @@ No version is released yet. These are the changes since the development of 2022 
 ### Changed
 
 - The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.
+- The `r` property of `kalman` is 1/12 at least, the variance of the rounding of a pixel to a level. `r=0`, which turned the video black, is now refused.
 - `kalman` accepts only the formats which it filters properly: `GRAY8`, `I420`, `YV12`, `NV12`, `NV21`, `Y42B`, `Y444`, and the RGB formats above. It accepted every raw format, and damaged the picture of the others: they now need a `videoconvert` before it.
 - The GStreamer Kalman Filter Video Plugin is now the GStreamer Kalman Filters Plugin: not all of its elements filter video.
 - `gst-inspect-1.0` describes the `kalman` element by what it does, no longer as a plugin.
