@@ -1,5 +1,0 @@
-<map id="fcarouge::packet_delay_variation::delay_variation" name="fcarouge::packet_delay_variation::delay_variation">
-<area shape="rect" id="Node000001" title="The variation of the delay between two groups of packets: the time between their arrivals,..." alt="" coords="5,177,190,266"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="19,5,176,129"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,141,100,178,95,176,96,146"/>
-</map>

@@ -122,8 +122,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacefcaro
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
+<tr class="memitem:anonymous_5Fnamespace_7Bkf_5F1x1x0_5Fpacket_5Fdelay_5Fvariation_2Ecpp_7D" id="r_anonymous_5Fnamespace_7Bkf_5F1x1x0_5Fpacket_5Fdelay_5Fvariation_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml">anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}</a></td></tr>
 <tr class="memitem:kalman_5Ffilter" id="r_kalman_5Ffilter"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1kalman__filter.xhtml">kalman_filter</a></td></tr>
-<tr class="memitem:packet_5Fdelay_5Fvariation" id="r_packet_5Fdelay_5Fvariation"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1packet__delay__variation.xhtml">packet_delay_variation</a></td></tr>
 <tr class="memitem:sample" id="r_sample"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1sample.xhtml">sample</a></td></tr>
 <tr class="memdesc:namespacefcarouge_1_1sample"><td class="mdescLeft">&#160;</td><td class="mdescRight">Examples, tutorials, demonstrators of the library. <br /></td></tr>
 <tr class="memitem:test" id="r_test"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefcarouge_1_1test.xhtml">test</a></td></tr>
@@ -131,6 +131,8 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:delay_5Fvariation" id="r_delay_5Fvariation"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variation of the delay between two groups of packets: the time between their arrivals, less the time between their departures.  <a href="structfcarouge_1_1delay__variation.xhtml#details">More...</a><br /></td></tr>
 <tr class="memitem:element_5Fcaster_3C_20To_20_26_2C_20From_20_26_20_3E" id="r_element_5Fcaster_3C_20To_20_26_2C_20From_20_26_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_01_6_00_01_from_01_6_01_4.xhtml">element_caster&lt; To &amp;, From &amp; &gt;</a></td></tr>
 <tr class="memitem:element_5Fcaster_3C_20To_2C_20From_20_3E" id="r_element_5Fcaster_3C_20To_2C_20From_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_00_01_from_01_4.xhtml">element_caster&lt; To, From &gt;</a></td></tr>
 <tr class="memitem:element_5Fcaster_3C_20To_2C_20Magnitude_20_3E" id="r_element_5Fcaster_3C_20To_2C_20Magnitude_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1element__caster_3_01_to_00_01_magnitude_01_4.xhtml">element_caster&lt; To, Magnitude &gt;</a></td></tr>
@@ -148,6 +150,10 @@ Concepts</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a40fa06d8c18fc7da531dab9d85dd53ca" id="r_a40fa06d8c18fc7da531dab9d85dd53ca"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a> = mp_units::quantity&lt;<a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]&gt;</td></tr>
+<tr class="memitem:ab5cc97e49bfc9d29b6e2bcc304b11ed6" id="r_ab5cc97e49bfc9d29b6e2bcc304b11ed6"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> = mp_units::quantity&lt;pow&lt;2&gt;(<a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms])&gt;</td></tr>
+<tr class="memitem:a965c8f44a66c6a9c2a56e853864c74c9" id="r_a965c8f44a66c6a9c2a56e853864c74c9"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a965c8f44a66c6a9c2a56e853864c74c9">delay_variation_filter</a></td></tr>
+<tr class="memdesc:a965c8f44a66c6a9c2a56e853864c74c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter detecting the congestion of a network from the variation of its delay.  <br /></td></tr>
 <tr class="memitem:a1223290579654ec11fb0d9c13d87d636" id="r_a1223290579654ec11fb0d9c13d87d636"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a1223290579654ec11fb0d9c13d87d636">intensity</a> = mp_units::quantity&lt;<a class="el" href="structfcarouge_1_1pixel__intensity.xhtml">pixel_intensity</a>[<a class="el" href="structfcarouge_1_1level.xhtml">level</a>], float&gt;</td></tr>
 <tr class="memdesc:a1223290579654ec11fb0d9c13d87d636"><td class="mdescLeft">&#160;</td><td class="mdescRight">The intensity of a pixel: its luma, one of its colors, or its transparency.  <br /></td></tr>
 <tr class="memitem:af26e1972af937a23fb0b5e495cc61a1d" id="r_af26e1972af937a23fb0b5e495cc61a1d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#af26e1972af937a23fb0b5e495cc61a1d">intensity_variance</a></td></tr>
@@ -171,6 +177,10 @@ Functions</h2></td></tr>
 <tr class="memitem:a0cde2de5cf9d0259a396e9bbcf4cdfec template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#a0cde2de5cf9d0259a396e9bbcf4cdfec">has_quantity_element_in_row</a> (std::index_sequence&lt; Columns... &gt; columns) -&gt; bool</td></tr>
 <tr class="memitem:a32c6e8d12a8f9ae72cd585ccb3f3d415" id="r_a32c6e8d12a8f9ae72cd585ccb3f3d415"><td class="memTemplParams" colspan="2">template&lt;typename Type, std::size_t... Rows&gt; </td></tr>
 <tr class="memitem:a32c6e8d12a8f9ae72cd585ccb3f3d415 template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#a32c6e8d12a8f9ae72cd585ccb3f3d415">has_quantity_element</a> (std::index_sequence&lt; Rows... &gt; rows) -&gt; bool</td></tr>
+<tr class="memitem:af60e6f30fb6cd9254b1b61c9eb25896f" id="r_af60e6f30fb6cd9254b1b61c9eb25896f"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a> (<a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> previous, <a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a> innovation, duration interval) -&gt; <a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td></tr>
+<tr class="memitem:a17f03c639c3a2d92bb64a7b46f68760f" id="r_a17f03c639c3a2d92bb64a7b46f68760f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a17f03c639c3a2d92bb64a7b46f68760f">GST_ELEMENT_REGISTER_DEFINE</a> (rtpdelaytrend, name, GST_RANK_NONE, gst_rtp_delay_trend_get_type())</td></tr>
+<tr class="memitem:aa521e468ce8530f52ac4c35aa7c99477" id="r_aa521e468ce8530f52ac4c35aa7c99477"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aa521e468ce8530f52ac4c35aa7c99477">jitter</a> (<a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> previous, <a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a> innovation, mp_units::quantity&lt; mp_units::isq::time[ms]&gt; interval) -&gt; <a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td></tr>
+<tr class="memdesc:aa521e468ce8530f52ac4c35aa7c99477"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variance of the jitter, the output uncertainty R, learned from the innovation: what the prediction missed is mostly jitter.  <br /></td></tr>
 <tr id="func-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Algorithms</div></td></tr>
 <tr class="memitem:aef1c55b1d749b4e637de584faa65cb7c" id="r_aef1c55b1d749b4e637de584faa65cb7c"><td class="memTemplParams" colspan="2">template&lt;typename Type, auto Lhs, auto Rhs&gt; <br />
 requires (Lhs.columns == Rhs.columns &amp;&amp; Rhs.rows != Rhs.columns)</td></tr>
@@ -183,6 +193,7 @@ requires (Rhs.columns == 1)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
+<tr class="memitem:a74ea87d7ea05493cbf4b47e85ee428dc" id="r_a74ea87d7ea05493cbf4b47e85ee428dc"><td class="memItemLeft">fcarouge::delay_variation&#160;</td><td class="memItemRight"><a class="el" href="#a74ea87d7ea05493cbf4b47e85ee428dc">delay_variation</a></td></tr>
 <tr class="memitem:ab4df6f4386a7d9f9f2cfddb88492ad20" id="r_ab4df6f4386a7d9f9f2cfddb88492ad20"><td class="memItemLeft">fcarouge::intensity_dimension&#160;</td><td class="memItemRight"><a class="el" href="#ab4df6f4386a7d9f9f2cfddb88492ad20">intensity_dimension</a></td></tr>
 <tr class="memitem:aeded41c7da35963cabda0761ee9b9d05" id="r_aeded41c7da35963cabda0761ee9b9d05"><td class="memItemLeft">fcarouge::pixel_intensity&#160;</td><td class="memItemRight"><a class="el" href="#aeded41c7da35963cabda0761ee9b9d05">pixel_intensity</a></td></tr>
 <tr class="memitem:a39b054fb6b8ab2a8f71094f220753f19" id="r_a39b054fb6b8ab2a8f71094f220753f19"><td class="memItemLeft">fcarouge::level&#160;</td><td class="memItemRight"><a class="el" href="#a39b054fb6b8ab2a8f71094f220753f19">level</a></td></tr>
@@ -191,6 +202,47 @@ Variables</h2></td></tr>
 <div class="textblock"><p>Francois Carouge's projects namespace. </p>
 <p>The definitions and implementations of the library intended for public usage. Lowers the name conflict probability in large projects. Use using-declarations or namespace-alias-definition per your project guidelines. </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a965c8f44a66c6a9c2a56e853864c74c9" name="a965c8f44a66c6a9c2a56e853864c74c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a965c8f44a66c6a9c2a56e853864c74c9">&#9670;&#160;</a></span>delay_variation_filter</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a965c8f44a66c6a9c2a56e853864c74c9">fcarouge::delay_variation_filter</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line"> </div>
+<div class="line"><span class="keyword">decltype</span>(kalman{state{<a class="code hl_typedef" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a>{}}, output&lt;variation&gt;,</div>
+<div class="line">                estimate_uncertainty{<a class="code hl_typedef" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a>{}},</div>
+<div class="line">                process_uncertainty{<a class="code hl_typedef" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a>{}},</div>
+<div class="line">                output_uncertainty{<a class="code hl_typedef" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a>{}}})</div>
+<div class="ttc" id="anamespacefcarouge_xhtml_a40fa06d8c18fc7da531dab9d85dd53ca"><div class="ttname"><a href="#a40fa06d8c18fc7da531dab9d85dd53ca">fcarouge::variation</a></div><div class="ttdeci">mp_units::quantity&lt; delay_variation[ms]&gt; variation</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00058">kf_1x1x0_packet_delay_variation.hpp:58</a></div></div>
+<div class="ttc" id="anamespacefcarouge_xhtml_ab5cc97e49bfc9d29b6e2bcc304b11ed6"><div class="ttname"><a href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">fcarouge::variation_variance</a></div><div class="ttdeci">mp_units::quantity&lt; pow&lt; 2 &gt;(delay_variation[ms])&gt; variation_variance</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00059">kf_1x1x0_packet_delay_variation.hpp:59</a></div></div>
+</div><!-- fragment -->
+<p>The filter detecting the congestion of a network from the variation of its delay. </p>
+<dl class="section user"><dt>Credit</dt><dd>The arrival-time filter of the Google congestion control for real-time communication, by Stefan Holmer, Henrik Lundin, Gaetano Carlucci, Luca De Cicco, and Saverio Mascolo <a class="el" href="citelist.xhtml#CITEREF_holmer2016">[2]</a>, sections 5.1 and 5.3, written from its equations.</dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a href="https://datatracker.ietf.org/doc/html/draft-ietf-rmcat-gcc-02">https://datatracker.ietf.org/doc/html/draft-ietf-rmcat-gcc-02</a> </dd>
+<dd>
+<a class="el" href="citelist.xhtml#CITEREF_carlucci2016">[1]</a>, the design and analysis of the congestion control, <a href="https://doi.org/10.1145/2910017.2910605">https://doi.org/10.1145/2910017.2910605</a> </dd>
+<dd>
+<a href="https://github.com/FrancoisCarouge/Kalman/tree/master/sample/kf_1x1x0_packet_delay_variation">https://github.com/FrancoisCarouge/Kalman/tree/master/sample/kf_1x1x0_packet_delay_variation</a>, the <a class="el" href="namespacefcarouge_1_1sample.xhtml" title="Examples, tutorials, demonstrators of the library.">sample</a> of the same filter in Kalman.</dd></dl>
+<p>A video call sends an image every 33 ms, as a group of packets. When a link of the network carries less than the call sends, the packets wait in the queue of its router, each group longer than the one before. The delay itself cannot be measured, because the clocks of the sender and the receiver differ. Its variation can: the time between the arrivals of two groups, less the time between their departures. The receiver sends the arrival times back to the sender, where the filter runs:</p>
+<div class="image">
+<object type="image/svg+xml" data="kf_1x1x0_packet_delay_variation_layout.svg" style="pointer-events: none;"></object>
+</div>
+<p>The state X is the variation of the delay [ms], constant but for its process uncertainty: zero on a clear path, positive when a queue grows, negative when it empties. A single measurement tells little: the jitter of the network moves it about as much as the queue does.</p>
+<p>The jitter differs from one network to another, so the filter learns its variance, the output uncertainty R [ms^2], from the innovation, between the prediction and the update: an average of the squared innovations, the last one weighing 1% at thirty groups per second. An innovation beyond three deviations counts for three: a late group does not pass for jitter. The limit holds for both signs, where the IETF draft names only the positive one, as the variation that follows a late group is as negative.</p>
+<p>In the plotted run, the path is clear for ten seconds, but for a group 30 ms late, which moves the estimate by 0.5 ms until the next group. Then the queue grows by 3 ms with each group, for four seconds. The estimate exceeds three of its standard deviations after 0.8 s, when the queue delays the packets by 72 ms. It lags the variation, reaching 2.3 ms of the 3 ms: until the estimate catches up, the filter also takes the change for jitter, and its gain falls. Then the queue empties, and the estimate turns negative:</p>
+<div class="image">
+<object type="image/svg+xml" data="kf_1x1x0_packet_delay_variation.svg" style="pointer-events: none;"></object>
+</div>
+ 
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00109">109</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml">kf_1x1x0_packet_delay_variation.hpp</a>.</p>
+
+</div>
+</div>
 <a id="a1223290579654ec11fb0d9c13d87d636" name="a1223290579654ec11fb0d9c13d87d636"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1223290579654ec11fb0d9c13d87d636">&#9670;&#160;</a></span>intensity</h2>
 
@@ -332,7 +384,86 @@ template&lt;typename Representation, sparsity_pattern auto Pattern, typename... 
 
 </div>
 </div>
+<a id="a40fa06d8c18fc7da531dab9d85dd53ca" name="a40fa06d8c18fc7da531dab9d85dd53ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40fa06d8c18fc7da531dab9d85dd53ca">&#9670;&#160;</a></span>variation</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">fcarouge::variation</a> = mp_units::quantity&lt;<a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00058">58</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml">kf_1x1x0_packet_delay_variation.hpp</a>.</p>
+
+</div>
+</div>
+<a id="ab5cc97e49bfc9d29b6e2bcc304b11ed6" name="ab5cc97e49bfc9d29b6e2bcc304b11ed6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">&#9670;&#160;</a></span>variation_variance</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">fcarouge::variation_variance</a> = mp_units::quantity&lt;pow&lt;2&gt;(<a class="el" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms])&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00059">59</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml">kf_1x1x0_packet_delay_variation.hpp</a>.</p>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a17f03c639c3a2d92bb64a7b46f68760f" name="a17f03c639c3a2d92bb64a7b46f68760f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17f03c639c3a2d92bb64a7b46f68760f">&#9670;&#160;</a></span>GST_ELEMENT_REGISTER_DEFINE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">fcarouge::GST_ELEMENT_REGISTER_DEFINE </td>
+          <td>(</td>
+          <td class="paramtype">rtpdelaytrend</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">name</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">GST_RANK_NONE</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">gst_rtp_delay_trend_get_type()</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="#a17f03c639c3a2d92bb64a7b46f68760f">GST_ELEMENT_REGISTER_DEFINE()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a17f03c639c3a2d92bb64a7b46f68760f">GST_ELEMENT_REGISTER_DEFINE()</a>.</p>
+<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-0-summary" class="dynsummary">
+</div>
+<div id="dynsection-0-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a17f03c639c3a2d92bb64a7b46f68760f_cgraph.svg" width="191" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-1-summary" class="dynsummary">
+</div>
+<div id="dynsection-1-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a17f03c639c3a2d92bb64a7b46f68760f_icgraph.svg" width="191" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="a32c6e8d12a8f9ae72cd585ccb3f3d415" name="a32c6e8d12a8f9ae72cd585ccb3f3d415"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a32c6e8d12a8f9ae72cd585ccb3f3d415">&#9670;&#160;</a></span>has_quantity_element()</h2>
 
@@ -369,16 +500,16 @@ template&lt;typename Type, std::size_t... Rows&gt; </div>
 <p class="reference">References <a class="el" href="mp__units_8hpp_source.xhtml#l00213">has_quantity_element()</a>, and <a class="el" href="mp__units_8hpp_source.xhtml#l00197">has_quantity_element_in_row()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="mp__units_8hpp_source.xhtml#l00213">has_quantity_element()</a>.</p>
-<div id="dynsection-0" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-0-summary" class="dynsummary">
+<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary">
 </div>
-<div id="dynsection-0-content" class="dyncontent hidden">
+<div id="dynsection-2-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a32c6e8d12a8f9ae72cd585ccb3f3d415_cgraph.svg" width="400" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-1" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-1-summary" class="dynsummary">
+<div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary">
 </div>
-<div id="dynsection-1-content" class="dyncontent hidden">
+<div id="dynsection-3-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a32c6e8d12a8f9ae72cd585ccb3f3d415_icgraph.svg" width="182" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -426,17 +557,129 @@ template&lt;typename Type, std::size_t Row, std::size_t... Columns&gt; </div>
 <p class="reference">References <a class="el" href="mp__units_8hpp_source.xhtml#l00197">has_quantity_element_in_row()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="mp__units_8hpp_source.xhtml#l00213">has_quantity_element()</a>, and <a class="el" href="mp__units_8hpp_source.xhtml#l00197">has_quantity_element_in_row()</a>.</p>
-<div id="dynsection-2" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-2-summary" class="dynsummary">
+<div id="dynsection-4" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary">
 </div>
-<div id="dynsection-2-content" class="dyncontent hidden">
+<div id="dynsection-4-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a0cde2de5cf9d0259a396e9bbcf4cdfec_cgraph.svg" width="182" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-<div id="dynsection-3" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-3-summary" class="dynsummary">
+<div id="dynsection-5" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary">
 </div>
-<div id="dynsection-3-content" class="dyncontent hidden">
+<div id="dynsection-5-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_a0cde2de5cf9d0259a396e9bbcf4cdfec_icgraph.svg" width="400" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af60e6f30fb6cd9254b1b61c9eb25896f" name="af60e6f30fb6cd9254b1b61c9eb25896f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af60e6f30fb6cd9254b1b61c9eb25896f">&#9670;&#160;</a></span>jitter() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::jitter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td>          <td class="paramname"><span class="paramname"><em>previous</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a></td>          <td class="paramname"><span class="paramname"><em>innovation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">duration</td>          <td class="paramname"><span class="paramname"><em>interval</em></span>&#160;) -&gt; <a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00063">63</a> of file <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml">kf_1x1x0_packet_delay_variation.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   64</span>                                                     {</div>
+<div class="line"><span class="lineno">   65</span>  <span class="keyword">constexpr</span> <a class="code hl_typedef" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> minimum{1. * pow&lt;2&gt;(<a class="code hl_struct" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms])};</div>
+<div class="line"><span class="lineno">   66</span>  <span class="keyword">constexpr</span> duration period{1000. / 30. * ms};</div>
+<div class="line"><span class="lineno">   67</span>  <span class="comment">// The filter coefficient chi of the IETF draft, from its range of 0.001 to</span></div>
+<div class="line"><span class="lineno">   68</span>  <span class="comment">// 0.1.</span></div>
+<div class="line"><span class="lineno">   69</span>  <span class="keyword">constexpr</span> <span class="keywordtype">double</span> weight{0.01};</div>
+<div class="line"><span class="lineno">   70</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> periods{interval / period};</div>
+<div class="line"><span class="lineno">   71</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> memory{std::pow(1. - weight, periods)};</div>
+<div class="line"><span class="lineno">   72</span>  <span class="keyword">const</span> <a class="code hl_typedef" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> square{</div>
+<div class="line"><span class="lineno">   73</span>      std::min&lt;variation_variance&gt;(innovation * innovation, 9. * previous)};</div>
+<div class="line"><span class="lineno">   74</span>  <span class="keywordflow">return</span> std::max&lt;variation_variance&gt;(</div>
+<div class="line"><span class="lineno">   75</span>      (memory * previous) + ((1. - memory) * square), minimum);</div>
+<div class="line"><span class="lineno">   76</span>}</div>
+<div class="ttc" id="astructfcarouge_1_1delay__variation_xhtml"><div class="ttname"><a href="structfcarouge_1_1delay__variation.xhtml">fcarouge::delay_variation</a></div><div class="ttdoc">The variation of the delay between two groups of packets: the time between their arrivals,...</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00052">kf_1x1x0_packet_delay_variation.hpp:53</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00063">jitter()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00063">jitter()</a>, <a class="el" href="#aa521e468ce8530f52ac4c35aa7c99477">jitter()</a>, and <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00195">fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator::measure()</a>.</p>
+<div id="dynsection-6" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary">
+</div>
+<div id="dynsection-6-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_af60e6f30fb6cd9254b1b61c9eb25896f_cgraph.svg" width="128" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div id="dynsection-7" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary">
+</div>
+<div id="dynsection-7-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_af60e6f30fb6cd9254b1b61c9eb25896f_icgraph.svg" width="626" height="142"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa521e468ce8530f52ac4c35aa7c99477" name="aa521e468ce8530f52ac4c35aa7c99477"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa521e468ce8530f52ac4c35aa7c99477">&#9670;&#160;</a></span>jitter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fcarouge::jitter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td>          <td class="paramname"><span class="paramname"><em>previous</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a40fa06d8c18fc7da531dab9d85dd53ca">variation</a></td>          <td class="paramname"><span class="paramname"><em>innovation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">mp_units::quantity&lt; mp_units::isq::time[ms]&gt;</td>          <td class="paramname"><span class="paramname"><em>interval</em></span>&#160;) -&gt;  <a class="el" href="#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The variance of the jitter, the output uncertainty R, learned from the innovation: what the prediction missed is mostly jitter. </p>
+<p>The variance moves toward the squared innovation by 1% at thirty groups per second, and more when they are further apart. An innovation beyond three deviations counts for three, and the variance never falls below 1 ms^2.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">previous</td><td>The last variance of the jitter. </td></tr>
+    <tr><td class="paramname">innovation</td><td>The variation measured, less the one predicted. </td></tr>
+    <tr><td class="paramname">interval</td><td>The shortest time between the departures of two groups, among the last ones.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="citelist.xhtml#CITEREF_holmer2016">[2]</a>, section 5.3. </dd></dl>
+
+<p class="reference">References <a class="el" href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00063">jitter()</a>.</p>
+<div id="dynsection-8" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary">
+</div>
+<div id="dynsection-8-content" class="dyncontent hidden">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacefcarouge_aa521e468ce8530f52ac4c35aa7c99477_cgraph.svg" width="294" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -528,6 +771,20 @@ requires (Rhs.columns == 1)</div>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="a74ea87d7ea05493cbf4b47e85ee428dc" name="a74ea87d7ea05493cbf4b47e85ee428dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74ea87d7ea05493cbf4b47e85ee428dc">&#9670;&#160;</a></span>delay_variation</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">fcarouge::delay_variation fcarouge::delay_variation</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ab4df6f4386a7d9f9f2cfddb88492ad20" name="ab4df6f4386a7d9f9f2cfddb88492ad20"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab4df6f4386a7d9f9f2cfddb88492ad20">&#9670;&#160;</a></span>intensity_dimension</h2>
 

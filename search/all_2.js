@@ -1,12 +1,12 @@
 var searchData=
 [
-  ['capabilities_0',['capabilities',['../namespacefcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a70e732f91b5f78f16a8fe85e5a6dc6d7',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::capabilities'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#abdf2490058eff785a34e5c0372fff0ed',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::capabilities']]],
+  ['capabilities_0',['capabilities',['../namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#ad277abb3bf46a665dfb1d8c12aee7c1b',1,'fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::capabilities'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#abdf2490058eff785a34e5c0372fff0ed',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::capabilities']]],
   ['capabilities_2ecpp_1',['capabilities.cpp',['../capabilities_8cpp.xhtml',1,'']]],
   ['changed_2',['Changed',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml#changed',1,'']]],
   ['changelog_3',['Changelog',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_h_a_n_g_e_l_o_g.xhtml',1,'']]],
   ['changelog_2emd_4',['CHANGELOG.md',['../_c_h_a_n_g_e_l_o_g_8md.xhtml',1,'']]],
   ['checklist_5',['Pull Request Merge Checklist',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pull-request-merge-checklist',1,'']]],
-  ['classification_6',['classification',['../namespacefcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a239a01b370d19de1c1d863c7c5bc378d',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::classification'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a59b9b3a83277317f6683bc7c4a01bf47',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::classification']]],
+  ['classification_6',['classification',['../namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a527b9413807965c607c4cfa8fb5add59',1,'fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::classification'],['../namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a59b9b3a83277317f6683bc7c4a01bf47',1,'anonymous_namespace{kf_1x1x0_pixel.cpp}::classification']]],
   ['clock_2ecpp_7',['clock.cpp',['../clock_8cpp.xhtml',1,'']]],
   ['code_20coverage_8',['Unit Test Code Coverage',['../unit_test_coverage.xhtml',1,'']]],
   ['code_20of_20conduct_9',['Code of Conduct',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#code-of-conduct',1,'Code of Conduct'],['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml',1,'Contributor Covenant Code of Conduct']]],
@@ -15,7 +15,7 @@ var searchData=
   ['commit_20hooks_12',['Pre-commit Hooks',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#pre-commit-hooks',1,'']]],
   ['conduct_13',['Conduct',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml#code-of-conduct',1,'Code of Conduct'],['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml',1,'Contributor Covenant Code of Conduct']]],
   ['constant_2ecpp_14',['constant.cpp',['../constant_8cpp.xhtml',1,'']]],
-  ['continues_15',['continues',['../classfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a849bdb7c3987d96843ca089ab7bace2c',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]],
+  ['continues_15',['continues',['../classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a5418d2660861a13a867b7c424910228b',1,'fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]],
   ['contributing_16',['Contributing',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_n_t_r_i_b_u_t_i_n_g.xhtml',1,'']]],
   ['contributing_2emd_17',['CONTRIBUTING.md',['../_c_o_n_t_r_i_b_u_t_i_n_g_8md.xhtml',1,'']]],
   ['contributor_20covenant_20code_20of_20conduct_18',['Contributor Covenant Code of Conduct',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml',1,'']]],
@@ -24,8 +24,8 @@ var searchData=
   ['conversion_2ecpp_21',['conversion.cpp',['../conversion_8cpp.xhtml',1,'']]],
   ['copy_22',['copy',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02unmappable_8cpp_03.xhtml#ab9530d54581ca9c895fff26fa7ba612b',1,'fcarouge::test::anonymous_namespace{unmappable.cpp}']]],
   ['corporations_20institutions_23',['Corporations &amp;amp; Institutions',['../index.xhtml#corporations--institutions',1,'']]],
-  ['count_24',['count',['../classfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a2af9cb1806b13fd2df6349c36f845cab',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]],
+  ['count_24',['count',['../classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#aa1cb0a1e088cf9267b4f40b85257e320',1,'fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]],
   ['covenant_20code_20of_20conduct_25',['Contributor Covenant Code of Conduct',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml',1,'']]],
   ['coverage_26',['Unit Test Code Coverage',['../unit_test_coverage.xhtml',1,'']]],
-  ['current_27',['current',['../classfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#af2505e094a3ac83a474db3b7517a4d4c',1,'fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]]
+  ['current_27',['current',['../classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a8a29a5de79d63983bcbf41b266019b87',1,'fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator']]]
 ];

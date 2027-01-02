@@ -32,7 +32,6 @@ var menudata={children:[
 {text:"a",url:"namespacemembers.xhtml#index_a"},
 {text:"c",url:"namespacemembers.xhtml#index_c"},
 {text:"d",url:"namespacemembers.xhtml#index_d"},
-{text:"f",url:"namespacemembers.xhtml#index_f"},
 {text:"g",url:"namespacemembers.xhtml#index_g"},
 {text:"h",url:"namespacemembers.xhtml#index_h"},
 {text:"i",url:"namespacemembers.xhtml#index_i"},
@@ -81,7 +80,6 @@ var menudata={children:[
 {text:"Typedefs",url:"namespacemembers_type.xhtml",children:[
 {text:"a",url:"namespacemembers_type.xhtml#index_a"},
 {text:"d",url:"namespacemembers_type.xhtml#index_d"},
-{text:"f",url:"namespacemembers_type.xhtml#index_f"},
 {text:"i",url:"namespacemembers_type.xhtml#index_i"},
 {text:"m",url:"namespacemembers_type.xhtml#index_m"},
 {text:"p",url:"namespacemembers_type.xhtml#index_p"},

@@ -1,0 +1,10 @@
+<map id="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator::group" name="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::estimator::group">
+<area shape="rect" id="Node000001" title="A group of packets: when its first one left, and its last one." alt="" coords="5,398,209,521"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="18,5,159,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,127,100,325,104,382,99,381,95,325,88,130"/>
+<area shape="rect" id="Node000003" href="$structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml" title="The times of a packet: when it left the sender, and when it reached the receiver." alt="" coords="153,202,357,325"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="140,126,195,188,190,190,140,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,323,165,386,161,383,207,327"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="185,5,326,129"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="256,126,258,186,253,184,254,131"/>
+</map>

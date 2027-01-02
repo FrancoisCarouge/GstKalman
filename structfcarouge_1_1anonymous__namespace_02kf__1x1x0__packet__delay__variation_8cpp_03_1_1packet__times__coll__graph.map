@@ -1,0 +1,7 @@
+<map id="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times" name="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::packet_times">
+<area shape="rect" id="Node000001" title="The times of a packet: when it left the sender, and when it reached the receiver." alt="" coords="56,202,260,325"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,146,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,126,129,186,123,186,101,131"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="171,5,311,129"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,127,193,188,188,185,213,130"/>
+</map>

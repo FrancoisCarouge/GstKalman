@@ -1,0 +1,10 @@
+<map id="fcarouge::jitter" name="fcarouge::jitter">
+<area shape="rect" id="Node000001" title=" " alt="" coords="502,44,619,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="594,28,583,25,561,23,539,25,528,29,525,35,530,45,525,42,520,35,524,25,538,19,561,17,585,20,599,29"/>
+<area shape="rect" id="Node000002" href="$namespacefcarouge.xhtml#aa521e468ce8530f52ac4c35aa7c99477" title="The variance of the jitter, the output uncertainty R, learned from the innovation: what the predictio..." alt="" coords="297,5,414,33"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="484,44,415,33,415,28,489,44"/>
+<area shape="rect" id="Node000003" href="$classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a98b1f9c7500ca8cc3587cb5ddfd93885" title="Filters the variation of the delay between two groups." alt="" coords="258,57,454,136"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="489,71,455,81,454,75,484,72"/>
+<area shape="rect" id="Node000004" href="$classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#acfee5596586d3ae66fda21cbfccba9e3" title="Takes the next packet received into account, and provides whether it completed a group,..." alt="" coords="5,57,210,136"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="239,97,210,99,210,94,244,96"/>
+</map>

@@ -134,6 +134,7 @@ Changed</h2>
 <ul>
 <li>The <span class="tt">r</span> property of <span class="tt">kalman</span>, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.</li>
 <li>The GStreamer Kalman Filter Video Plugin is now the GStreamer Kalman Filters Plugin: not all of its elements filter video.</li>
+<li><span class="tt">gst-inspect-1.0</span> describes the <span class="tt">kalman</span> element by what it does, no longer as a plugin.</li>
 <li>Requires C++26, up from C++23, and CMake 4.5, up from 3.24.</li>
 <li>The build always fetches the latest <a href="https://github.com/FrancoisCarouge/Kalman">Kalman</a>, <a href="https://github.com/FrancoisCarouge/SparseLinearAlgebra">SparseLinearAlgebra</a>, <a href="https://github.com/FrancoisCarouge/TypedLinearAlgebra">TypedLinearAlgebra</a>, and <a href="https://github.com/mpusz/mp-units">mp-units</a>, and never uses installed ones.</li>
 <li>The build finds GStreamer by its pkg-config packages: it follows <span class="tt">PKG_CONFIG_PATH</span>, and stops with a clear error without GStreamer.</li>

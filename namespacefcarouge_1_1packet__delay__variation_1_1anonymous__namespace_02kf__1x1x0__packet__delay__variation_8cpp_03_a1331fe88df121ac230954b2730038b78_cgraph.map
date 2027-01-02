@@ -1,4 +1,0 @@
-<map id="fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::gst_rtp_delay_trend_received" name="fcarouge::packet_delay_variation::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::gst_rtp_delay_trend_received">
-<area shape="rect" id="Node000001" title="Provides the packets of the feedback which reached the receiver, in the order of their arrival." alt="" coords="5,29,227,125"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="72,28,76,18,85,10,98,5,116,3,137,6,153,15,147,16,136,11,116,8,100,10,88,14,81,21,77,30"/>
-</map>

@@ -1,0 +1,38 @@
+<map id="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::gst_rtp_delay_trend_cast" name="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::gst_rtp_delay_trend_cast">
+<area shape="rect" id="Node000001" title="Provides the element of an instance." alt="" coords="811,432,1043,511"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="970,419,954,413,927,411,904,412,888,417,879,424,876,433,872,430,875,421,886,413,903,407,927,405,956,408,975,418"/>
+<area shape="rect" id="Node000002" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a61c135b8250f4347b8971b1ffed1819d" title="Lets a packet through." alt="" coords="524,29,763,108"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="910,417,889,354,858,277,816,199,790,162,761,129,740,111,740,106,765,125,795,159,821,196,863,275,894,352,915,418"/>
+<area shape="rect" id="Node000003" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef" title="Instantiates the element and its pads." alt="" coords="251,216,476,295"/>
+<area shape="poly" id="edge20_Node000001_Node000003" title=" " alt="" coords="912,416,893,357,863,289,843,255,820,224,793,196,762,174,730,157,701,147,675,143,648,144,593,155,525,174,472,193,425,217,422,214,470,188,523,169,591,150,648,139,675,138,703,142,732,152,765,169,796,192,824,220,848,252,868,286,898,355,917,418"/>
+<area shape="rect" id="Node000005" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2861c446aef01eb80fc89a23cd770176" title="Lets a list of packets through, whole: the sinks of the network send a list faster than its packets o..." alt="" coords="545,208,742,303"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="877,420,824,369,762,317,743,305,742,299,765,313,828,365,883,420"/>
+<area shape="rect" id="Node000006" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a3cb48f2a1926025f742d6335d7c29a78" title="Forgets the network when the stream stops, as the next one starts anew." alt="" coords="545,496,742,591"/>
+<area shape="poly" id="edge12_Node000001_Node000006" title=" " alt="" coords="794,506,744,521,742,516,799,503"/>
+<area shape="rect" id="Node000008" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#aa919a0fddd2fa0d3c28e382711e24c37" title="Provides the element instance data on property request." alt="" coords="545,640,742,735"/>
+<area shape="poly" id="edge17_Node000001_Node000008" title=" " alt="" coords="869,520,765,605,716,642,713,637,762,601,864,522"/>
+<area shape="rect" id="Node000009" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a502aafb979f234033755590f1be1f849" title="Update the element instance data on property change." alt="" coords="545,784,742,879"/>
+<area shape="poly" id="edge21_Node000001_Node000009" title=" " alt="" coords="905,524,848,634,810,694,765,749,725,785,722,781,761,745,805,691,844,632,900,527"/>
+<area shape="rect" id="Node000010" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7cff5b5db038957d6711fd885d87627a" title="Estimates the variation of the delay from the feedback of the receiver, and lets every event through." alt="" coords="545,352,742,447"/>
+<area shape="poly" id="edge24_Node000001_Node000010" title=" " alt="" coords="794,439,743,427,742,422,799,438"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="686,17,671,11,644,8,621,10,605,15,597,21,593,30,589,28,592,18,603,10,620,5,644,3,672,6,691,15"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="542,118,525,130,464,173,411,217,407,214,461,169,523,125,545,114"/>
+<area shape="poly" id="edge8_Node000003_Node000003" title=" " alt="" coords="403,203,388,197,363,195,343,196,328,201,320,208,317,217,312,215,316,205,326,197,342,191,363,189,390,192,408,202"/>
+<area shape="rect" id="Node000004" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2b59263c52b79a934df3c4eed888fe32" title="Provides the type of the element." alt="" coords="5,640,203,735"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="332,310,136,640,132,638,329,306"/>
+<area shape="poly" id="edge6_Node000004_Node000001" title=" " alt="" coords="175,742,230,783,295,825,368,866,447,901,528,925,569,932,610,934,649,932,688,924,726,910,762,889,805,851,840,805,867,754,887,700,902,645,912,594,923,513,926,509,917,595,907,647,892,701,872,756,844,808,809,855,765,894,728,914,690,929,650,937,610,939,568,937,527,930,445,906,366,871,292,830,227,787,174,748"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="142,627,128,621,104,618,85,620,71,625,62,631,58,640,53,638,58,628,68,620,84,615,104,613,129,616,147,625"/>
+<area shape="poly" id="edge11_Node000005_Node000003" title=" " alt="" coords="527,257,477,258,475,253,532,254"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="685,195,670,189,644,186,623,188,608,193,598,199,594,208,589,206,594,196,605,188,622,183,644,181,671,184,691,194"/>
+<area shape="poly" id="edge13_Node000006_Node000006" title=" " alt="" coords="685,483,670,477,644,474,623,476,608,481,598,487,593,497,589,493,594,484,605,476,622,471,644,469,671,472,691,482"/>
+<area shape="rect" id="Node000007" href="$namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7533ab04d35111338721da48c56f3098" title="Defines the element details: its metadata, pads, and properties." alt="" coords="265,640,462,735"/>
+<area shape="poly" id="edge14_Node000006_Node000007" title=" " alt="" coords="531,600,525,606,457,641,455,637,523,601,535,597"/>
+<area shape="poly" id="edge16_Node000007_Node000004" title=" " alt="" coords="247,689,204,690,202,685,251,686"/>
+<area shape="poly" id="edge15_Node000007_Node000007" title=" " alt="" coords="401,627,387,621,363,618,344,620,330,625,321,631,317,641,313,637,317,628,328,620,343,615,363,613,389,616,406,626"/>
+<area shape="poly" id="edge18_Node000008_Node000007" title=" " alt="" coords="527,688,463,690,462,685,532,687"/>
+<area shape="poly" id="edge19_Node000008_Node000008" title=" " alt="" coords="685,627,670,621,644,618,623,620,608,625,598,631,593,641,590,637,594,628,605,620,622,615,644,613,671,616,691,627"/>
+<area shape="poly" id="edge22_Node000009_Node000007" title=" " alt="" coords="533,776,458,738,458,733,538,776"/>
+<area shape="poly" id="edge23_Node000009_Node000009" title=" " alt="" coords="685,770,670,765,644,762,623,764,608,769,598,775,593,785,590,781,594,772,605,764,622,759,644,757,671,760,691,771"/>
+<area shape="poly" id="edge25_Node000010_Node000003" title=" " alt="" coords="533,345,442,298,441,293,538,343"/>
+<area shape="poly" id="edge26_Node000010_Node000010" title=" " alt="" coords="685,339,670,333,644,330,623,332,608,337,598,343,594,353,589,349,594,340,605,332,622,327,644,325,671,328,691,338"/>
+</map>

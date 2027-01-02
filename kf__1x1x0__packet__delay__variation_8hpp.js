@@ -1,10 +1,9 @@
 var kf__1x1x0__packet__delay__variation_8hpp =
 [
-    [ "fcarouge::packet_delay_variation::delay_variation", "structfcarouge_1_1packet__delay__variation_1_1delay__variation.xhtml", null ],
-    [ "fcarouge::packet_delay_variation::duration", "namespacefcarouge_1_1packet__delay__variation.xhtml#a9071fc68bc53b02da170edf9a2278b36", null ],
-    [ "fcarouge::packet_delay_variation::filter", "namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a", null ],
-    [ "fcarouge::packet_delay_variation::variance", "namespacefcarouge_1_1packet__delay__variation.xhtml#ae1c58aa31422a0fca2df268c94f4c7bb", null ],
-    [ "fcarouge::packet_delay_variation::variation", "namespacefcarouge_1_1packet__delay__variation.xhtml#a308f06aa23b97d5db65842f830c62866", null ],
-    [ "fcarouge::packet_delay_variation::jitter", "namespacefcarouge_1_1packet__delay__variation.xhtml#a5e442bfacf8aa5de175b3578030c317e", null ],
-    [ "fcarouge::packet_delay_variation::delay_variation", "namespacefcarouge_1_1packet__delay__variation.xhtml#aefdbdbb7ed25375f4d0969ae2580185f", null ]
+    [ "fcarouge::delay_variation", "structfcarouge_1_1delay__variation.xhtml", null ],
+    [ "fcarouge::delay_variation_filter", "namespacefcarouge.xhtml#a965c8f44a66c6a9c2a56e853864c74c9", null ],
+    [ "fcarouge::variation", "namespacefcarouge.xhtml#a40fa06d8c18fc7da531dab9d85dd53ca", null ],
+    [ "fcarouge::variation_variance", "namespacefcarouge.xhtml#ab5cc97e49bfc9d29b6e2bcc304b11ed6", null ],
+    [ "fcarouge::jitter", "namespacefcarouge.xhtml#aa521e468ce8530f52ac4c35aa7c99477", null ],
+    [ "fcarouge::delay_variation", "namespacefcarouge.xhtml#a74ea87d7ea05493cbf4b47e85ee428dc", null ]
 ];

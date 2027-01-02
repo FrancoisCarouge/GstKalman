@@ -1,5 +1,0 @@
-var structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vb93993419491c96b680d8fce48243fc6 =
-[
-    [ "received", "structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vb93993419491c96b680d8fce48243fc6.xhtml#abb3c19c4d61e6dac50b4bd5979c13183", null ],
-    [ "sent", "structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vb93993419491c96b680d8fce48243fc6.xhtml#a01e536217ecf6ff486f72657465bcad2", null ]
-];

@@ -1,0 +1,38 @@
+var namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03 =
+[
+    [ "property", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml", [
+      [ "jitter", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#af8355109716020597ec85c586bdeea70", null ],
+      [ "p", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a6c5ae4bfe4ecfb1e68b7572b34aff1eb", null ],
+      [ "q", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#aab684c2e88f1b695c2f10b68e9cc67de", null ],
+      [ "r", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#a51447c9a7b0e71483dddbc1ebeae1383", null ],
+      [ "variation", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1property.xhtml#ae9e1a264580ad7c57a212651dd47107c", null ]
+    ] ],
+    [ "sender_clock", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1sender__clock.xhtml", null ],
+    [ "receiver_clock", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1receiver__clock.xhtml", null ],
+    [ "packet_times", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times.xhtml", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1packet__times" ],
+    [ "estimator", "classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml", "classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator" ],
+    [ "GstRtpDelayTrend", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend.xhtml", "structfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1_gst_rtp_delay_trend" ],
+    [ "arrival", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a94a27fb44b438046aacd917ac8fb2a4e", null ],
+    [ "departure", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#acc32ddec02a44ea7b2ea11aaede8989b", null ],
+    [ "duration", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a9cae8c122b3af75946112ba5132f2e33", null ],
+    [ "gst_rtp_delay_trend_cast", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a01ae4c54ef7a64173f17b2414613d73a", null ],
+    [ "gst_rtp_delay_trend_chain", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a61c135b8250f4347b8971b1ffed1819d", null ],
+    [ "gst_rtp_delay_trend_chain_list", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2861c446aef01eb80fc89a23cd770176", null ],
+    [ "gst_rtp_delay_trend_change_state", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a3cb48f2a1926025f742d6335d7c29a78", null ],
+    [ "gst_rtp_delay_trend_class_init", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7533ab04d35111338721da48c56f3098", null ],
+    [ "gst_rtp_delay_trend_get_property", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#aa919a0fddd2fa0d3c28e382711e24c37", null ],
+    [ "gst_rtp_delay_trend_get_type", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2b59263c52b79a934df3c4eed888fe32", null ],
+    [ "gst_rtp_delay_trend_init", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2c50ce2474a23da31610c4be9d80faef", null ],
+    [ "gst_rtp_delay_trend_received", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a6d631d53e90bee1fc9c7f7d74e8be267", null ],
+    [ "gst_rtp_delay_trend_set_property", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a502aafb979f234033755590f1be1f849", null ],
+    [ "gst_rtp_delay_trend_source_event", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7cff5b5db038957d6711fd885d87627a", null ],
+    [ "author", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a61027585ad4e0a68aec35e76a153a810", null ],
+    [ "capabilities", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#ad277abb3bf46a665dfb1d8c12aee7c1b", null ],
+    [ "classification", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a527b9413807965c607c4cfa8fb5add59", null ],
+    [ "description", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a7234387be557203de256464c825a1ada", null ],
+    [ "long_name", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a39625a91c6d0a59bb72fbd82b6014500", null ],
+    [ "millisecond", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#ac2790de5d45f6b838c33ba4800708094", null ],
+    [ "name", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a2f7b705d6500d9a75e2bf38e965576b1", null ],
+    [ "receiver_clock", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a13ba7abe39da1cfc2ba49a7bb18b76fe", null ],
+    [ "sender_clock", "namespacefcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03.xhtml#a432104d2c71e756f889b4b60cf440150", null ]
+];

@@ -1,5 +1,0 @@
-var structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vbbfba3fad4d41273f0eb820f71980b30 =
-[
-    [ "first", "structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vbbfba3fad4d41273f0eb820f71980b30.xhtml#a7a02f30d04d2738bbfc3c47c0eaf6e1a", null ],
-    [ "last", "structfcarouge_1_1packet__delay__variation_1_1anonymous__namespace_02kf__1x1x0__packet__delay__vbbfba3fad4d41273f0eb820f71980b30.xhtml#ad824e5af74dcd47fd3ad1056d6025748", null ]
-];

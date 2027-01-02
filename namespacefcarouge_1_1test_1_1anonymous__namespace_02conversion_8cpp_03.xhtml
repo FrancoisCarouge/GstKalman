@@ -155,13 +155,12 @@ Variables</h2></td></tr>
 <div class="line">    assert(gst_buffer_memcmp(output.get(), 0, input.data(), input.size()) == 0);</div>
 <div class="line">  }};</div>
 <div class="line"> </div>
-<div class="line">  <a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(<span class="stringliteral">&quot;video/x-raw,format=RGB,width=4,height=1,framerate=30/1&quot;</span>, frame);</div>
-<div class="line">  <a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(<span class="stringliteral">&quot;video/x-raw,format=BGR,width=4,height=1,framerate=30/1&quot;</span>, other);</div>
-<div class="line">  <a class="code hl_typedef" href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">filter</a>(<span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=4,height=3,framerate=30/1&quot;</span>, frame);</div>
+<div class="line">  filter(<span class="stringliteral">&quot;video/x-raw,format=RGB,width=4,height=1,framerate=30/1&quot;</span>, frame);</div>
+<div class="line">  filter(<span class="stringliteral">&quot;video/x-raw,format=BGR,width=4,height=1,framerate=30/1&quot;</span>, other);</div>
+<div class="line">  filter(<span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=4,height=3,framerate=30/1&quot;</span>, frame);</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
-<div class="ttc" id="anamespacefcarouge_1_1packet__delay__variation_xhtml_a4ccab3441cc815a20d6a356e9cee5d5a"><div class="ttname"><a href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">fcarouge::packet_delay_variation::filter</a></div><div class="ttdeci">decltype(kalman{ state{variation{}}, output&lt; variation &gt;, estimate_uncertainty{variance{}}, process_uncertainty{variance{}}, output_uncertainty{variance{}}}) filter</div><div class="ttdoc">The filter detecting the congestion of a network from the variation of its delay.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00110">kf_1x1x0_packet_delay_variation.hpp:110</a></div></div>
 </div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000026">Test</a></b></dt><dd>Verifies a change of format starts new filters, even with as many values in the frame: the first frame of each format is unchanged by those before. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="conversion_8cpp_source.xhtml#l00044">44</a> of file <a class="el" href="conversion_8cpp_source.xhtml">conversion.cpp</a>.</p>

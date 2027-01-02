@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['reciprocal_5fmotion_0',['reciprocal_motion',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a012930d606beac66cc10c743983195ad',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_motion'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a0a552c75662836864ee683b81d9766ae',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_motion']]],
-  ['reciprocal_5fposition_1',['reciprocal_position',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a8be7ddbead6aacd5dd276e7754ed1be9',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_position'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#aa09f7d3cf8fe1a58fb418eb2442b9f55',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_position']]],
-  ['reciprocal_5fvelocity_2',['reciprocal_velocity',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a900dac9d80dbb1a80d7f3993c8b474b8',1,'fcarouge::test::anonymous_namespace{elements.cpp}::reciprocal_velocity'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a125003f7ccfad27d1165e13aec9e915d',1,'fcarouge::test::anonymous_namespace{motion.cpp}::reciprocal_velocity']]]
+  ['type_0',['type',['../structmp__units_1_1representation__underlying__type_3_01fcarouge_1_1typed__matrix_3_01fcarouge_1053b002f68ee9b7dba8d2419cfb5a6da.xhtml#a0d4852d35856032eddcc554ddcdd859c',1,'mp_units::representation_underlying_type&lt; fcarouge::typed_matrix&lt; fcarouge::sparse_matrix&lt; Type, Pattern &gt;, RowIndexes, ColumnIndexes &gt; &gt;']]],
+  ['typed_5fsparse_5fcolumn_5fvector_1',['typed_sparse_column_vector',['../namespacefcarouge.xhtml#af7bc66861f2dc43d65c488677380f162',1,'fcarouge']]],
+  ['typed_5fsparse_5fmatrix_2',['typed_sparse_matrix',['../namespacefcarouge.xhtml#aa3c7b5f0960739ee516816c3f11e5070',1,'fcarouge']]],
+  ['typed_5fsparse_5frow_5fvector_3',['typed_sparse_row_vector',['../namespacefcarouge.xhtml#adbed7401331c73c28c9ed6d0c5bf021c',1,'fcarouge']]]
 ];

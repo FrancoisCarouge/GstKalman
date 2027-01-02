@@ -1,0 +1,5 @@
+<map id="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::receiver_clock" name="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation.cpp}::receiver_clock">
+<area shape="rect" id="Node000001" title="The origin of the clock of the receiver, unknown to the sender: the times of the two clocks are never..." alt="" coords="5,160,209,283"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="22,5,192,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,124,110,161,105,160,106,129"/>
+</map>

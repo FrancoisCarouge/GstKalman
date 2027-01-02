@@ -1,1 +1,0 @@
-genhtml --title FrancoisCarouge/GstKalman --legend --output-directory build/coverage build/coverage.info

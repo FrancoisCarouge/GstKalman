@@ -1,0 +1,12 @@
+<map id="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::estimator::operator()" name="fcarouge::anonymous_namespace{kf_1x1x0_packet_delay_variation::cpp}::estimator::operator()">
+<area shape="rect" id="Node000001" title="Takes the next packet received into account, and provides whether it completed a group,..." alt="" coords="5,108,210,187"/>
+<area shape="rect" id="Node000002" href="$classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a5418d2660861a13a867b7c424910228b" title="Verifies the clock of the receiver is still the same: it did not go back, nor ahead by more than a se..." alt="" coords="258,5,460,84"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,105,249,89,245,92,207,110"/>
+<area shape="rect" id="Node000003" href="$classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a8c82e6afc59bed883fa65d470c48b6f8" title="Verifies the packet belongs to a group: it left shortly after the first one, or it arrived shortly af..." alt="" coords="269,108,448,187"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,145,256,146,251,148,211,150"/>
+<area shape="rect" id="Node000004" href="$classfcarouge_1_1anonymous__namespace_02kf__1x1x0__packet__delay__variation_8cpp_03_1_1estimator.xhtml#a98b1f9c7500ca8cc3587cb5ddfd93885" title="Filters the variation of the delay between two groups." alt="" coords="261,211,457,289"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="206,185,249,204,244,205,205,190"/>
+<area shape="rect" id="Node000005" href="$namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f" title=" " alt="" coords="508,236,625,264"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="457,247,495,250,490,250,457,253"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="531,235,525,227,530,218,544,212,567,210,591,212,606,221,601,220,590,217,567,215,545,217,533,222,530,227,536,237"/>
+</map>

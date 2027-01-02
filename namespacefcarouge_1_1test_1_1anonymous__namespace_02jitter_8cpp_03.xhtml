@@ -117,11 +117,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacefcaro
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Classes</h2></td></tr>
-<tr class="memitem:delay_5Fvariation" id="r_delay_5Fvariation"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structfcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03_1_1delay__variation.xhtml">delay_variation</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variation of the delay between two groups of packets: the time between their arrivals, less the time between their departures.  <a href="structfcarouge_1_1test_1_1anonymous__namespace_02jitter_8cpp_03_1_1delay__variation.xhtml#details">More...</a><br /></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:aefba7caa8326f74175fa0de365fc9a88" id="r_aefba7caa8326f74175fa0de365fc9a88"><td class="memItemLeft">const auto&#160;</td><td class="memItemRight"><a class="el" href="#aefba7caa8326f74175fa0de365fc9a88">test</a></td></tr>
@@ -138,9 +133,41 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="test"><dt><b><a class="el" href="test.xhtml#_test000007">Test</a></b></dt><dd>Verifies the variance of the jitter averages the squares of the innovations by the time elapsed, limits the outliers of either sign, and keeps its minimum. </dd></dl>
+<b>Initial value:</b><div class="fragment"><div class="line">{[] -&gt; <span class="keywordtype">int</span> {</div>
+<div class="line">  </div>
+<div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>{[](<span class="keywordtype">double</span> innovation,</div>
+<div class="line">                       <span class="keywordtype">double</span> interval) -&gt; <a class="code hl_typedef" href="namespacefcarouge.xhtml#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> {</div>
+<div class="line">    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">fcarouge::jitter</a>(4. * pow&lt;2&gt;(<a class="code hl_struct" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]),</div>
+<div class="line">                            innovation * <a class="code hl_struct" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms], interval * ms);</div>
+<div class="line">  }};</div>
+<div class="line">  </div>
+<div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> near{[](<a class="code hl_typedef" href="namespacefcarouge.xhtml#ab5cc97e49bfc9d29b6e2bcc304b11ed6">variation_variance</a> value, <span class="keywordtype">double</span> expected) -&gt; <span class="keywordtype">bool</span> {</div>
+<div class="line">    <span class="keywordflow">return</span> abs(value - (expected * pow&lt;2&gt;(<a class="code hl_struct" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]))) &lt;</div>
+<div class="line">           1e-12 * pow&lt;2&gt;(<a class="code hl_struct" href="structfcarouge_1_1delay__variation.xhtml">delay_variation</a>[ms]);</div>
+<div class="line">  }};</div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keywordtype">double</span> period{1000. / 30.};</div>
+<div class="line"> </div>
+<div class="line">  </div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(2., period), 4.));</div>
+<div class="line">  </div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(4., period), 4.12));</div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(4., 2. * period), 4.238&#39;8));</div>
+<div class="line">  </div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(6., period), 4.32));</div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(100., period), 4.32));</div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(-100., period), 4.32));</div>
+<div class="line">  </div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(3., 10&#39;000. * period), 9.));</div>
+<div class="line">  assert(near(<a class="code hl_function" href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">jitter</a>(0., 10&#39;000. * period), 1.));</div>
+<div class="line"> </div>
+<div class="line">  <span class="keywordflow">return</span> 0;</div>
+<div class="line">}()}</div>
+<div class="ttc" id="anamespacefcarouge_xhtml_ab5cc97e49bfc9d29b6e2bcc304b11ed6"><div class="ttname"><a href="namespacefcarouge.xhtml#ab5cc97e49bfc9d29b6e2bcc304b11ed6">fcarouge::variation_variance</a></div><div class="ttdeci">mp_units::quantity&lt; pow&lt; 2 &gt;(delay_variation[ms])&gt; variation_variance</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00059">kf_1x1x0_packet_delay_variation.hpp:59</a></div></div>
+<div class="ttc" id="anamespacefcarouge_xhtml_af60e6f30fb6cd9254b1b61c9eb25896f"><div class="ttname"><a href="namespacefcarouge.xhtml#af60e6f30fb6cd9254b1b61c9eb25896f">fcarouge::jitter</a></div><div class="ttdeci">auto jitter(variation_variance previous, variation innovation, duration interval) -&gt; variation_variance</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8cpp_source.xhtml#l00063">kf_1x1x0_packet_delay_variation.cpp:63</a></div></div>
+<div class="ttc" id="astructfcarouge_1_1delay__variation_xhtml"><div class="ttname"><a href="structfcarouge_1_1delay__variation.xhtml">fcarouge::delay_variation</a></div><div class="ttdoc">The variation of the delay between two groups of packets: the time between their arrivals,...</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00052">kf_1x1x0_packet_delay_variation.hpp:53</a></div></div>
+</div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000007">Test</a></b></dt><dd>Verifies the variance of the jitter averages the squares of the innovations by the time elapsed, limits the outliers of either sign, and keeps its minimum. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="jitter_8cpp_source.xhtml#l00045">45</a> of file <a class="el" href="jitter_8cpp_source.xhtml">jitter.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="jitter_8cpp_source.xhtml#l00042">42</a> of file <a class="el" href="jitter_8cpp_source.xhtml">jitter.cpp</a>.</p>
 
 </div>
 </div>
