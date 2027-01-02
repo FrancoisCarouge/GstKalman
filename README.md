@@ -107,9 +107,9 @@ Element Properties:
                         flags: readable, writable
                         Boolean. Default: false
 
-  r                   : Initialize output uncertainty.
+  r                   : Initialize output uncertainty: the variance of the noise of a pixel, at least that of its rounding to a level, 1/12.
                         flags: readable, writable
-                        Float. Range:               0 -    3.402823e+38 Default:               1
+                        Float. Range:      0.08333334 -    3.402823e+38 Default:               1
 ```
 
 The GStreamer inspected information of the `rtpdelaytrend` element:

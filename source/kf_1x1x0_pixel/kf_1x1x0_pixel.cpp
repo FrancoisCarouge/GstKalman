@@ -82,7 +82,8 @@ using variance_rate =
 //!   picture without the noise.
 //! - `q`, the process uncertainty, is how much a value may change in one
 //!   second.
-//! - `r`, the output uncertainty, is the noise of the video.
+//! - `r`, the output uncertainty, is the noise of the video. It is 1/12 at
+//!   least, the variance of the rounding of a value to a level.
 //!
 //! Without `q`, the default, a filter averages the frames: its estimate is
 //! smooth, but late when the picture changes. With it, the estimate follows the
@@ -143,6 +144,11 @@ constexpr guint r{3};
 constexpr float default_p{1.F};
 constexpr float default_q{0.F};
 constexpr float default_r{1.F};
+
+//! @brief The least output uncertainty: the variance of the rounding of a value
+//! to a level. Without any, a filter certain of its estimate would divide zero
+//! by zero.
+constexpr float minimum_r{1.F / 12.F};
 
 constexpr const gchar *name{"kalman"};
 constexpr const gchar *classification{"Filter/Effect/Video"};
@@ -221,8 +227,11 @@ void gst_kalman_class_init(gpointer klass, gpointer data) {
                          0., max_float, default_q, described_readwrite));
   g_object_class_install_property(
       object_klass, property::r,
-      g_param_spec_float("r", "R", "Initialize output uncertainty.", 0.,
-                         max_float, default_r, described_readwrite));
+      g_param_spec_float("r", "R",
+                         "Initialize output uncertainty: the variance of the "
+                         "noise of a pixel, at least that of its rounding to a "
+                         "level, 1/12.",
+                         minimum_r, max_float, default_r, described_readwrite));
 
   auto *gstelement_klass{GST_ELEMENT_CLASS(klass)};
   gst_element_class_set_static_metadata(gstelement_klass, long_name,
