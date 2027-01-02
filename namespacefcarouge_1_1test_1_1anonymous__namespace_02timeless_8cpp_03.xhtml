@@ -140,8 +140,8 @@ Variables</h2></td></tr>
 <div class="line">      gst_harness_new_parse(<span class="stringliteral">&quot;kalman p=50 q=50 r=100&quot;</span>), gst_harness_teardown};</div>
 <div class="line">  gst_harness_set_src_caps_str(</div>
 <div class="line">      harness.get(), <span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=4,height=1,framerate=0/1&quot;</span>);</div>
-<div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> filter{[&amp;harness](GstClockTime time, guint8 <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>) -&gt; guint8 {</div>
-<div class="line">    <span class="keyword">const</span> std::array&lt;guint8, 4&gt; frame{<a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>};</div>
+<div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> filter{[&amp;harness](GstClockTime time, guint8 pixel) -&gt; guint8 {</div>
+<div class="line">    <span class="keyword">const</span> std::array&lt;guint8, 4&gt; frame{pixel, pixel, pixel, pixel};</div>
 <div class="line">    <span class="keyword">auto</span> *<span class="keyword">const</span> input{gst_buffer_new_memdup(frame.data(), frame.size())};</div>
 <div class="line">    GST_BUFFER_PTS(input) = time;</div>
 <div class="line">    <span class="keyword">const</span> std::unique_ptr&lt;GstBuffer, <span class="keyword">decltype</span>(&amp;gst_buffer_unref)&gt; output{</div>
@@ -159,7 +159,6 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}()}</div>
 <div class="ttc" id="anamespacefcarouge_1_1packet__delay__variation_xhtml_a4ccab3441cc815a20d6a356e9cee5d5a"><div class="ttname"><a href="namespacefcarouge_1_1packet__delay__variation.xhtml#a4ccab3441cc815a20d6a356e9cee5d5a">fcarouge::packet_delay_variation::filter</a></div><div class="ttdeci">decltype(kalman{ state{variation{}}, output&lt; variation &gt;, estimate_uncertainty{variance{}}, process_uncertainty{variance{}}, output_uncertainty{variance{}}}) filter</div><div class="ttdoc">The filter detecting the congestion of a network from the variation of its delay.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__packet__delay__variation_8hpp_source.xhtml#l00110">kf_1x1x0_packet_delay_variation.hpp:110</a></div></div>
-<div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml">fcarouge::pixel</a></div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8hpp_source.xhtml#l00044">kf_1x1x0_pixel.hpp:44</a></div></div>
 </div><!-- fragment --><dl class="test"><dt><b><a class="el" href="test.xhtml#_test000048">Test</a></b></dt><dd>Verifies no time elapses between two frames without timestamps of a variable frame rate: each pixel is the average of its measurements, weighted by the inverse of their variances. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="timeless_8cpp_source.xhtml#l00044">44</a> of file <a class="el" href="timeless_8cpp_source.xhtml">timeless.cpp</a>.</p>

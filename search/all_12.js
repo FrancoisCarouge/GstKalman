@@ -11,7 +11,6 @@ var searchData=
   ['sparse_2ehpp_8',['sparse.hpp',['../sparse_8hpp.xhtml',1,'']]],
   ['sponsors_9',['Sponsors',['../index.xhtml#sponsors',1,'']]],
   ['standards_10',['Our Standards',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_c_o_d_e___o_f___c_o_n_d_u_c_t.xhtml#our-standards',1,'']]],
-  ['state_11',['state',['../namespacefcarouge_1_1pixel.xhtml#a0b4d59d6edb39033a203d60c8cdbddaf',1,'fcarouge::pixel']]],
-  ['stream_2ecpp_12',['stream.cpp',['../stream_8cpp.xhtml',1,'']]],
-  ['supported_20versions_13',['Supported Versions',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#supported-versions',1,'']]]
+  ['stream_2ecpp_11',['stream.cpp',['../stream_8cpp.xhtml',1,'']]],
+  ['supported_20versions_12',['Supported Versions',['../md__2home_2runner_2work_2_gst_kalman_2_gst_kalman_2_s_e_c_u_r_i_t_y.xhtml#supported-versions',1,'']]]
 ];

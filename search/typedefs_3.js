@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['motion_0',['motion',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#aa239ab007ee9a0c85bcdcd1dbdaf0ef3',1,'fcarouge::test::anonymous_namespace{elements.cpp}::motion'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a49f0ae654607e549d84ffc84fc5bcc70',1,'fcarouge::test::anonymous_namespace{motion.cpp}::motion']]],
-  ['motion_5fnoise_1',['motion_noise',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a90ccb087d918cc6c16dc24d228630dd7',1,'fcarouge::test::anonymous_namespace{elements.cpp}::motion_noise'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a91d08adc627b28f97224c06ce381f523',1,'fcarouge::test::anonymous_namespace{motion.cpp}::motion_noise']]],
-  ['motion_5ftransition_2',['motion_transition',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02elements_8cpp_03.xhtml#a64e114f4f20775f17119c50de419be36',1,'fcarouge::test::anonymous_namespace{elements.cpp}::motion_transition'],['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a392da80182c128461570551b0e34857f',1,'fcarouge::test::anonymous_namespace{motion.cpp}::motion_transition']]],
-  ['motion_5funcertainty_3',['motion_uncertainty',['../namespacefcarouge_1_1test_1_1anonymous__namespace_02motion_8cpp_03.xhtml#a533021a552cbfcbfe00bf2c2c1ab301b',1,'fcarouge::test::anonymous_namespace{motion.cpp}']]]
+  ['intensity_0',['intensity',['../namespacefcarouge.xhtml#a1223290579654ec11fb0d9c13d87d636',1,'fcarouge']]],
+  ['intensity_5fvariance_1',['intensity_variance',['../namespacefcarouge.xhtml#af26e1972af937a23fb0b5e495cc61a1d',1,'fcarouge']]]
 ];

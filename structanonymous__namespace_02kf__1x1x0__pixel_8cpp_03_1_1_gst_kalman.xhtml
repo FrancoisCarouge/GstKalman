@@ -130,8 +130,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('structanonymou
 Public Attributes</h2></td></tr>
 <tr class="memitem:a10e5d746ddf98751d79cf23375e4ee38" id="r_a10e5d746ddf98751d79cf23375e4ee38"><td class="memItemLeft">GstBaseTransform&#160;</td><td class="memItemRight"><a class="el" href="#a10e5d746ddf98751d79cf23375e4ee38">element</a></td></tr>
 <tr class="memdesc:a10e5d746ddf98751d79cf23375e4ee38"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transform base class providing default support.  <br /></td></tr>
-<tr class="memitem:ada280612a6b1bcf10c08379b36965beb" id="r_ada280612a6b1bcf10c08379b36965beb"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ada280612a6b1bcf10c08379b36965beb">filters</a></td></tr>
-<tr class="memdesc:ada280612a6b1bcf10c08379b36965beb"><td class="mdescLeft">&#160;</td><td class="mdescRight">A Kalman filter for each value of the frame: the luma of a pixel, one of its colors, or its transparency.  <br /></td></tr>
+<tr class="memitem:a0f405c5581892d5ac7926252dbda11ff" id="r_a0f405c5581892d5ac7926252dbda11ff"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacefcarouge.xhtml#abb801d8e3d26e858e45e2f8262b49a7c">fcarouge::pixel_filter</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0f405c5581892d5ac7926252dbda11ff">filters</a></td></tr>
+<tr class="memdesc:a0f405c5581892d5ac7926252dbda11ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">A Kalman filter for each value of the frame: the luma of a pixel, one of its colors, or its transparency.  <br /></td></tr>
 <tr class="memitem:a55d7a7d6894ca8045cc6e504ed9bfa68" id="r_a55d7a7d6894ca8045cc6e504ed9bfa68"><td class="memItemLeft">gint&#160;</td><td class="memItemRight"><a class="el" href="#a55d7a7d6894ca8045cc6e504ed9bfa68">width</a></td></tr>
 <tr class="memdesc:a55d7a7d6894ca8045cc6e504ed9bfa68"><td class="mdescLeft">&#160;</td><td class="mdescRight">The width of the frame of the filters, in pixels.  <br /></td></tr>
 <tr class="memitem:a41628b33e6c715b4155598e2bd8080bb" id="r_a41628b33e6c715b4155598e2bd8080bb"><td class="memItemLeft">const gchar *&#160;</td><td class="memItemRight"><a class="el" href="#a41628b33e6c715b4155598e2bd8080bb">format</a></td></tr>
@@ -142,8 +142,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ad8402f2c3499b154c1368d5ff726178f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter's initialization process uncertainty characteristics.  <br /></td></tr>
 <tr class="memitem:a513d0c3ce559e634f67b1dc57431b740" id="r_a513d0c3ce559e634f67b1dc57431b740"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a513d0c3ce559e634f67b1dc57431b740">r</a></td></tr>
 <tr class="memdesc:a513d0c3ce559e634f67b1dc57431b740"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter's initialization output uncertainty characteristics.  <br /></td></tr>
-<tr class="memitem:a79d1134bfde5cae84aa538a52f0a48cc" id="r_a79d1134bfde5cae84aa538a52f0a48cc"><td class="memItemLeft"><a class="el" href="namespacefcarouge_1_1pixel.xhtml#a9fa4cd3f59637a9120278e84d6ef3b25">fcarouge::pixel::variance_rate</a>&#160;</td><td class="memItemRight"><a class="el" href="#a79d1134bfde5cae84aa538a52f0a48cc">rate</a></td></tr>
-<tr class="memdesc:a79d1134bfde5cae84aa538a52f0a48cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The process uncertainty of the filters, by unit of time.  <br /></td></tr>
+<tr class="memitem:a5a2b83c4e49a37c91fc393d2610424e6" id="r_a5a2b83c4e49a37c91fc393d2610424e6"><td class="memItemLeft"><a class="el" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a7442ba60e77000274b23d4e5918bf5eb">variance_rate</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5a2b83c4e49a37c91fc393d2610424e6">rate</a></td></tr>
+<tr class="memdesc:a5a2b83c4e49a37c91fc393d2610424e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The process uncertainty of the filters, by unit of time.  <br /></td></tr>
 <tr class="memitem:a1e2c769b63ba6284ef183ff22cf493e9" id="r_a1e2c769b63ba6284ef183ff22cf493e9"><td class="memItemLeft">GstClockTime&#160;</td><td class="memItemRight"><a class="el" href="#a1e2c769b63ba6284ef183ff22cf493e9">timestamp</a></td></tr>
 <tr class="memdesc:a1e2c769b63ba6284ef183ff22cf493e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The timestamp of the last frame filtered, if it had one.  <br /></td></tr>
 </table>
@@ -169,7 +169,7 @@ Public Attributes</h2></td></tr>
 </div>
 <dl class="section note"><dt>Note</dt><dd>The framework allocates the element as zeroed memory, without calling its constructor nor its destructor: <span class="tt"><a class="el" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#af5033675e5d274f59415c33704dcc50d" title="Instantiates the element.">gst_kalman_init</a></span> and <span class="tt"><a class="el" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#aa30da25a4aad035313a53f00f64afb64" title="Destroys the element.">gst_kalman_finalize</a></span> do so for the filters, and the framework sets the properties to their default values. The application sets the properties while the stream runs: the object's lock guards them. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00096">96</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00104">104</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a10e5d746ddf98751d79cf23375e4ee38" name="a10e5d746ddf98751d79cf23375e4ee38"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a10e5d746ddf98751d79cf23375e4ee38">&#9670;&#160;</a></span>element</h2>
@@ -185,25 +185,25 @@ Public Attributes</h2></td></tr>
 
 <p>The transform base class providing default support. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00098">98</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00106">106</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
-<a id="ada280612a6b1bcf10c08379b36965beb" name="ada280612a6b1bcf10c08379b36965beb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada280612a6b1bcf10c08379b36965beb">&#9670;&#160;</a></span>filters</h2>
+<a id="a0f405c5581892d5ac7926252dbda11ff" name="a0f405c5581892d5ac7926252dbda11ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f405c5581892d5ac7926252dbda11ff">&#9670;&#160;</a></span>filters</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="namespacefcarouge_1_1pixel.xhtml#aadebe501f4f944e972c90565b4e91bc8">fcarouge::pixel::filter</a>&gt; anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::filters</td>
+          <td class="memname">std::vector&lt;<a class="el" href="namespacefcarouge.xhtml#abb801d8e3d26e858e45e2f8262b49a7c">fcarouge::pixel_filter</a>&gt; anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::filters</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>A Kalman filter for each value of the frame: the luma of a pixel, one of its colors, or its transparency. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00102">102</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00110">110</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -221,7 +221,7 @@ Public Attributes</h2></td></tr>
 
 <p>The format of the frame of the filters, an interned string. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00108">108</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00116">116</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -239,7 +239,7 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization estimate uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00111">111</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00119">119</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -257,7 +257,7 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization process uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00114">114</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00122">122</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -275,25 +275,25 @@ Public Attributes</h2></td></tr>
 
 <p>The filter's initialization output uncertainty characteristics. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00117">117</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00125">125</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
-<a id="a79d1134bfde5cae84aa538a52f0a48cc" name="a79d1134bfde5cae84aa538a52f0a48cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a79d1134bfde5cae84aa538a52f0a48cc">&#9670;&#160;</a></span>rate</h2>
+<a id="a5a2b83c4e49a37c91fc393d2610424e6" name="a5a2b83c4e49a37c91fc393d2610424e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a2b83c4e49a37c91fc393d2610424e6">&#9670;&#160;</a></span>rate</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacefcarouge_1_1pixel.xhtml#a9fa4cd3f59637a9120278e84d6ef3b25">fcarouge::pixel::variance_rate</a> anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::rate</td>
+          <td class="memname"><a class="el" href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a7442ba60e77000274b23d4e5918bf5eb">variance_rate</a> anonymous_namespace{kf_1x1x0_pixel.cpp}::GstKalman::rate</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>The process uncertainty of the filters, by unit of time. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00120">120</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00128">128</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -311,7 +311,7 @@ Public Attributes</h2></td></tr>
 
 <p>The timestamp of the last frame filtered, if it had one. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00123">123</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00131">131</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>
@@ -329,7 +329,7 @@ Public Attributes</h2></td></tr>
 
 <p>The width of the frame of the filters, in pixels. </p>
 
-<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00105">105</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml#l00113">113</a> of file <a class="el" href="kf__1x1x0__pixel_8cpp_source.xhtml">kf_1x1x0_pixel.cpp</a>.</p>
 
 </div>
 </div>

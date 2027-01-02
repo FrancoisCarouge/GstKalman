@@ -398,7 +398,7 @@
 <!-- Node11 -->
 <g id="Node000011" class="node">
 <title>Node11</title>
-<g id="a_Node000011"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a26d96f601c4e0cfe698c613e464d797e" target="_top" xlink:title="Provides the time elapsed between two frames, whichever comes first, by their timestamps,...">
+<g id="a_Node000011"><a xlink:href="namespaceanonymous__namespace_02kf__1x1x0__pixel_8cpp_03.xhtml#a23faa5411e48eb2eb93015dfe888d2ba" target="_top" xlink:title="Provides the time elapsed between two frames, whichever comes first, by their timestamps,...">
 <polygon fill="white" stroke="#666666" points="486.75,-65.09 352.25,-65.09 352.25,-18.84 486.75,-18.84 486.75,-65.09"/>
 <text xml:space="preserve" text-anchor="start" x="360.25" y="-51.59" font-family="Helvetica,sans-Serif" font-size="10.00">anonymous_namespace</text>
 <text xml:space="preserve" text-anchor="start" x="360.25" y="-38.84" font-family="Helvetica,sans-Serif" font-size="10.00">{kf_1x1x0_pixel::cpp}</text>

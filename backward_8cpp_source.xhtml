@@ -166,8 +166,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('backward_8cpp_
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  gst_harness_set_src_caps_str(</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      harness.get(),</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      <span class="stringliteral">&quot;video/x-raw,format=GRAY8,width=4,height=1,framerate=30/1&quot;</span>);</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">const</span> <span class="keyword">auto</span> filter{[&amp;harness](GstClockTime time, guint8 <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>) -&gt; guint8 {</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">const</span> std::array&lt;guint8, 4&gt; frame{<a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>, <a class="code hl_namespace" href="namespacefcarouge_1_1pixel.xhtml">pixel</a>};</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">const</span> <span class="keyword">auto</span> filter{[&amp;harness](GstClockTime time, guint8 pixel) -&gt; guint8 {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">const</span> std::array&lt;guint8, 4&gt; frame{pixel, pixel, pixel, pixel};</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">auto</span> *<span class="keyword">const</span> input{gst_buffer_new_memdup(frame.data(), frame.size())};</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    GST_BUFFER_PTS(input) = time;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">const</span> std::unique_ptr&lt;GstBuffer, <span class="keyword">decltype</span>(&amp;gst_buffer_unref)&gt; output{</div>
@@ -188,7 +188,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('backward_8cpp_
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>} <span class="comment">// namespace</span></div>
 </div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>} <span class="comment">// namespace fcarouge::test</span></div>
-<div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml">fcarouge::pixel</a></div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8hpp_source.xhtml#l00044">kf_1x1x0_pixel.hpp:44</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_1_1anonymous__namespace_02backward_8cpp_03_xhtml_a0b806bb7d98079b42c0b5492050fa1dd"><div class="ttname"><a href="namespacefcarouge_1_1test_1_1anonymous__namespace_02backward_8cpp_03.xhtml#a0b806bb7d98079b42c0b5492050fa1dd">fcarouge::test::anonymous_namespace{backward.cpp}::test</a></div><div class="ttdeci">const auto test</div><div class="ttdef"><b>Definition</b> <a href="#l00043">backward.cpp:43</a></div></div>
 <div class="ttc" id="anamespacefcarouge_1_1test_xhtml"><div class="ttname"><a href="namespacefcarouge_1_1test.xhtml">fcarouge::test</a></div><div class="ttdoc">Unit, integration, regression, and usage tests.</div></div>
 </div><!-- fragment --></div><!-- contents -->

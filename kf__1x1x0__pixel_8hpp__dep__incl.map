@@ -1,5 +1,5 @@
 <map id="/home/runner/work/GstKalman/GstKalman/source/kf_1x1x0_pixel/kf_1x1x0_pixel.hpp" name="/home/runner/work/GstKalman/GstKalman/source/kf_1x1x0_pixel/kf_1x1x0_pixel.hpp">
-<area shape="rect" id="Node000001" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="249,5,470,67"/>
+<area shape="rect" id="Node000001" title="The model of the kalman element: the filter of the intensity of a pixel." alt="" coords="249,5,470,67"/>
 <area shape="rect" id="Node000002" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The implementation of the element kalman." alt="" coords="5,115,226,177"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="279,73,185,117,183,112,274,75"/>
 <area shape="rect" id="Node000003" href="$kf__1x1x0__pixel_2filter_8cpp.xhtml" title=" " alt="" coords="249,115,470,177"/>

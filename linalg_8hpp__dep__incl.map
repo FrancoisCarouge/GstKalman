@@ -1,15 +1,7 @@
 <map id="/home/runner/work/GstKalman/GstKalman/source/fcarouge/linalg.hpp" name="/home/runner/work/GstKalman/GstKalman/source/fcarouge/linalg.hpp">
-<area shape="rect" id="Node000001" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="513,5,734,67"/>
-<area shape="rect" id="Node000002" href="$kf__1x1x0__pixel_8hpp.xhtml" title="The model of the kalman element: the filter of the value of a pixel." alt="" coords="249,115,470,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="538,72,435,117,433,112,533,74"/>
-<area shape="rect" id="Node000006" href="$elements_8cpp.xhtml" title=" " alt="" coords="494,124,753,168"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="625,81,626,124,621,121,622,85"/>
-<area shape="rect" id="Node000007" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="776,124,1020,168"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="715,70,845,123,840,123,714,76"/>
-<area shape="rect" id="Node000003" href="$kf__1x1x0__pixel_8cpp.xhtml" title="The implementation of the element kalman." alt="" coords="5,225,226,286"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="279,183,185,227,183,222,274,184"/>
-<area shape="rect" id="Node000004" href="$kf__1x1x0__pixel_2filter_8cpp.xhtml" title=" " alt="" coords="249,225,470,286"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="361,190,362,226,357,223,358,194"/>
-<area shape="rect" id="Node000005" href="$measurement_8cpp.xhtml" title=" " alt="" coords="493,225,714,286"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="443,181,538,224,532,224,442,186"/>
+<area shape="rect" id="Node000001" title="Indexed&#45;based linear algebra with mp&#45;units with a compile&#45;time sparsity pattern implementation." alt="" coords="162,5,382,67"/>
+<area shape="rect" id="Node000002" href="$elements_8cpp.xhtml" title=" " alt="" coords="5,115,264,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,75,166,117,163,112,215,77"/>
+<area shape="rect" id="Node000003" href="$linalg_2motion_8cpp.xhtml" title=" " alt="" coords="288,115,531,160"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="327,74,382,115,377,114,325,79"/>
 </map>

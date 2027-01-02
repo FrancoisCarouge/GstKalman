@@ -169,9 +169,8 @@ template&lt;mp_units::Quantity To, typename From&gt; </div>
 <div class="line"><span class="lineno">  160</span>                  <span class="stringliteral">&quot;quantity representation type to guarantee the conversion is &quot;</span></div>
 <div class="line"><span class="lineno">  161</span>                  <span class="stringliteral">&quot;explicitly decided by the end-user.&quot;</span>);</div>
 <div class="line"><span class="lineno">  162</span> </div>
-<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">return</span> {<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#a1f9690fc5c1b4c409c39307ec88467f6">value</a> * To::unit, mp_units::default_point_origin(To::unit)};</div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">return</span> {value * To::unit, mp_units::default_point_origin(To::unit)};</div>
 <div class="line"><span class="lineno">  164</span>  }</div>
-<div class="ttc" id="anamespacefcarouge_1_1pixel_xhtml_a1f9690fc5c1b4c409c39307ec88467f6"><div class="ttname"><a href="namespacefcarouge_1_1pixel.xhtml#a1f9690fc5c1b4c409c39307ec88467f6">fcarouge::pixel::value</a></div><div class="ttdeci">mp_units::quantity&lt; intensity[level], float &gt; value</div><div class="ttdoc">The value of a pixel.</div><div class="ttdef"><b>Definition</b> <a href="kf__1x1x0__pixel_8hpp_source.xhtml#l00061">kf_1x1x0_pixel.hpp:61</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -209,7 +208,7 @@ template&lt;mp_units::Quantity To, typename From&gt; </div>
 <div class="line"><span class="lineno">  113</span>                  <span class="stringliteral">&quot;quantity representation type to guarantee the conversion is &quot;</span></div>
 <div class="line"><span class="lineno">  114</span>                  <span class="stringliteral">&quot;explicitly decided by the end-user.&quot;</span>);</div>
 <div class="line"><span class="lineno">  115</span> </div>
-<div class="line"><span class="lineno">  116</span>    <span class="keywordflow">return</span> To{<a class="code hl_typedef" href="namespacefcarouge_1_1pixel.xhtml#a1f9690fc5c1b4c409c39307ec88467f6">value</a>, To::reference};</div>
+<div class="line"><span class="lineno">  116</span>    <span class="keywordflow">return</span> To{value, To::reference};</div>
 <div class="line"><span class="lineno">  117</span>  }</div>
 </div><!-- fragment -->
 </div>

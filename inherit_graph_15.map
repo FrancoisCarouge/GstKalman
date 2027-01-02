@@ -2,6 +2,6 @@
 <area shape="rect" id="Node000000" title=" " alt="" coords="5,44,186,72"/>
 <area shape="rect" id="Node000001" href="$structfcarouge_1_1packet__delay__variation_1_1delay__variation.xhtml" title="The variation of the delay between two groups of packets: the time between their arrivals,..." alt="" coords="234,5,429,50"/>
 <area shape="poly" id="edge5_Node000000_Node000001" title=" " alt="" coords="201,42,236,40,230,41,202,47"/>
-<area shape="rect" id="Node000002" href="$structfcarouge_1_1pixel_1_1intensity.xhtml" title="The kind of quantity of the value of a pixel." alt="" coords="240,74,422,102"/>
-<area shape="poly" id="edge6_Node000000_Node000002" title=" " alt="" coords="201,69,242,76,237,76,201,74"/>
+<area shape="rect" id="Node000002" href="$structfcarouge_1_1pixel__intensity.xhtml" title="The kind of quantity of the intensity of a pixel." alt="" coords="241,74,422,102"/>
+<area shape="poly" id="edge6_Node000000_Node000002" title=" " alt="" coords="202,69,243,76,238,77,201,74"/>
 </map>
