@@ -16,6 +16,7 @@ No version is released yet. These are the changes since the development of 2022 
 ### Changed
 
 - The `r` property of `kalman`, the output uncertainty, defaults to 1, up from 0: by default, each pixel is the average of its measurements.
+- `kalman` accepts only the formats which it filters properly: `GRAY8`, `I420`, `YV12`, `NV12`, `NV21`, `Y42B`, `Y444`, and the RGB formats above. It accepted every raw format, and damaged the picture of the others: they now need a `videoconvert` before it.
 - The GStreamer Kalman Filter Video Plugin is now the GStreamer Kalman Filters Plugin: not all of its elements filter video.
 - `gst-inspect-1.0` describes the `kalman` element by what it does, no longer as a plugin.
 - Requires C++26, up from C++23, and CMake 4.5, up from 3.24.
@@ -37,3 +38,9 @@ No version is released yet. These are the changes since the development of 2022 
 - The memory of the filters is freed with the element.
 - `kalman` fails on a buffer smaller than its frame, rather than read and write past its end.
 - `kalman` stopped, then played again, starts new filters, rather than continue those of the previous stream.
+- `kalman` starts new filters after a flushing seek, and when another stream follows without a stop, as with `concat`, rather than mix the frames before and after.
+- `kalman` starts new filters when a video is rotated, from 640x360 to 360x640 for example, rather than mix the pixels of the two pictures.
+- `kalman` rounds each pixel to the nearest level, rather than drop the fraction of its estimate: a noisy video no longer comes out darker, by half a level on average.
+- `kalman` filters the whole picture when its width is not a multiple of four, as that of a 1918x1080 video: it took the padding of the rows for pixels, and left out the end of the picture.
+- `kalman` counts the pixels of the frames larger than 46340x46340, rather than overflow.
+- An application can set and read the properties of `kalman` from another thread while the stream runs, without a data race.
