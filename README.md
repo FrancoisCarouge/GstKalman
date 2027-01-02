@@ -181,7 +181,7 @@ Element Properties:
 
   r                   : Initialize output uncertainty: the variance of the jitter until the filter learns it, in ms^2.
                         flags: readable, writable
-                        Double. Range:               0 -   1.797693e+308 Default:               1
+                        Double. Range:               1 -   1.797693e+308 Default:               1
 
   variation           : Estimate of the variation of the delay between two groups of packets, in ms: positive when a queue grows on the path, negative when it empties.
                         flags: readable

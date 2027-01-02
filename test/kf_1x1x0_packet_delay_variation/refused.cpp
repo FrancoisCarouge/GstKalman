@@ -38,7 +38,9 @@ For more information, please refer to <https://unlicense.org> */
 namespace fcarouge::test {
 namespace {
 //! @test Verifies the properties keep their default values when the element is
-//! created with values out of their ranges, which the framework refuses.
+//! created with values out of their ranges, which the framework refuses: no
+//! uncertainty is negative, and that of the output is not below the least
+//! jitter of the filter, 1 ms^2.
 [[maybe_unused]] const auto test{[] -> int {
   gst_init(nullptr, nullptr);
 
@@ -49,7 +51,7 @@ namespace {
   g_test_expect_message("GLib-GObject", G_LOG_LEVEL_CRITICAL,
                         "*out of range for property 'r'*");
   const std::unique_ptr<GstElement, decltype(&gst_object_unref)> element{
-      gst_parse_launch("rtpdelaytrend p=-1 q=-1 r=-1", nullptr),
+      gst_parse_launch("rtpdelaytrend p=-1 q=-1 r=0.99", nullptr),
       gst_object_unref};
   g_test_assert_expected_messages();
 
